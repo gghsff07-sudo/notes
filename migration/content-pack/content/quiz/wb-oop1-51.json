@@ -1,0 +1,570 @@
+{
+ "id": "wb-oop1-51",
+ "title": "Introduction to Object Oriented Programming - Lesson 01",
+ "category": "Object Oriented Programming",
+ "source": "MCQ bank",
+ "storageKey": "quizbank:wb-oop1-51",
+ "questions": [
+  {
+   "prompt": "Which access control modifiers are listed in the course outline?",
+   "options": [
+    "Public, private, protected, default",
+    "Public, private, static, final",
+    "Open, closed, sealed, default",
+    "Public, internal, sealed, abstract"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which design pattern is specifically mentioned in the course outline?",
+   "options": [
+    "Factory",
+    "Observer",
+    "Singleton",
+    "Adapter"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which two items are mentioned under 'Introduction to Threads' in the course outline?",
+   "options": [
+    "Thread class and Runnable interface",
+    "Executor and Future",
+    "Process class and Callable interface",
+    "Timer and TimerTask"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which GUI toolkits are mentioned in the course outline?",
+   "options": [
+    "JavaFX/SceneBuilder",
+    "AWT/Swing",
+    "Qt/GTK",
+    "React/Angular"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which keywords are listed under Exception handling in the course outline?",
+   "options": [
+    "exceptions, throw, try/catch, throws",
+    "error, raise, handle, finally",
+    "assert, verify, catch, rethrow",
+    "trap, signal, catch, escape"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is Programming, as defined in the lecture?",
+   "options": [
+    "The process of designing hardware circuits",
+    "The process of writing computer programs",
+    "The process of debugging existing software",
+    "The process of managing software teams"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Object-oriented programming is described as which of the following?",
+   "options": [
+    "A programming language",
+    "A paradigm based on wrapping pieces of data and behavior related to that data into special bundles called objects",
+    "A compiler optimization technique",
+    "A type of operating system"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In OOP, objects are constructed from a set of 'blueprints' defined by a programmer. What are these blueprints called?",
+   "options": [
+    "Methods",
+    "Classes",
+    "Interfaces",
+    "Modules"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the fundamentals of object orientation, how is a program viewed?",
+   "options": [
+    "As a sequence of procedures executed in order",
+    "As a collection of objects that pass messages to each other",
+    "As a single monolithic function",
+    "As a list of data structures only"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What happens when an object receives a message in an object-oriented system?",
+   "options": [
+    "The message is always ignored",
+    "Each object decides what to do with the received message",
+    "The compiler decides the outcome at build time",
+    "The message is forwarded to the operating system"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How is an object-oriented system described in the lecture?",
+   "options": [
+    "A set of procedures organized into libraries",
+    "A set of interacting objects organized into classes",
+    "A collection of independent scripts",
+    "A single executable file"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In object orientation, where is the focus placed?",
+   "options": [
+    "On function, not on data",
+    "On data and not on function",
+    "On hardware, not on software",
+    "On algorithms only"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "According to the lecture, which of the following is NOT a primary focus in object orientation?",
+   "options": [
+    "Definition of data and its attributes",
+    "How data will be manipulated",
+    "The exact mechanism of manipulation (procedure or algorithm)",
+    "Grouping of data into objects"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Why is Object Orientation used, according to the lecture?",
+   "options": [
+    "To make programs run faster on old hardware",
+    "For keeping large software projects manageable by human programmers",
+    "To eliminate the need for testing",
+    "To reduce the number of programming languages"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which four benefits are listed under 'Why Object Orientation?'",
+   "options": [
+    "Speed, memory, portability, security",
+    "Modularity, information-hiding, code re-use, pluggability and debugging ease",
+    "Compilation, linking, loading, execution",
+    "Abstraction, recursion, iteration, concurrency"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does Modularity mean in the OOP context?",
+   "options": [
+    "All source code must be in one file",
+    "The source code for an object can be written and maintained independently of the source code for other objects",
+    "Objects cannot be passed around in the system",
+    "Only one module can exist per program"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the main idea of Information-hiding?",
+   "options": [
+    "Encrypting all object data before storage",
+    "By interacting only with an object's methods, the details of its internal implementation remain hidden from the outside world",
+    "Hiding the entire class from the compiler",
+    "Removing comments from the source code"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What advantage does Code re-use provide, according to the lecture?",
+   "options": [
+    "It forces every developer to write objects from scratch",
+    "It allows specialists to implement/test/debug complex, task-specific objects which you can then trust to run in your own code",
+    "It removes the need for classes",
+    "It makes programs run without a compiler"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What real-world analogy is used to explain 'Pluggability and debugging ease'?",
+   "options": [
+    "Rewriting a book from the first page",
+    "If a bolt breaks, you replace it, not the entire machine",
+    "Replacing the whole car when a tyre goes flat",
+    "Painting a house to fix a leak"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the cookie analogy used in the lecture, what represents the class?",
+   "options": [
+    "The cookies",
+    "The cookie cutter",
+    "The oven",
+    "The dough"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the cookie analogy, what do the cookies represent?",
+   "options": [
+    "Classes",
+    "Instances (objects) of the class",
+    "Methods",
+    "Packages"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the Procedural Approach for the bank scenario, what construct was used to group account data?",
+   "options": [
+    "class Account",
+    "struct Account",
+    "interface Account",
+    "enum Account"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following is a drawback of the Procedural Approach listed in the lecture?",
+   "options": [
+    "Data is fully protected from external access",
+    "All data is shared with no protection",
+    "It is easier to modify than OOP",
+    "It manages complexity better than OOP"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the Object Oriented Approach to analyzing a problem statement, what do nouns represent?",
+   "options": [
+    "Actions (methods) on the objects",
+    "Objects (classes) in the domain",
+    "Variables only",
+    "Return types"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the Object Oriented Approach to analyzing a problem statement, what do verbs represent?",
+   "options": [
+    "Objects (classes) in the domain",
+    "Actions (methods) on the objects",
+    "Data types",
+    "Access modifiers"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the Procedural vs Object Oriented comparison of the bank scenario, which terms belong to the Object Oriented view?",
+   "options": [
+    "Withdraw, deposit, transfer",
+    "Customer, money, account",
+    "Input, process, output",
+    "Compile, link, run"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the key idea behind 'Mapping the world to software'?",
+   "options": [
+    "Software objects must be written in binary",
+    "Objects in the problem domain are mapped to objects in software",
+    "Real world problems cannot be modeled in software",
+    "Every problem maps to exactly one function"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the Object Oriented Approach, what is grouped together?",
+   "options": [
+    "Data and operations",
+    "Files and folders",
+    "Compilers and interpreters",
+    "Hardware and software"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "According to the lecture, what is the relationship between classes and objects?",
+   "options": [
+    "Classes reflect instances, objects reflect concepts",
+    "Classes reflect concepts, objects reflect instances that embody those concepts",
+    "Both classes and objects are concepts",
+    "Objects exist only in source code"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which Java statement correctly instantiates an object from the BankAccount class, as shown in the lecture?",
+   "options": [
+    "BankAccount myAccount = BankAccount;",
+    "myAccount = new BankAccount();",
+    "new myAccount = BankAccount();",
+    "BankAccount() = new myAccount;"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following is a characteristic of a CLASS (as opposed to an object)?",
+   "options": [
+    "It has its own copy of data",
+    "It occupies memory at runtime",
+    "It is visible in source code and the code is not duplicated",
+    "It is active in a running program"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following is a characteristic of an OBJECT (as opposed to a class)?",
+   "options": [
+    "It is only visible in source code",
+    "It has its own copy of data, occupies memory, and is active in the running program",
+    "Its code is never duplicated",
+    "It cannot perform any operations"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is an Object, according to the lecture?",
+   "options": [
+    "A blueprint of a class",
+    "An instance of a class",
+    "A collection of unrelated functions",
+    "A memory address only"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of these are the three characteristics of objects described in the lecture?",
+   "options": [
+    "State, Behavior, Identity",
+    "Data, Function, Memory",
+    "Input, Process, Output",
+    "Class, Object, Instance"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the 'State' of an object refer to?",
+   "options": [
+    "The methods an object can perform",
+    "The properties and their values (e.g., a Dog's name, color, breed)",
+    "The unique ID of the object",
+    "The memory address of the object"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the 'Behavior' of an object define?",
+   "options": [
+    "The values of its attributes",
+    "Its interaction with the outside world through methods (e.g., a Dog barking, a Bank Account withdrawing)",
+    "How much memory it occupies",
+    "Its unique serial number"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the purpose of an object's 'Identity'?",
+   "options": [
+    "To define the object's methods",
+    "To differentiate two objects of the same class (e.g., ID, Account Number, Serial No)",
+    "To store the object's balance",
+    "To determine the object's class"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "When starting object-oriented design, what steps does the lecture recommend?",
+   "options": [
+    "Write code first, then identify data",
+    "Think the real world, be natural, identify objects, then think about each object's possible states and behaviors",
+    "Start by writing the database schema",
+    "Begin with the user interface design"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Whose '5 rules' of object orientation are presented in the lecture?",
+   "options": [
+    "James Gosling",
+    "Alan Kay",
+    "Bjarne Stroustrup",
+    "Grady Booch"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following is one of Alan Kay's 5 rules?",
+   "options": [
+    "Only some things are objects",
+    "Everything is an object",
+    "Objects cannot have their own memory",
+    "Objects have no type"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "According to Alan Kay's rules, what is a program?",
+   "options": [
+    "A bunch of objects telling each other what to do by sending messages",
+    "A sequence of procedures called in order",
+    "A single class with many functions",
+    "A database of variables"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "According to Alan Kay's rules, what is true about objects of a particular type?",
+   "options": [
+    "They can each receive only unique messages",
+    "All objects of a particular type can receive the same messages (invoke methods)",
+    "They cannot invoke methods",
+    "They must be of different types to communicate"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is a Class, according to the lecture?",
+   "options": [
+    "An instance of an object",
+    "A blueprint of an object",
+    "A running process in memory",
+    "A collection of unrelated variables"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the bicycle example used to explain classes, what is your particular bicycle called in object-oriented terms?",
+   "options": [
+    "A class of bicycles",
+    "An instance of the class of objects known as bicycles",
+    "A blueprint for bicycles",
+    "A method of the bicycle class"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is an Instance, according to the lecture?",
+   "options": [
+    "A specific realization of any object",
+    "A general template for objects",
+    "A type of method",
+    "The source code file of a class"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is Instantiation?",
+   "options": [
+    "Deleting an object from memory",
+    "The creation of a real instance or particular realization of an abstraction or template, such as a class of objects or a computer process",
+    "Renaming a class",
+    "Compiling source code into bytecode"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following is listed as an advantage of OOP in the lecture?",
+   "options": [
+    "It increases software maintenance and developing costs",
+    "It reduces software maintenance and developing costs",
+    "It makes partitioning work in a project harder",
+    "It prevents systems from scaling up"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "According to the Advantages of OOP slide, how can object-oriented systems be scaled?",
+   "options": [
+    "They cannot be scaled at all",
+    "They can be easily upgraded from small to large scale",
+    "They can only be scaled by rewriting from scratch",
+    "They scale only downward"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which IDE is introduced in the lecture for the course?",
+   "options": [
+    "Eclipse",
+    "NetBeans",
+    "IntelliJ IDEA",
+    "Visual Studio Code"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which book by Kathy Sierra and Bert Bates is listed in the references?",
+   "options": [
+    "How To Program (Early Objects)",
+    "Headfirst Java",
+    "Effective Java",
+    "Thinking in Java"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Who are the authors of 'How To Program (Early Objects)' listed in the references?",
+   "options": [
+    "Kathy Sierra and Bert Bates",
+    "H. Deitel and P. Deitel",
+    "K. C. Laudon and J. P. Laudon",
+    "Grady Booch and James Rumbaugh"
+   ],
+   "answer": 1,
+   "explanation": ""
+  }
+ ]
+}

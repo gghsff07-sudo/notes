@@ -1,0 +1,339 @@
+{
+ "id": "wb-ebs9-30",
+ "title": "E-Business Security & Legal Aspects - Lecture 09",
+ "category": "E-Business Systems",
+ "source": "MCQ bank",
+ "storageKey": "quizbank:wb-ebs9-30",
+ "questions": [
+  {
+   "prompt": "Which reason for e-business security is described as 'service disruption can prevent browsing, checkout and order processing'?",
+   "options": [
+    "Customer confidence",
+    "Business continuity",
+    "Legal responsibility",
+    "Financial and reputational impact"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which components are grouped under 'Infrastructure and suppliers' in the e-commerce attack surface?",
+   "options": [
+    "Browsers, mobile apps, emails and SMS messages",
+    "Product catalogue, shopping cart and admin portal",
+    "Customer identity, addresses and transaction records",
+    "Cloud hosting, DNS, payment gateway, logistics and third-party scripts"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the CIA triad, what does confidentiality aim to do?",
+   "options": [
+    "Prevent unauthorized access to customer information and payment-related data",
+    "Ensure order totals and prices are accurate",
+    "Keep browsing and payment services accessible",
+    "Prove that a user cannot deny an action"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the CIA triad, what does integrity ensure?",
+   "options": [
+    "Services are always online",
+    "Customer data is hidden from everyone",
+    "Order totals, inventory, product prices and transactions are accurate",
+    "Customers can log in from any device"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which CIA objective is about keeping browsing, login, payment and fulfilment services accessible?",
+   "options": [
+    "Confidentiality",
+    "Availability",
+    "Integrity",
+    "Accountability"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is phishing and social engineering, according to the lecture?",
+   "options": [
+    "Deceptive messages or websites that trick customers or employees into sharing information",
+    "Traffic that overwhelms online services",
+    "Weak access controls that expose records",
+    "Unauthorized refunds claimed by customers"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following is a typical warning sign of phishing?",
+   "options": [
+    "A message sent from the store's verified app",
+    "A receipt that matches an order you placed",
+    "Unexpected urgency, a suspicious sender, an unusual URL or a request for passwords/OTP",
+    "A link typed in from a trusted bookmark"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "A customer receives the message 'Your order is blocked—verify your payment now.' What is the safe response?",
+   "options": [
+    "Click the link and enter the card details quickly",
+    "Avoid the message link, open the store directly and check the order status",
+    "Reply with the OTP to confirm identity",
+    "Forward the message to friends as a warning without checking"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which set lists merchant safeguards against phishing?",
+   "options": [
+    "Disabling HTTPS and removing passwords",
+    "Ignoring customer reports",
+    "Collecting more personal data",
+    "MFA, verified communication channels, awareness training and monitoring"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does a DDoS event primarily target?",
+   "options": [
+    "Access to services, rather than necessarily stealing data",
+    "Customer passwords only",
+    "The accuracy of product prices",
+    "The legal terms of the store"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following are defensive layers against DDoS?",
+   "options": [
+    "Longer passwords and OTP alerts",
+    "Refund reviews and chargeback checks",
+    "CDN, DDoS protection, rate limiting, caching and resilient hosting",
+    "Privacy notices and retention rules"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is account takeover?",
+   "options": [
+    "Customers closing their own accounts",
+    "Attackers using compromised credentials to access customer accounts",
+    "A store merging two customer profiles",
+    "A supplier taking over the payment gateway"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which threat is illustrated by 'a user might see another customer's order if authorization is weak'?",
+   "options": [
+    "Insecure access control",
+    "DDoS",
+    "Phishing",
+    "Refund and return abuse"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the 'injection and unsafe input' threat involve?",
+   "options": [
+    "Overloading the network with requests",
+    "Sending fake delivery emails",
+    "Untrusted input affecting backend queries or commands",
+    "Using outdated browser extensions"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which threat can compromise payment-page integrity through checkout code from outside parties?",
+   "options": [
+    "Card-not-present fraud",
+    "Malicious third-party scripts",
+    "Account takeover",
+    "Refund abuse"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does HTTPS/TLS do as a client-side security measure?",
+   "options": [
+    "Detects fraudulent orders",
+    "Stores passwords in the browser",
+    "Blocks all third-party scripts",
+    "Protects information while it travels over networks"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does a Content Security Policy (CSP) do?",
+   "options": [
+    "Restricts where scripts and other content can load from",
+    "Encrypts data stored in the database",
+    "Calculates order totals on the server",
+    "Verifies payment provider responses"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which cookie settings are recommended for browser-side security?",
+   "options": [
+    "Public, ReadAll and CrossSite",
+    "Open, Visible and Unlimited",
+    "Secure, HttpOnly and appropriate SameSite settings",
+    "Permanent, Shared and Unencrypted"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which server-side measure helps protect against injection attacks?",
+   "options": [
+    "Showing database errors to users",
+    "Parameterized database queries together with input validation",
+    "Trusting all client-side checks",
+    "Allowing all users administrator rights"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the price tampering example, why must the server recalculate the order total?",
+   "options": [
+    "Because browsers cannot display numbers",
+    "Because customers prefer server-calculated prices",
+    "Because HTTPS changes the total",
+    "Because a browser may display a total that has been manipulated, so only the server can be trusted"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the design principle of defence in depth mean?",
+   "options": [
+    "Applying layered protection across customer, application, network and operations",
+    "Relying on one strong firewall",
+    "Protecting only the server",
+    "Protecting only the customer's device"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the secure checkout architecture, what does the e-commerce backend do?",
+   "options": [
+    "Lets the browser decide the total",
+    "Stores raw card numbers on its own servers",
+    "Validates the cart, calculates totals and creates a payment request",
+    "Skips verification of the payment provider's response"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which are the examples of cybersecurity frameworks and standards given in the lecture?",
+   "options": [
+    "GDPR, PDPA and OWASP",
+    "NIST CSF 2.0, ISO/IEC 27001 and PCI DSS",
+    "CSP, CDN and MFA",
+    "HTTPS, TLS and DNS"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which set lists the six functions of NIST Cybersecurity Framework 2.0?",
+   "options": [
+    "Plan, Build, Test, Deploy, Monitor, Retire",
+    "Identify, Protect, Detect, Respond, Recover, Review",
+    "Confidentiality, Integrity, Availability, Authentication, Authorization, Accountability",
+    "Govern, Identify, Protect, Detect, Respond, Recover"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is ISO/IEC 27001 for?",
+   "options": [
+    "Establishing, implementing, maintaining and continually improving an Information Security Management System (ISMS)",
+    "Protecting only cardholder data",
+    "Regulating online advertising",
+    "Defining browser cookie settings"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does PCI DSS help organizations protect?",
+   "options": [
+    "Product images and descriptions",
+    "Delivery schedules",
+    "Payment information such as cardholder data, through technical and organizational security controls",
+    "Staff email addresses only"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the data minimization principle require?",
+   "options": [
+    "Deleting all customer data after every order",
+    "Collecting only information necessary for a defined business purpose",
+    "Collecting as much data as possible for future use",
+    "Storing data only in the cloud"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which law does the lecture present as Sri Lanka's core data-protection law?",
+   "options": [
+    "The Computer Crimes Act",
+    "The Consumer Affairs Authority Act",
+    "The Electronic Transactions Act",
+    "The Personal Data Protection Act (PDPA) No. 9 of 2022"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the lecture say about the EU GDPR and non-EU businesses?",
+   "options": [
+    "GDPR governs covered personal-data processing, including some non-EU businesses",
+    "GDPR applies only to businesses located in the EU",
+    "GDPR does not apply to online stores",
+    "GDPR applies only to payment card data"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the privacy-by-design example for a checkout form, what should a retailer do after fulfilment?",
+   "options": [
+    "Keep all customer data forever",
+    "Share the data with any interested party",
+    "Apply retention rules and support correction/deletion requests when applicable",
+    "Remove the privacy notice from the site"
+   ],
+   "answer": 2,
+   "explanation": ""
+  }
+ ]
+}

@@ -1,0 +1,559 @@
+{
+ "id": "wb-ebs4-50",
+ "title": "Designing & Developing E-Commerce Websites - Lecture 04",
+ "category": "E-Business Systems",
+ "source": "MCQ bank",
+ "storageKey": "quizbank:wb-ebs4-50",
+ "questions": [
+  {
+   "prompt": "How is an e-commerce website best described in the lecture?",
+   "options": [
+    "A static brochure site that lists company contact details",
+    "A social network for sharing product reviews",
+    "A digital platform that lets a business showcase, sell and manage products or services online",
+    "An internal payroll system for retail staff"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the 'Always On' characteristic of an e-commerce storefront mean?",
+   "options": [
+    "Customers must stay logged in at all times",
+    "The site only operates during local business hours",
+    "The site automatically refreshes every minute",
+    "The storefront operates continuously, worldwide, with no fixed opening hours"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the 'Data-Driven' characteristic of e-commerce refer to?",
+   "options": [
+    "Clicks, searches and purchases can be tracked to continuously improve the experience",
+    "All products are stored only as data files",
+    "Customers must enter data manually at every step",
+    "The site can only be updated by database administrators"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the 'Multi-Device' characteristic mean for an e-commerce website?",
+   "options": [
+    "Each customer must own more than one device",
+    "Customers move between desktop, tablet and phone within a single shopping journey",
+    "The site can only be opened on one device at a time",
+    "Separate websites must be built for every device"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "An e-commerce system combines a customer-facing storefront with which other component?",
+   "options": [
+    "A separate marketing agency",
+    "Only a social media page",
+    "Back-office systems for inventory, orders and payments",
+    "A physical shop's cash register only"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which front-end function is described as a temporary holding area for items a customer intends to purchase?",
+   "options": [
+    "Wishlist",
+    "Shopping cart",
+    "Order history",
+    "Checkout confirmation"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following is a back-end (administrative) function rather than a front-end function?",
+   "options": [
+    "Shopping cart",
+    "Customer support live chat",
+    "Inventory management",
+    "Search and filtering"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the main purpose of inventory management in an e-commerce system?",
+   "options": [
+    "Tracking stock levels in real time so unavailable items aren't sold",
+    "Designing the colour scheme of the storefront",
+    "Encrypting customer passwords",
+    "Writing product descriptions automatically"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does a Content Management System (CMS) allow store staff to do?",
+   "options": [
+    "Process card payments directly",
+    "Track delivery vehicles in real time",
+    "Update product details, pricing, banners and promotions without new code",
+    "Replace the database server"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following are payment processors mentioned in the lecture for payment gateway integration?",
+   "options": [
+    "PayHere, Stripe and PayPal",
+    "Photoshop, Figma and Canva",
+    "MySQL, MongoDB and Oracle",
+    "Apache, Nginx and IIS"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which back-end function measures traffic, sales trends and conversion rates to guide decisions?",
+   "options": [
+    "Order management",
+    "User and access management",
+    "Content management",
+    "Analytics and reporting"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the correct sequence of the payment flow shown in the lecture?",
+   "options": [
+    "Checkout → Browse → Add to Cart → Confirmation → Payment Gateway",
+    "Browse → Checkout → Add to Cart → Payment Gateway → Confirmation",
+    "Add to Cart → Browse → Payment Gateway → Checkout → Confirmation",
+    "Browse → Add to Cart → Checkout → Payment Gateway → Confirmation"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does SSL / TLS encryption do in an e-commerce system?",
+   "options": [
+    "Detects fraudulent orders",
+    "Encrypts data in transit between the customer's browser and the server",
+    "Stores card numbers permanently in the database",
+    "Compresses product images"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is PCI-DSS?",
+   "options": [
+    "A payment gateway brand",
+    "A type of product search algorithm",
+    "The industry standard for handling and storing cardholder data safely",
+    "A mobile wallet for tap-to-pay"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does tokenization do with sensitive card details?",
+   "options": [
+    "Replaces them with a non-reversible token for storage",
+    "Prints them on the order confirmation",
+    "Shares them with all partner sites",
+    "Stores them in plain text for faster checkout"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the role of fraud detection in payment processing?",
+   "options": [
+    "Speeds up page loading",
+    "Recommends related products",
+    "Verifies product images",
+    "Flags unusual transaction patterns before an order is confirmed"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "How does the lecture define UX (User Experience) in e-commerce?",
+   "options": [
+    "The colours and fonts used on the site",
+    "How easily and confidently a customer can complete a task",
+    "The programming language used to build the site",
+    "The speed of the web server"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following is an example of UI (User Interface) elements?",
+   "options": [
+    "Buttons, typography, colours, product cards, icons, spacing and form controls",
+    "Stock levels and warehouse locations",
+    "Server response time and database indexes",
+    "Order routing and courier selection"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which design principle focuses on minimising cognitive load with clear labels, short paths and no unnecessary steps?",
+   "options": [
+    "Consistency",
+    "Accessibility",
+    "Visual hierarchy",
+    "Simplicity & clarity"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which design principle calls for uniform colours, fonts and button styles across every page and screen?",
+   "options": [
+    "Immediate feedback",
+    "Consistency",
+    "Trust & credibility",
+    "Whitespace"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which principle is about guiding the eye to what matters most, such as the product, price and call-to-action?",
+   "options": [
+    "Accessibility",
+    "Consistency",
+    "Visual hierarchy",
+    "Immediate feedback"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which design principle includes loading states, confirmations and clear error messages at every action?",
+   "options": [
+    "Immediate feedback",
+    "Simplicity & clarity",
+    "Accessibility",
+    "Imagery"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following is listed as part of the accessibility principle?",
+   "options": [
+    "Using as many colours as possible",
+    "Hiding the navigation menu",
+    "Using small decorative fonts",
+    "Sufficient colour contrast, alt text and full keyboard navigation"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "Why does a professional, polished look matter for 'Trust & Credibility'?",
+   "options": [
+    "It lets the site skip security measures",
+    "It signals a safe place to enter payment details",
+    "It removes the need for customer reviews",
+    "It makes the site load faster"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How should the single strong accent colour be used on an e-commerce page?",
+   "options": [
+    "For every heading and link",
+    "For decorative backgrounds only",
+    "Exclusively for calls-to-action like 'Add to Cart'",
+    "For error messages only"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many font families does the lecture recommend limiting a page to?",
+   "options": [
+    "Two",
+    "Four",
+    "Six",
+    "One for every section"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the benefit of generous whitespace in a product page?",
+   "options": [
+    "It reduces the file size of the page",
+    "It hides unimportant products",
+    "It removes the need for a navigation menu",
+    "It avoids clutter and lets product images and key details breathe"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following does NOT help build trust and reduce friction?",
+   "options": [
+    "Showing genuine customer reviews and star ratings",
+    "Showing shipping and tax costs early",
+    "Forcing customers to register before they can check out",
+    "Making the return and refund policy easy to find"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does 'transparent pricing' mean according to the lecture?",
+   "options": [
+    "Shipping and tax are shown early, not at the last step",
+    "All prices are hidden until the customer logs in",
+    "Prices are shown only in the cart",
+    "Discounts are never advertised"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is information architecture (IA)?",
+   "options": [
+    "The design of a company's office layout",
+    "The practice of organising, structuring and labelling content so it is findable and usable",
+    "The process of encrypting customer data",
+    "The coding of the checkout page"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "According to the lecture, within how many clicks should any product be reachable in a shallow hierarchy?",
+   "options": [
+    "1 click only",
+    "5-6 clicks",
+    "2-3 clicks",
+    "10 clicks"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which navigation pattern shows the user's current location and lets them step back easily?",
+   "options": [
+    "Breadcrumbs",
+    "Mega menu",
+    "Footer navigation",
+    "Sticky navigation"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What are mega menus used for?",
+   "options": [
+    "Displaying only the shopping cart",
+    "Showing a single link to the home page",
+    "Hiding categories from the customer",
+    "Multi-column dropdowns that organise a large catalogue at a glance"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "What characterises sticky navigation?",
+   "options": [
+    "The menu disappears when the page is scrolled",
+    "The menu and cart icon stay visible while the page is scrolled",
+    "The menu only appears in the footer",
+    "The menu changes labels on every page"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following belongs to the Product Detail Page (PDP)?",
+   "options": [
+    "Pagination for large result sets",
+    "A grid of many products within a category",
+    "Image gallery with zoom, variant selectors, and customer reviews",
+    "Applied filter chips above the results"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which page shows a grid or list view of products within a category?",
+   "options": [
+    "Product Listing Page (PLP)",
+    "Product Detail Page (PDP)",
+    "Checkout page",
+    "Order confirmation page"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the autocomplete search feature do?",
+   "options": [
+    "Automatically places an order for the user",
+    "Suggests matching products and categories as the user types, before pressing enter",
+    "Corrects the user's payment details",
+    "Sorts results by price automatically"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "A search for 'sneekers' still returning results for 'sneakers' is an example of:",
+   "options": [
+    "Autocomplete",
+    "Relevance ranking",
+    "Typo tolerance",
+    "Visual search"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the recommended approach for 'No-Results Handling' in search?",
+   "options": [
+    "Show a blank page",
+    "Redirect the user to the home page",
+    "Ask the user to contact support",
+    "Suggest close alternatives instead of a dead end"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following are examples of facets in faceted navigation?",
+   "options": [
+    "Price range, brand, size, colour, rating and availability",
+    "Server name, IP address and port number",
+    "Login time, logout time and session ID",
+    "Warehouse, courier and invoice number"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What are 'applied filter chips'?",
+   "options": [
+    "Small images of products in the cart",
+    "Hidden filters used only by administrators",
+    "Active filters shown as removable tags above the results",
+    "Sorting options in the footer"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the 'live result count' feature do?",
+   "options": [
+    "Counts how many customers are online",
+    "Counts the items in the shopping cart",
+    "Shows the number of products sold today",
+    "The number of matching products updates instantly"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does a fluid grid layout use for column widths?",
+   "options": [
+    "Fixed pixel columns only",
+    "Proportional widths (%, fr) instead of fixed pixel columns",
+    "Random widths set by the browser",
+    "Widths based on the number of products"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which CSS feature uses breakpoints to adapt the layout to the available screen width?",
+   "options": [
+    "Media queries",
+    "Keyframe animations",
+    "Pseudo-elements",
+    "CSS variables"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the mobile-first approach involve?",
+   "options": [
+    "Designing only for mobile and ignoring desktop",
+    "Designing for desktop first, then shrinking the layout",
+    "Designing for the smallest screen and biggest constraints first, then progressively enhancing for larger screens",
+    "Building a separate mobile app instead of a website"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What minimum size does the lecture suggest for thumb-friendly buttons and links?",
+   "options": [
+    "About 10×10px",
+    "About 20×20px",
+    "About 30×30px",
+    "About 44×44px"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following supports a streamlined checkout on mobile?",
+   "options": [
+    "More form fields to collect extra data",
+    "Fewer form fields, autofill, and mobile wallets like Apple Pay or Google Pay",
+    "Forcing users to create an account first",
+    "Removing the payment step"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which techniques help keep pages fast on mobile networks?",
+   "options": [
+    "Compressed images and lazy loading",
+    "Larger uncompressed images",
+    "Autoplaying background videos",
+    "Loading all products at once"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following is a key difference between the desktop layout and the mobile layout in the lecture?",
+   "options": [
+    "Mobile shows more columns than desktop",
+    "Mobile removes the call-to-action",
+    "Columns collapse to one, the menu becomes a hamburger, and the CTA sticks to the bottom",
+    "Mobile uses smaller tap targets than desktop"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "According to the lecture, the success of an e-commerce website depends as much on design and usability as on:",
+   "options": [
+    "The size of the company",
+    "The number of products only",
+    "The brand of the web server",
+    "The underlying technology"
+   ],
+   "answer": 3,
+   "explanation": ""
+  }
+ ]
+}

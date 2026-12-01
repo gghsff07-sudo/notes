@@ -1,0 +1,559 @@
+{
+ "id": "wb-n7-50",
+ "title": "Application, Session & Presentation Layers - Part 2",
+ "category": "Computer Networks",
+ "source": "MCQ bank",
+ "storageKey": "quizbank:wb-n7-50",
+ "questions": [
+  {
+   "prompt": "What does the simplicity of POP3 do?",
+   "options": [
+    "Increases its features",
+    "Limits its usage",
+    "Makes it faster",
+    "Makes it more secure"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many mail servers does POP3 support for each mailbox?",
+   "options": [
+    "Only one",
+    "Two",
+    "Multiple",
+    "Unlimited"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does IMAP stand for?",
+   "options": [
+    "Internet Mail Access Protocol",
+    "Internet Message Access Protocol",
+    "Internal Message Access Protocol",
+    "International Mail Access Protocol"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which RFC defines IMAP?",
+   "options": [
+    "RFC 3501",
+    "RFC 821",
+    "RFC 5321",
+    "RFC 2616"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is IMAP used for?",
+   "options": [
+    "Sending emails only",
+    "Retrieving email messages from mail servers",
+    "Creating web pages",
+    "File compression"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Over what type of connection does IMAP work?",
+   "options": [
+    "Serial connection",
+    "TCP/IP connection",
+    "Wireless only",
+    "Bluetooth"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is IMAP designed to retrieve messages from?",
+   "options": [
+    "Only one mail server",
+    "Multiple mail servers",
+    "No mail servers",
+    "Only local storage"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which email services support IMAP or POP3?",
+   "options": [
+    "Only Gmail",
+    "Gmail, Outlook, and Yahoo Mail",
+    "Only Yahoo Mail",
+    "None of them"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does FTP stand for?",
+   "options": [
+    "Fast Transfer Protocol",
+    "File Transfer Protocol",
+    "Full Transfer Protocol",
+    "Final Transfer Protocol"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What type of networks can FTP easily transfer files between?",
+   "options": [
+    "Only same networks",
+    "Two different networks",
+    "No networks",
+    "Only wireless networks"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What can FTP do if connection is dropped?",
+   "options": [
+    "Start over completely",
+    "Resume file transfer sessions if configured appropriately",
+    "Cancel the transfer",
+    "Delete the file"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does FTP enable between geographically separated teams?",
+   "options": [
+    "Video calls",
+    "Collaboration",
+    "Social networking",
+    "Gaming"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Who developed the World Wide Web?",
+   "options": [
+    "Bill Gates",
+    "Tim Berners-Lee",
+    "Steve Jobs",
+    "Mark Zuckerberg"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "When was the WWW developed?",
+   "options": [
+    "1970s",
+    "1980s",
+    "1990s",
+    "2000s"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Where was the WWW developed?",
+   "options": [
+    "MIT",
+    "CERN Switzerland",
+    "Stanford University",
+    "Cambridge University"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the WWW described as?",
+   "options": [
+    "A single website",
+    "Complex web of websites and web pages connected through hypertexts",
+    "A type of browser",
+    "An operating system"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is hypertext?",
+   "options": [
+    "Fast text typing",
+    "Word or group of words linking to another web page",
+    "Encrypted text",
+    "Compressed text"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What made evolution from ARPANET to WWW possible?",
+   "options": [
+    "Only one invention",
+    "Achievements by researchers and computer scientists worldwide",
+    "Government funding only",
+    "Commercial interests"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the Session Layer do when sessions are disrupted?",
+   "options": [
+    "Terminates completely",
+    "Restarts sessions",
+    "Ignores the disruption",
+    "Sends error message"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the Session Layer do with idle sessions?",
+   "options": [
+    "Deletes them immediately",
+    "Can restart them after long periods",
+    "Ignores them",
+    "Converts them to active"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which layer performs data translation?",
+   "options": [
+    "Session Layer",
+    "Presentation Layer",
+    "Application Layer",
+    "Transport Layer"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which layer performs data compression?",
+   "options": [
+    "Network Layer",
+    "Presentation Layer",
+    "Physical Layer",
+    "Data Link Layer"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which layer performs data encryption?",
+   "options": [
+    "Transport Layer",
+    "Presentation Layer",
+    "Session Layer",
+    "Network Layer"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does TFTP stand for?",
+   "options": [
+    "Total File Transfer Protocol",
+    "Trivial File Transfer Protocol",
+    "Transport File Transfer Protocol",
+    "Technical File Transfer Protocol"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which layer do HTTP, FTP, TFTP, and DNS belong to?",
+   "options": [
+    "Transport Layer",
+    "Application Layer",
+    "Network Layer",
+    "Session Layer"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What retrieves mail from the user mailbox?",
+   "options": [
+    "SMTP agent",
+    "Message access agent",
+    "DNS server",
+    "HTTP client"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How does an organization select mail exchangers?",
+   "options": [
+    "Randomly",
+    "Selects one or more hosts to receive and send email",
+    "Uses only external services",
+    "Does not use mail exchangers"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What connects websites and web pages in WWW?",
+   "options": [
+    "Cables",
+    "Hypertexts",
+    "Routers",
+    "Switches"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Can hypertext link to pages on different websites?",
+   "options": [
+    "No, only same website",
+    "Yes, same or different websites",
+    "Only to home pages",
+    "Never to different sites"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What protocol do mail transfer agents use?",
+   "options": [
+    "FTP",
+    "SMTP",
+    "HTTP",
+    "POP3"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which protocol is primarily for retrieving emails, not sending?",
+   "options": [
+    "SMTP",
+    "POP3",
+    "HTTP",
+    "FTP"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the main difference between POP3 and IMAP?",
+   "options": [
+    "Speed only",
+    "IMAP supports multiple mail servers, POP3 only one",
+    "Security only",
+    "No difference"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which protocol is older: SMTP or POP3?",
+   "options": [
+    "POP3",
+    "SMTP (1982)",
+    "Both same age",
+    "Neither is old"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What layer handles dialog management?",
+   "options": [
+    "Application Layer",
+    "Session Layer",
+    "Presentation Layer",
+    "Transport Layer"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does DNS resolve?",
+   "options": [
+    "MAC to IP",
+    "Domain names to IP addresses",
+    "Port numbers",
+    "Email addresses"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Is DNS centralized or distributed?",
+   "options": [
+    "Centralized",
+    "Distributed",
+    "Peer-to-peer only",
+    "Cloud-based only"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What structure does DNS use?",
+   "options": [
+    "Flat structure",
+    "Hierarchical structure",
+    "Mesh structure",
+    "Ring structure"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which protocol is NOT secure by default?",
+   "options": [
+    "HTTPS",
+    "HTTP",
+    "SSL",
+    "TLS"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does GET in HTTP do?",
+   "options": [
+    "Sends data to server",
+    "Requests data from server",
+    "Deletes data",
+    "Updates data"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does POST in HTTP do?",
+   "options": [
+    "Requests data only",
+    "Sends data to server",
+    "Deletes data",
+    "Retrieves metadata"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does PUT in HTTP do?",
+   "options": [
+    "Requests data",
+    "Updates or creates resource",
+    "Deletes resource",
+    "Lists resources"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What can happen to HTTP messages?",
+   "options": [
+    "Always encrypted",
+    "Can be intercepted",
+    "Automatically compressed",
+    "Never delivered"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What makes HTTPS different from HTTP?",
+   "options": [
+    "Speed only",
+    "Uses authentication and encryption",
+    "Different port only",
+    "No difference"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What type of addressing system does email use?",
+   "options": [
+    "IP addresses only",
+    "Unique addresses with local part and domain name",
+    "MAC addresses",
+    "Port numbers only"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Where does all mail received for a user get stored?",
+   "options": [
+    "On sender's computer",
+    "In user mailbox on mail server",
+    "In router",
+    "In DNS server"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Do all modern email services support IMAP or POP3?",
+   "options": [
+    "No",
+    "Yes",
+    "Only Gmail",
+    "Only Yahoo"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Can FTP transfer files if connection is interrupted?",
+   "options": [
+    "No, must restart",
+    "Yes, can resume if configured properly",
+    "Only small files",
+    "Never possible"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the Application Layer provide between applications and network?",
+   "options": [
+    "Physical connection",
+    "Interface",
+    "Power supply",
+    "Storage"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many OSI model layers does TCP/IP Application Layer combine?",
+   "options": [
+    "Two",
+    "Three (Application, Presentation, Session)",
+    "Four",
+    "Five"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What was ARPANET?",
+   "options": [
+    "A web browser",
+    "Predecessor network to WWW",
+    "An email system",
+    "A protocol"
+   ],
+   "answer": 1,
+   "explanation": ""
+  }
+ ]
+}

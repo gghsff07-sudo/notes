@@ -1,0 +1,559 @@
+{
+ "id": "wb-4-50",
+ "title": "Data Structures and Algorithms ICT2113 - Lecture 2: Stacks",
+ "category": "Data Structures and Algorithms",
+ "source": "MCQ bank",
+ "storageKey": "quizbank:wb-4-50",
+ "questions": [
+  {
+   "prompt": "How does the lecture define an Abstract Data Type (ADT)?",
+   "options": [
+    "A diagram showing the layout of computer memory",
+    "A single primitive value like an integer or boolean",
+    "A finished array-based implementation of a stack",
+    "A collection of data and a set of operations on the data"
+   ],
+   "answer": 3,
+   "explanation": "An ADT is defined as a collection of data and a set of operations on the data."
+  },
+  {
+   "prompt": "What is the implementation of an abstract data type often referred to as?",
+   "options": [
+    "An operating system",
+    "A primitive data type",
+    "A machine instruction",
+    "A data structure"
+   ],
+   "answer": 3,
+   "explanation": "The implementation of an abstract data type is often referred to as a data structure."
+  },
+  {
+   "prompt": "Which examples does the lecture give of Primitive Data Structures?",
+   "options": [
+    "Integer, Float, Boolean, and Char",
+    "Stack, Queue, Tree, and Graph",
+    "Linked List, Tree, Graph, and Stack",
+    "Array, Vector, List, and Map"
+   ],
+   "answer": 0,
+   "explanation": "The lecture states Integer, Float, Boolean, Char etc. are all data structures known as Primitive Data Structures."
+  },
+  {
+   "prompt": "Which examples does the lecture give of Abstract Data Structures?",
+   "options": [
+    "Linked List, Tree, Graph, Stack, and Queue",
+    "Integer, Float, Boolean, and Char",
+    "Compiler, Interpreter, and Assembler",
+    "RAM, ROM, Cache, and Register"
+   ],
+   "answer": 0,
+   "explanation": "Linked List, Tree, Graph, Stack, and Queue are called Abstract Data Structures, providing an implementation-independent view of the data."
+  },
+  {
+   "prompt": "According to the Introduction slide, how many data items can a stack allow access to at once?",
+   "options": [
+    "Only one data item, the last item inserted",
+    "Exactly two data items at the same time",
+    "Any data item, chosen at random",
+    "All data items currently on the stack"
+   ],
+   "answer": 0,
+   "explanation": "The lecture states a stack allows access to only one data item, the last item inserted."
+  },
+  {
+   "prompt": "How does the 'Introduction Contd.' slide define a stack as a linear data structure?",
+   "options": [
+    "Accessed only through a separate index array",
+    "Accessed only from the exact middle of the structure",
+    "Accessed freely from both ends of the structure",
+    "Accessed only at one end, called the top of the stack"
+   ],
+   "answer": 3,
+   "explanation": "A stack is a linear data structure which can be accessed only at one of its ends (called top of the stack) for storing and retrieving data."
+  },
+  {
+   "prompt": "What real-world objects does a stack behave like, according to the lecture?",
+   "options": [
+    "A grid of numbered parking spaces",
+    "A tree with branches spreading outward",
+    "A row of books arranged on a shelf",
+    "A stack of plates or a stack of newspapers"
+   ],
+   "answer": 3,
+   "explanation": "The lecture states a stack behaves very much like the common stack of plates or stack of newspapers."
+  },
+  {
+   "prompt": "According to the lecture, what type of underlying architecture do most microprocessors use?",
+   "options": [
+    "A graph-based architecture",
+    "A purely queue-based architecture",
+    "A stack-based architecture",
+    "A tree-based architecture"
+   ],
+   "answer": 2,
+   "explanation": "The lecture states most microprocessors use a stack-based architecture."
+  },
+  {
+   "prompt": "According to the lecture, what happens to a method's return address and arguments when it is called?",
+   "options": [
+    "They are discarded immediately and never referenced again",
+    "They are written directly to secondary disk storage",
+    "They are pushed onto a stack, then popped off when it returns",
+    "They are stored permanently in a fixed memory register"
+   ],
+   "answer": 2,
+   "explanation": "When a method is called, its return address and arguments are pushed onto a stack, and when it returns they're popped off."
+  },
+  {
+   "prompt": "In what order are elements removed from a Stack, according to the lecture?",
+   "options": [
+    "In alphabetical order, regardless of insertion time",
+    "In the reverse order of that in which they were inserted",
+    "In a completely random, unpredictable order",
+    "In the same order in which they were inserted"
+   ],
+   "answer": 1,
+   "explanation": "Elements are removed from a Stack in the reverse order of that in which the elements were inserted into the Stack."
+  },
+  {
+   "prompt": "Where are insertions and deletions restricted from occurring on a stack, according to the lecture?",
+   "options": [
+    "From the Middle and at the End of the Stack",
+    "Only from the very bottom of the stack",
+    "Only from the very top of the stack",
+    "From nowhere; any position is always allowed"
+   ],
+   "answer": 0,
+   "explanation": "Insertions and Deletions are restricted from the Middle and at the End of a Stack."
+  },
+  {
+   "prompt": "What principle governs how elements are inserted and removed from a stack?",
+   "options": [
+    "Priority-based, according to element value",
+    "Random access, with no fixed principle",
+    "First-In-First-Out (FIFO)",
+    "Last-In-First-Out (LIFO)"
+   ],
+   "answer": 3,
+   "explanation": "The elements are inserted and removed according to the Last-In-First-Out (LIFO) principle."
+  },
+  {
+   "prompt": "What does adding an item to a Stack get called, according to the lecture?",
+   "options": [
+    "We LOAD it into the stack",
+    "We PUSH it into the stack",
+    "We POP it into the stack",
+    "We PEEK it into the stack"
+   ],
+   "answer": 1,
+   "explanation": "When we add an item to a Stack, we say that we PUSH it into the stack."
+  },
+  {
+   "prompt": "According to the lecture, where is the name 'STACK' derived from?",
+   "options": [
+    "A stack of books stored in a library",
+    "The spring-loaded, cafeteria plate dispenser",
+    "A pile of folded laundry in a basket",
+    "A vertical column of building floors"
+   ],
+   "answer": 1,
+   "explanation": "The name 'STACK' is derived from the spring-loaded, cafeteria plate dispenser."
+  },
+  {
+   "prompt": "Which example does the lecture give of a stack used in internet web browsers?",
+   "options": [
+    "Compressing images before they are displayed",
+    "Rendering the visual layout of a webpage",
+    "Storing addresses of recently visited sites",
+    "Encrypting data sent over the network"
+   ],
+   "answer": 2,
+   "explanation": "The lecture gives internet web browsers storing addresses of recently visited sites as an example use of a stack."
+  },
+  {
+   "prompt": "According to the 'Implementing a stack' slide, what is the stack implementation typically based on?",
+   "options": [
+    "A binary search tree",
+    "A single linked node",
+    "A hash table",
+    "An array"
+   ],
+   "answer": 3,
+   "explanation": "The stack implementation is based on an array, though access to it is restricted compared to a normal array."
+  },
+  {
+   "prompt": "Before removing (popping) an item from the stack, what should be checked first, according to the lecture?",
+   "options": [
+    "Whether the item is a duplicate value",
+    "Whether the stack is completely full",
+    "Whether the stack is empty",
+    "Whether the array has been sorted"
+   ],
+   "answer": 2,
+   "explanation": "The lecture states we should first check if the stack is empty before removing an item."
+  },
+  {
+   "prompt": "According to the lecture, after popping an element, what happens to the 'top' variable?",
+   "options": [
+    "It remains completely unchanged",
+    "It is reset back to zero",
+    "It is decremented by 1",
+    "It is incremented by 1"
+   ],
+   "answer": 2,
+   "explanation": "If the stack isn't empty, the element at the top is returned and 'top' is decremented by 1."
+  },
+  {
+   "prompt": "In the Stack Specification slide, what does 'MAX_ITEMS' represent?",
+   "options": [
+    "The minimum number of items the stack requires",
+    "The data type of the items stored on the stack",
+    "The max number of items that might be on the stack",
+    "The current number of items on the stack"
+   ],
+   "answer": 2,
+   "explanation": "MAX_ITEMS is defined as the max number of items that might be on the stack."
+  },
+  {
+   "prompt": "According to the Stack Specification, which five operations are listed?",
+   "options": [
+    "MakeEmpty, IsEmpty, IsFull, Push, and Pop",
+    "Sort, Search, Insert, Delete, and Merge",
+    "Compile, Link, Load, Execute, and Halt",
+    "Read, Write, Open, Close, and Save"
+   ],
+   "answer": 0,
+   "explanation": "The Stack Specification lists the operations: MakeEmpty, Boolean IsEmpty, Boolean IsFull, Push, and Pop."
+  },
+  {
+   "prompt": "According to the lecture's specification, what is the precondition for the Push operation?",
+   "options": [
+    "The stack has already been sorted in order",
+    "The stack contains exactly one item already",
+    "The stack has been initialized and is not empty",
+    "The stack has been initialized and is not full"
+   ],
+   "answer": 3,
+   "explanation": "The precondition for Push is: Stack has been initialized and is not full."
+  },
+  {
+   "prompt": "According to the lecture's specification, what is the precondition for the Pop operation?",
+   "options": [
+    "The stack has never had any items pushed onto it",
+    "The stack has been initialized and is not empty",
+    "The stack contains at least two distinct items",
+    "The stack has been initialized and is not full"
+   ],
+   "answer": 1,
+   "explanation": "The precondition for Pop is: Stack has been initialized and is not empty."
+  },
+  {
+   "prompt": "According to the lecture, what are the three different ways listed to implement a stack?",
+   "options": [
+    "Vector, queue, and priority queue",
+    "Linked list, graph, and heap",
+    "Array, vector, and linked list",
+    "Array, hash table, and binary tree"
+   ],
+   "answer": 2,
+   "explanation": "The lecture lists at least three different ways to implement a stack: array, vector, and linked list."
+  },
+  {
+   "prompt": "According to the lecture, what is an advantage of implementing a stack using an array?",
+   "options": [
+    "It has no restrictions on access at all",
+    "It has constant time for every operation",
+    "It offers the best performance",
+    "It can grow to an infinite size"
+   ],
+   "answer": 2,
+   "explanation": "The advantage of an array-based stack implementation given in the lecture is best performance."
+  },
+  {
+   "prompt": "According to the lecture, what is the disadvantage of implementing a stack using an array?",
+   "options": [
+    "It has a fixed size",
+    "It has the slowest performance of all methods",
+    "It requires a separate sorting step before use",
+    "It cannot support the push operation at all"
+   ],
+   "answer": 0,
+   "explanation": "The disadvantage of an array-based stack implementation given in the lecture is fixed size."
+  },
+  {
+   "prompt": "In the array-based stack implementation, what happens if push() is called when the array is full?",
+   "options": [
+    "push() automatically resizes the array",
+    "push() returns false",
+    "push() silently overwrites the first element",
+    "push() throws a stack-overflow interrupt signal"
+   ],
+   "answer": 1,
+   "explanation": "If the array is full, push() returns false; otherwise it adds the item into the correct spot."
+  },
+  {
+   "prompt": "According to the lecture, what advantages does a linked-list-based stack implementation offer?",
+   "options": [
+    "Best raw performance, but with a fixed maximum size",
+    "Slowest performance, but unlimited growth in size",
+    "No advantages at all compared to array implementations",
+    "Constant time to push or pop, and can grow infinitely"
+   ],
+   "answer": 3,
+   "explanation": "The linked list implementation's advantages are: always constant time to push or pop an element, and can grow to an infinite size."
+  },
+  {
+   "prompt": "According to the lecture, what disadvantage does a linked-list-based stack implementation have?",
+   "options": [
+    "The common case is the slowest of all the implementations",
+    "It requires the data to already be sorted first",
+    "It cannot support constant-time push operations",
+    "It has a strictly fixed size that cannot change"
+   ],
+   "answer": 0,
+   "explanation": "The disadvantage of the linked list implementation given is: the common case is the slowest of all the implementations."
+  },
+  {
+   "prompt": "In the 'Stack Specification (revisit)' slide, what does the Peek operation do?",
+   "options": [
+    "Adds a completely new element to the top",
+    "Gets the value of the top element without removing it",
+    "Checks whether the stack is currently full",
+    "Removes the top element and returns its value"
+   ],
+   "answer": 1,
+   "explanation": "Peek is defined as: Get the value of the top element without removing it."
+  },
+  {
+   "prompt": "According to the 'How stack works' slide, what happens to TOP when pushing an element?",
+   "options": [
+    "TOP stays the same, only the array's size changes",
+    "TOP is reset to -1 before the new element is placed",
+    "TOP is decreased, and the new element replaces the old top",
+    "TOP is increased, and the new element is placed there"
+   ],
+   "answer": 3,
+   "explanation": "On pushing an element, we increase the value of TOP and place the new element in the position pointed to by TOP."
+  },
+  {
+   "prompt": "In the INIT_STACK algorithm, what is the very first step?",
+   "options": [
+    "STACK is cleared of all values",
+    "TOP is set to MAX",
+    "TOP is set to -1",
+    "An error message is printed to the user"
+   ],
+   "answer": 2,
+   "explanation": "The INIT_STACK algorithm's first step is: TOP := -1."
+  },
+  {
+   "prompt": "In the Push algorithm, what condition causes 'Stack is full' to be printed?",
+   "options": [
+    "When ITEM is an invalid data type",
+    "When TOP equals MAX",
+    "When TOP equals zero exactly",
+    "When TOP equals -1"
+   ],
+   "answer": 1,
+   "explanation": "The Push algorithm states: IF TOP = MAX then Print 'Stack is full'; Exit."
+  },
+  {
+   "prompt": "In the Push algorithm, what are the steps taken when the stack is not full?",
+   "options": [
+    "TOP is incremented, then the item is stored at STACK(TOP)",
+    "The entire stack array is reversed in place",
+    "TOP is reset to -1, then the item is discarded",
+    "The item is stored first, then TOP is decremented"
+   ],
+   "answer": 0,
+   "explanation": "Otherwise: TOP := TOP + 1 (increment TOP), then STACK(TOP) := ITEM."
+  },
+  {
+   "prompt": "In the Pop algorithm, what condition causes 'Stack is empty' to be printed?",
+   "options": [
+    "When TOP equals MAX",
+    "When TOP equals -1",
+    "When ITEM is currently undefined",
+    "When STACK contains exactly one element"
+   ],
+   "answer": 1,
+   "explanation": "The POP_STACK algorithm states: IF TOP = -1 then Print 'Stack is empty'; Exit."
+  },
+  {
+   "prompt": "In the Pop algorithm, what happens when the stack is not empty?",
+   "options": [
+    "ITEM is set to STACK(TOP), then TOP is decremented by 1",
+    "The whole array is cleared, then TOP is reset to -1",
+    "A new item is pushed before anything is removed",
+    "ITEM is discarded, then TOP is incremented by 1"
+   ],
+   "answer": 0,
+   "explanation": "Otherwise: ITEM := STACK(TOP), then TOP := TOP - 1."
+  },
+  {
+   "prompt": "In the IS_FULL algorithm, what does STATUS become when TOP equals MAX?",
+   "options": [
+    "STATUS := -1",
+    "STATUS := false",
+    "STATUS remains undefined",
+    "STATUS := true"
+   ],
+   "answer": 3,
+   "explanation": "The IS_FULL algorithm states: IF TOP = MAX then STATUS := true."
+  },
+  {
+   "prompt": "According to the Visual Representation of Stack slides, what is the value of Top when the Stack is Empty?",
+   "options": [
+    "-1",
+    "0",
+    "6",
+    "5"
+   ],
+   "answer": 0,
+   "explanation": "The lecture states whenever the Stack is Empty, the position of the topmost element is -1."
+  },
+  {
+   "prompt": "According to the 'Position of Top and Its Value' table, what does Top position N-1 indicate?",
+   "options": [
+    "The stack is said to be Empty",
+    "The stack is said to be Full",
+    "The first element was just added",
+    "The stack has overflowed"
+   ],
+   "answer": 1,
+   "explanation": "The table states: Position of Top = N-1 means Stack is said to Full."
+  },
+  {
+   "prompt": "Which four uses of the stack are listed on the 'Uses of the stack' slide?",
+   "options": [
+    "Formatting disks, installing software, booting systems, and logging errors",
+    "Rendering graphics, playing audio, encrypting files, and networking",
+    "Converting numeric characters, reversing strings, evaluating expressions, and recursion",
+    "Sorting arrays, searching lists, merging files, and compressing data"
+   ],
+   "answer": 2,
+   "explanation": "The lecture lists: converting numeric characters to integers, reversing character strings, evaluating arithmetic expressions, and implementing recursion."
+  },
+  {
+   "prompt": "How does the lecture explain reversing a word using a stack?",
+   "options": [
+    "Split the word into two halves and swap them",
+    "Put the letters in a stack and pop them out in reverse order",
+    "Sort the letters alphabetically before printing them",
+    "Store the letters in an array and print them forwards"
+   ],
+   "answer": 1,
+   "explanation": "To reverse a word, put all the letters in a stack and pop them out; because of LIFO order, you get the letters in reverse order."
+  },
+  {
+   "prompt": "How do compilers use a stack, according to the lecture?",
+   "options": [
+    "To compress the final compiled executable file",
+    "To detect syntax errors in variable naming",
+    "To store the entire source code file in memory",
+    "To calculate expression values by converting to prefix or postfix"
+   ],
+   "answer": 3,
+   "explanation": "Compilers use a stack to calculate the value of expressions by converting the expression to prefix or postfix form."
+  },
+  {
+   "prompt": "How does a browser's back button use a stack, according to the lecture?",
+   "options": [
+    "It saves visited URLs, popping the current one to reveal the previous",
+    "It stores only the very first page visited in the session",
+    "It saves visited URLs in a queue, removing the oldest first",
+    "It stores bookmarks, not the browsing history at all"
+   ],
+   "answer": 0,
+   "explanation": "The back button saves URLs in a stack; pressing back removes the current URL from the stack, revealing the previous URL."
+  },
+  {
+   "prompt": "What is 'infix' notation, according to the lecture's example with B * C?",
+   "options": [
+    "Notation where the operator comes before both operands",
+    "Notation where operators are never written at all",
+    "Notation where the operator sits between the two operands",
+    "Notation where the operator comes after both operands"
+   ],
+   "answer": 2,
+   "explanation": "Infix notation is when the operator appears between the two operands it works on, as in B * C."
+  },
+  {
+   "prompt": "What is the postfix form of the infix expression A + B, according to the lecture's table?",
+   "options": [
+    "+AB",
+    "AB+",
+    "BA+",
+    "A+B"
+   ],
+   "answer": 1,
+   "explanation": "The lecture's table shows the infix expression A+B converts to the postfix expression AB+."
+  },
+  {
+   "prompt": "What is the prefix form of the infix expression A + B, according to the lecture's table?",
+   "options": [
+    "+AB",
+    "BA+",
+    "AB+",
+    "A+B"
+   ],
+   "answer": 0,
+   "explanation": "The lecture's table shows the infix expression A+B converts to the prefix expression +AB."
+  },
+  {
+   "prompt": "According to the precedence order given (highest to lowest), which operator has the highest precedence?",
+   "options": [
+    "Exponentiation (^)",
+    "Multiplication/division (*, /)",
+    "Parentheses always outrank every operator",
+    "Addition/subtraction (+, -)"
+   ],
+   "answer": 0,
+   "explanation": "The order of precedence from highest to lowest is: Exponentiation, then Multiplication/division, then Addition/subtraction."
+  },
+  {
+   "prompt": "According to the lecture, in what direction is parenthesizing done for operators of the same precedence, except exponentiation?",
+   "options": [
+    "Right to left",
+    "From the innermost expression outward only",
+    "In a random, unspecified order",
+    "Left to right"
+   ],
+   "answer": 3,
+   "explanation": "If the same order operators are encountered multiple times, the one in the leftmost is parenthesized first, except for exponentiation, which is done right to left."
+  },
+  {
+   "prompt": "According to the lecture, what happens when an operand is encountered while evaluating an expression using a stack?",
+   "options": [
+    "It is pushed onto the stack",
+    "It is immediately popped and discarded",
+    "It is written directly to the final output",
+    "It is multiplied by the previous top element"
+   ],
+   "answer": 0,
+   "explanation": "When encountering an operand, the algorithm pushes it onto the stack."
+  },
+  {
+   "prompt": "According to the lecture, what happens when an operator is encountered while evaluating an expression using a stack?",
+   "options": [
+    "The operator itself is pushed onto the stack for later use",
+    "The entire stack is immediately cleared and reset",
+    "Two operands are popped, the result is evaluated, and it is pushed back",
+    "Only one operand is popped and returned as the answer"
+   ],
+   "answer": 2,
+   "explanation": "When encountering an operator, the algorithm pops two operands, evaluates the result, and pushes it back onto the stack."
+  },
+  {
+   "prompt": "In the worked example evaluating the postfix expression '1 2 4 * + 3 +', what is the final result?",
+   "options": [
+    "12",
+    "8",
+    "7",
+    "9"
+   ],
+   "answer": 0,
+   "explanation": "The worked example shows the final result is 12, which lies on top of the stack at the end of the calculation."
+  }
+ ]
+}

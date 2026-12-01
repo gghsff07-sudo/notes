@@ -1,0 +1,449 @@
+{
+ "id": "wb-oop2b-40",
+ "title": "Classes and Objects - Lesson 02 Part 02",
+ "category": "Object Oriented Programming",
+ "source": "MCQ bank",
+ "storageKey": "quizbank:wb-oop2b-40",
+ "questions": [
+  {
+   "prompt": "In the Account class example, why does `a=a; b=b;` inside setData fail to update the object's values?",
+   "options": [
+    "Because the method is declared public",
+    "Because both the local and instance variables have the same name",
+    "Because int cannot be assigned inside a method",
+    "Because the class has no constructor"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the solution given for the local/instance variable name clash in the Account example?",
+   "options": [
+    "Use the 'static' keyword on the fields",
+    "Use the 'this' reference, e.g. this.a = a;",
+    "Rename the class",
+    "Make the method private"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the 'this' keyword represent?",
+   "options": [
+    "A reference that every object has to itself",
+    "A reference to the parent class",
+    "A reference to the main method",
+    "A reference to the package"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "In `this.a = a;`, which side becomes the instance variable and which becomes the local variable?",
+   "options": [
+    "Left-hand side is the local variable, right-hand side is the instance variable",
+    "Left-hand side becomes the instance variable, right-hand side becomes the local variable",
+    "Both sides refer to the instance variable",
+    "Both sides refer to the local variable"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Where can the 'this' keyword be used?",
+   "options": [
+    "Only inside the main method",
+    "In the body of a class constructor or method, to refer to the current object",
+    "Only inside static methods",
+    "Only in interface declarations"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "When using 'this' to call another constructor, where must that call appear?",
+   "options": [
+    "Anywhere inside the constructor body",
+    "In the very first statement of the constructor",
+    "In the last statement of the constructor",
+    "Outside the constructor"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many other constructors can a single constructor call directly using 'this'?",
+   "options": [
+    "None",
+    "Only one other constructor, but constructors can be chained",
+    "Exactly two",
+    "Any number, in any order"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What restriction applies to chained constructor calls?",
+   "options": [
+    "You can't create loops in which constructors call one another",
+    "Chained constructors must all be private",
+    "Chained constructors must have the same parameters",
+    "Chaining is only allowed in static classes"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is Constructor Chaining?",
+   "options": [
+    "Linking two classes with the extends keyword",
+    "The ability to call a constructor inside another constructor",
+    "Creating several objects in a loop",
+    "Declaring multiple constructors with the same signature"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which keyword is used for constructor chaining within the SAME class?",
+   "options": [
+    "super",
+    "this",
+    "new",
+    "static"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which keyword is used for constructor chaining to ANOTHER class (to be discussed under Inheritance)?",
+   "options": [
+    "this",
+    "extends",
+    "super",
+    "implements"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is an Initializer block?",
+   "options": [
+    "A block of code placed inside a constructor",
+    "A lonely block of code placed outside any method, constructor, or other block of code",
+    "A method that must be called manually",
+    "A special type of import statement"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "When are initializer blocks executed?",
+   "options": [
+    "Only when the default constructor is used",
+    "Whenever an instance of a class is created, regardless of which constructor is used",
+    "Only once, when the program starts",
+    "Only when explicitly called by name"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "If a class contains more than one initializer, in what order are they executed?",
+   "options": [
+    "In reverse order of appearance",
+    "In the order in which they appear in the program",
+    "In alphabetical order",
+    "In random order determined by the JVM"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "When are initializers executed in relation to constructors?",
+   "options": [
+    "Initializers are executed before any class constructors",
+    "Initializers are executed after all constructors",
+    "Initializers replace the constructor entirely",
+    "Initializers and constructors run at the same time"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the special kind of initializer block that lets you initialize static fields called?",
+   "options": [
+    "An instance initializer",
+    "A static initializer",
+    "A constructor initializer",
+    "A final initializer"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is an Anonymous object in Java?",
+   "options": [
+    "An object stored in a private field",
+    "An object which has no reference",
+    "An object created inside a constructor",
+    "An object with no methods"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which statement calls the fact(5) method through an anonymous object?",
+   "options": [
+    "Calculation c = new Calculation(); c.fact(5);",
+    "new Calculation().fact(5);",
+    "Calculation.fact(5);",
+    "fact(5).new Calculation();"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following is a way an object can become unreferenced?",
+   "options": [
+    "By calling its constructor a second time",
+    "By nulling the reference, e.g. e = null;",
+    "By making the class public",
+    "By adding a new field to the class"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the code `Employee e1=new Employee(); Employee e2=new Employee(); e1=e2;`, what happens?",
+   "options": [
+    "Both objects are destroyed immediately",
+    "The first object referred to by e1 becomes available for garbage collection",
+    "e2 becomes unreferenced",
+    "A compilation error occurs"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In Java, what does the term 'garbage' mean?",
+   "options": [
+    "Syntax errors",
+    "Unreferenced objects",
+    "Unused classes",
+    "Deprecated methods"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is Garbage Collection?",
+   "options": [
+    "The process of reclaiming the runtime unused memory automatically",
+    "The process of compiling source code",
+    "A manual method to free memory that the programmer must call",
+    "A way to store objects on disk"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following is an advantage of the Java Garbage Collector?",
+   "options": [
+    "It requires the programmer to write cleanup code",
+    "It is done automatically by the garbage collector (a part of JVM), so no extra effort is needed",
+    "It prevents objects from ever being created",
+    "It speeds up the compiler"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the term 'static' mean in Java?",
+   "options": [
+    "A field or method that is associated with the class itself, not with a particular instance",
+    "A field that can never be changed",
+    "A method that runs only once per object",
+    "A class that cannot be compiled"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "How do you access a static field or method?",
+   "options": [
+    "By creating an instance of the class first",
+    "By specifying the class name, not a variable that references an object",
+    "Only from within a constructor",
+    "Only through the 'this' keyword"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following is listed as a common use of static fields and methods?",
+   "options": [
+    "To keep count of how many instances of a class have been created",
+    "To prevent the class from compiling",
+    "To make all fields private automatically",
+    "To force garbage collection"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which statement about the static keyword and variables is correct?",
+   "options": [
+    "Both fields and local variables can be static",
+    "Fields can be static, but local variables can't",
+    "Only local variables can be static",
+    "Neither fields nor local variables can be static"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "When are static fields created and initialized?",
+   "options": [
+    "Every time an object is destroyed",
+    "When the class is first loaded — when a static member is referred to or when an instance is created, whichever comes first",
+    "Only when the main method finishes",
+    "Only when explicitly requested by the programmer"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the best-known static method in Java?",
+   "options": [
+    "toString",
+    "main",
+    "equals",
+    "run"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which statement about accessing members from a static method is correct?",
+   "options": [
+    "A static method can freely access non-static methods and fields",
+    "You can't access a non-static method or field from a static method, because the static method has no instance of the class to reference",
+    "Static methods can only access other static methods, never static fields",
+    "Static methods cannot access anything at all"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "According to the 'What can call what?' table, can an instance method call a static method or variable?",
+   "options": [
+    "No, it is illegal",
+    "Yes, using the classname or a reference variable",
+    "Yes, but only inside a constructor",
+    "Only if the static member is public"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "According to the 'What can call what?' table, can a static method call an instance method or variable?",
+   "options": [
+    "Yes, using the classname",
+    "Yes, using a reference variable",
+    "No, it is not legal",
+    "Only if the instance method is public"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the correct syntax for a static initializer?",
+   "options": [
+    "static() { statements }",
+    "static { statements }",
+    "initializer static { statements }",
+    "public static init { statements }"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "When are static initializers executed?",
+   "options": [
+    "The first time you access a static member, or the first time you create an instance — and before the constructor is executed",
+    "Only after all constructors have finished",
+    "Every time any method of the class is called",
+    "Only when the program terminates"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "How do you prevent a class from being instantiated?",
+   "options": [
+    "By removing all its fields",
+    "By providing a single private constructor",
+    "By declaring the class as static",
+    "By omitting the main method"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What happens if you don't provide a constructor in your class?",
+   "options": [
+    "The class cannot be instantiated at all",
+    "Java automatically inserts a default constructor, which happens to be public",
+    "Java inserts a private constructor",
+    "The code fails to compile"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which class is given as an example of why you might want to prevent instantiation?",
+   "options": [
+    "String class",
+    "Math class",
+    "Object class",
+    "Scanner class"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "According to the Summary of Access Modifiers, which modifier allows access from a member in another class in the same package?",
+   "options": [
+    "Only public",
+    "Default (package private), protected and public — but not private",
+    "Only private",
+    "None of them"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "According to the Summary of Access Modifiers, which modifier allows access from a method/field in a non-superclass class in a different package?",
+   "options": [
+    "private",
+    "default (package private)",
+    "protected",
+    "public"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the homework on Order of Initialization, what is initialized first if there is a superclass?",
+   "options": [
+    "The constructor",
+    "The superclass",
+    "Instance variable declarations",
+    "Static initializers"
+   ],
+   "answer": 1,
+   "explanation": ""
+  }
+ ]
+}

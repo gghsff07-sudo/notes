@@ -1,0 +1,713 @@
+{
+ "id": "wb-external-memory-tech-64",
+ "title": "External Memory Technologies",
+ "category": "Computer Architecture",
+ "source": "MCQ bank",
+ "storageKey": "quizbank:wb-external-memory-tech-64",
+ "questions": [
+  {
+   "prompt": "What are the three types of external memory covered?",
+   "options": [
+    "RAM, ROM, and Cache",
+    "Magnetic Disk, Optical Disk, and Magnetic Tape",
+    "SRAM, DRAM, and Flash",
+    "Primary, Secondary, and Tertiary"
+   ],
+   "answer": 1,
+   "explanation": "The three types of external memory are Magnetic Disk, Optical Disk, and Magnetic Tape."
+  },
+  {
+   "prompt": "What is a magnetic disk platter constructed of?",
+   "options": [
+    "Magnetic material only",
+    "Nonmagnetic substrate coated with magnetizable material",
+    "Glass substrate only",
+    "Aluminum core with copper coating"
+   ],
+   "answer": 1,
+   "explanation": "A disk is a circular platter constructed of nonmagnetic material (substrate) coated with a magnetizable material."
+  },
+  {
+   "prompt": "What material has traditionally been used for disk substrates?",
+   "options": [
+    "Glass only",
+    "Plastic polymers",
+    "Aluminum or aluminum alloy",
+    "Steel alloys"
+   ],
+   "answer": 2,
+   "explanation": "Traditionally, the substrate has been an aluminum or aluminum alloy material."
+  },
+  {
+   "prompt": "What is a benefit of glass substrates for magnetic disks?",
+   "options": [
+    "Lower manufacturing cost",
+    "Improvement in uniformity of the magnetic film surface",
+    "Faster rotation speeds",
+    "Greater flexibility"
+   ],
+   "answer": 1,
+   "explanation": "Glass substrate provides improvement in the uniformity of the magnetic film surface to increase disk reliability."
+  },
+  {
+   "prompt": "What do glass substrates help reduce in magnetic disks?",
+   "options": [
+    "Manufacturing time",
+    "Power consumption",
+    "Read-write errors",
+    "Physical size"
+   ],
+   "answer": 2,
+   "explanation": "Glass substrates provide a significant reduction in overall surface defects to help reduce read-write errors."
+  },
+  {
+   "prompt": "What are the concentric rings on a disk platter called?",
+   "options": [
+    "Sectors",
+    "Tracks",
+    "Cylinders",
+    "Blocks"
+   ],
+   "answer": 1,
+   "explanation": "Data is organized on the platter in a concentric set of rings called tracks."
+  },
+  {
+   "prompt": "How wide is each track relative to the head?",
+   "options": [
+    "Twice as wide",
+    "Half as wide",
+    "The same width",
+    "Variable width"
+   ],
+   "answer": 2,
+   "explanation": "Each track is the same width as the head."
+  },
+  {
+   "prompt": "Approximately how many tracks are there per disk surface?",
+   "options": [
+    "Hundreds",
+    "Thousands",
+    "Tens",
+    "Millions"
+   ],
+   "answer": 1,
+   "explanation": "There are thousands of tracks per surface."
+  },
+  {
+   "prompt": "What are adjacent tracks separated by?",
+   "options": [
+    "Sector gaps",
+    "Intertrack gaps",
+    "Guard bands",
+    "Buffer zones"
+   ],
+   "answer": 1,
+   "explanation": "Adjacent tracks are separated by intertrack gaps."
+  },
+  {
+   "prompt": "Why are intertrack gaps used?",
+   "options": [
+    "To increase storage capacity",
+    "To prevent errors due to misalignment or interference",
+    "To speed up rotation",
+    "To reduce power consumption"
+   ],
+   "answer": 1,
+   "explanation": "Intertrack gaps prevent or minimize errors due to misalignment of the head or interference of magnetic fields."
+  },
+  {
+   "prompt": "In what units is data transferred to and from the disk?",
+   "options": [
+    "Tracks",
+    "Sectors",
+    "Cylinders",
+    "Bytes"
+   ],
+   "answer": 1,
+   "explanation": "Data are transferred to and from the disk in sectors."
+  },
+  {
+   "prompt": "How does a bit near the center of a rotating disk compare to one on the outside?",
+   "options": [
+    "Travels at the same speed",
+    "Travels faster",
+    "Travels slower",
+    "Doesn't move"
+   ],
+   "answer": 2,
+   "explanation": "A bit near the center travels past a fixed point slower than a bit on the outside."
+  },
+  {
+   "prompt": "What does CAV stand for?",
+   "options": [
+    "Computer Access Volume",
+    "Constant Angular Velocity",
+    "Central Access Vector",
+    "Continuous Aligned Values"
+   ],
+   "answer": 1,
+   "explanation": "CAV stands for Constant Angular Velocity."
+  },
+  {
+   "prompt": "In CAV, how is the disk divided?",
+   "options": [
+    "Into concentric zones only",
+    "Into pie-shaped sectors and circular tracks",
+    "Into uniform blocks",
+    "Into spiral paths"
+   ],
+   "answer": 1,
+   "explanation": "In CAV, the disk is divided into pie-shaped sectors and circular tracks."
+  },
+  {
+   "prompt": "What is an advantage of using CAV?",
+   "options": [
+    "Maximum storage capacity",
+    "Individual blocks can be directly addressed by track and sector",
+    "Uniform bit density",
+    "Faster access times"
+   ],
+   "answer": 1,
+   "explanation": "The advantage of CAV is that individual blocks of data can be directly addressed by track and sector."
+  },
+  {
+   "prompt": "What is a disadvantage of CAV?",
+   "options": [
+    "Cannot directly address blocks",
+    "Limited storage capacity due to same data on all tracks",
+    "Requires variable speed rotation",
+    "Too expensive"
+   ],
+   "answer": 1,
+   "explanation": "CAV's disadvantage is that the amount of data on long outer tracks is only the same as on short inner tracks, limiting storage capacity."
+  },
+  {
+   "prompt": "What does MZR stand for?",
+   "options": [
+    "Maximum Zone Recording",
+    "Multiple Zone Recording",
+    "Magnetic Zone Regulation",
+    "Multi-level Zone Reading"
+   ],
+   "answer": 1,
+   "explanation": "MZR stands for Multiple Zone Recording."
+  },
+  {
+   "prompt": "How many zones are typical in MZR?",
+   "options": [
+    "8 zones",
+    "16 zones",
+    "32 zones",
+    "64 zones"
+   ],
+   "answer": 1,
+   "explanation": "In MZR, 16 zones is typical."
+  },
+  {
+   "prompt": "In MZR, what is constant within a zone?",
+   "options": [
+    "Rotation speed",
+    "Number of bits per track",
+    "Track width",
+    "Sector size"
+   ],
+   "answer": 1,
+   "explanation": "Within a zone in MZR, the number of bits per track is constant."
+  },
+  {
+   "prompt": "Which zones contain more bits in MZR?",
+   "options": [
+    "Inner zones",
+    "Middle zones",
+    "All zones are equal",
+    "Zones remoter from the center"
+   ],
+   "answer": 3,
+   "explanation": "Zones remoter from the center contain more bits (more sectors) than zones closer to the center."
+  },
+  {
+   "prompt": "What is the tradeoff of using MZR?",
+   "options": [
+    "Lower storage capacity",
+    "Greater storage capacity at expense of more complex circuitry",
+    "Slower access times",
+    "Higher power consumption"
+   ],
+   "answer": 1,
+   "explanation": "MZR allows for greater overall storage capacity at the expense of somewhat more complex circuitry."
+  },
+  {
+   "prompt": "In a fixed-head disk, how many read-write heads are there?",
+   "options": [
+    "One per disk",
+    "One per platter",
+    "One per track",
+    "One per sector"
+   ],
+   "answer": 2,
+   "explanation": "In a fixed-head disk, there is one read-write head per track."
+  },
+  {
+   "prompt": "Are fixed-head disk systems common today?",
+   "options": [
+    "Yes, very common",
+    "No, they are rare",
+    "Only in servers",
+    "Only in mobile devices"
+   ],
+   "answer": 1,
+   "explanation": "Fixed-head disk systems are rare today."
+  },
+  {
+   "prompt": "How many read-write heads are in a movable-head disk?",
+   "options": [
+    "One per track",
+    "Multiple heads",
+    "Only one",
+    "Two per platter"
+   ],
+   "answer": 2,
+   "explanation": "In a movable-head disk, there is only one read-write head."
+  },
+  {
+   "prompt": "Can a nonremovable disk be removed from the drive?",
+   "options": [
+    "Yes, easily removed",
+    "No, permanently mounted",
+    "Yes, with special tools",
+    "Only by technicians"
+   ],
+   "answer": 1,
+   "explanation": "A nonremovable disk is permanently mounted in the disk drive."
+  },
+  {
+   "prompt": "What is an example of a nonremovable disk?",
+   "options": [
+    "USB flash drive",
+    "CD-ROM",
+    "Hard disk in a personal computer",
+    "Floppy disk"
+   ],
+   "answer": 2,
+   "explanation": "The hard disk in a personal computer is a nonremovable disk."
+  },
+  {
+   "prompt": "To how many sides is the magnetizable coating applied in double-sided disks?",
+   "options": [
+    "One side",
+    "Both sides",
+    "Three sides",
+    "Four sides"
+   ],
+   "answer": 1,
+   "explanation": "For double-sided disks, the magnetizable coating is applied to both sides of the platter."
+  },
+  {
+   "prompt": "In multiple-platter disks, how many read-write heads are there?",
+   "options": [
+    "One total",
+    "One per disk drive",
+    "One per platter surface",
+    "Two per platter"
+   ],
+   "answer": 2,
+   "explanation": "Multiple-platter disks have one read-write head per platter surface."
+  },
+  {
+   "prompt": "In multiple-platter systems, how are all the heads fixed?",
+   "options": [
+    "Independently movable",
+    "Fixed at different distances",
+    "Mechanically fixed at same distance from center",
+    "Randomly positioned"
+   ],
+   "answer": 2,
+   "explanation": "All heads are mechanically fixed so that all are at the same distance from the center and move together."
+  },
+  {
+   "prompt": "What is a cylinder in disk terminology?",
+   "options": [
+    "The disk platter shape",
+    "Set of all tracks in same relative position on platters",
+    "The disk drive casing",
+    "The rotation mechanism"
+   ],
+   "answer": 1,
+   "explanation": "A cylinder is the set of all the tracks in the same relative position on the platter."
+  },
+  {
+   "prompt": "How does secondary storage performance compare to processors and main memory?",
+   "options": [
+    "Much faster",
+    "Considerably less",
+    "About the same",
+    "Slightly faster"
+   ],
+   "answer": 1,
+   "explanation": "Secondary storage performance is considerably less than the rate for processors and main memory."
+  },
+  {
+   "prompt": "What was developed to address the performance mismatch?",
+   "options": [
+    "Faster single disks",
+    "Arrays of disks operating independently and in parallel",
+    "Optical storage",
+    "Magnetic tape"
+   ],
+   "answer": 1,
+   "explanation": "Arrays of disks that operate independently and in parallel were developed to address the mismatch."
+  },
+  {
+   "prompt": "What does RAID stand for?",
+   "options": [
+    "Random Array of Independent Disks",
+    "Redundant Array of Independent Disks",
+    "Reliable Array of Internal Disks",
+    "Rapid Access Independent Drives"
+   ],
+   "answer": 1,
+   "explanation": "RAID stands for Redundant Array of Independent Disks."
+  },
+  {
+   "prompt": "What was the original meaning of the 'I' in RAID?",
+   "options": [
+    "Independent",
+    "Internal",
+    "Inexpensive",
+    "Integrated"
+   ],
+   "answer": 2,
+   "explanation": "Originally RAID stood for redundant array of inexpensive disks because large hard drives were too expensive."
+  },
+  {
+   "prompt": "What is RAID used to increase?",
+   "options": [
+    "Power consumption only",
+    "Physical size only",
+    "Performance, fault tolerance, and reliability",
+    "Manufacturing costs"
+   ],
+   "answer": 2,
+   "explanation": "RAID is used to increase the performance, fault tolerance, and reliability."
+  },
+  {
+   "prompt": "How many RAID levels are there in the scheme?",
+   "options": [
+    "Five levels",
+    "Six levels",
+    "Seven levels (0-6)",
+    "Eight levels"
+   ],
+   "answer": 2,
+   "explanation": "The RAID scheme consists of seven levels, zero through six."
+  },
+  {
+   "prompt": "What do RAID levels designate?",
+   "options": [
+    "Hierarchical importance",
+    "Different design architectures",
+    "Storage capacity sizes",
+    "Speed ratings"
+   ],
+   "answer": 1,
+   "explanation": "RAID levels designate different design architectures, not a hierarchical relationship."
+  },
+  {
+   "prompt": "What are the segments called in which data is placed in RAID 0?",
+   "options": [
+    "Blocks",
+    "Strips",
+    "Sectors",
+    "Chunks"
+   ],
+   "answer": 1,
+   "explanation": "In RAID 0, data is placed in segments called strips."
+  },
+  {
+   "prompt": "Does RAID 0 provide redundancy?",
+   "options": [
+    "Yes, full redundancy",
+    "Yes, partial redundancy",
+    "No redundancy",
+    "Only parity redundancy"
+   ],
+   "answer": 2,
+   "explanation": "RAID 0 has no redundancy."
+  },
+  {
+   "prompt": "What is the main benefit of RAID 0?",
+   "options": [
+    "Data protection",
+    "Increased performance",
+    "Error correction",
+    "Lower cost"
+   ],
+   "answer": 1,
+   "explanation": "RAID 0 increases the performance."
+  },
+  {
+   "prompt": "How does RAID 1 provide redundant storage?",
+   "options": [
+    "Through parity calculations",
+    "Through error correcting codes",
+    "Data is duplicated on mirrored disks",
+    "Through checksum validation"
+   ],
+   "answer": 2,
+   "explanation": "RAID 1 provides redundant storage in the simplest form: data is duplicated on mirrored disks."
+  },
+  {
+   "prompt": "In RAID 1, how many disks is each logical stripe mapped to?",
+   "options": [
+    "1 disk",
+    "2 disks",
+    "3 disks",
+    "4 disks"
+   ],
+   "answer": 1,
+   "explanation": "In RAID 1, each logical stripe is mapped to 2 disks."
+  },
+  {
+   "prompt": "How does RAID 1 recovery work?",
+   "options": [
+    "Complex reconstruction",
+    "Simple - swap faulty disk and re-mirror",
+    "Requires parity calculation",
+    "Cannot recover"
+   ],
+   "answer": 1,
+   "explanation": "RAID 1 recovery is simple - swap the faulty disk and re-mirror with no downtime."
+  },
+  {
+   "prompt": "What makes RAID 1 relatively expensive?",
+   "options": [
+    "Complex circuitry",
+    "Requires double disks",
+    "High power consumption",
+    "Slow performance"
+   ],
+   "answer": 1,
+   "explanation": "RAID 1 is relatively expensive because it requires double disks."
+  },
+  {
+   "prompt": "What does RAID 2 use for error correction?",
+   "options": [
+    "Simple parity",
+    "Mirroring",
+    "Hamming code",
+    "Checksums"
+   ],
+   "answer": 2,
+   "explanation": "RAID 2 uses Hamming code error correction stored on multiple parity disks."
+  },
+  {
+   "prompt": "Is RAID 2 still commonly used?",
+   "options": [
+    "Yes, very common",
+    "No longer used",
+    "Only in servers",
+    "Only in personal computers"
+   ],
+   "answer": 1,
+   "explanation": "RAID 2 is no longer used; most disks incorporate ECC already."
+  },
+  {
+   "prompt": "How many redundant disks does RAID 3 use?",
+   "options": [
+    "None",
+    "Only one",
+    "Two",
+    "Three"
+   ],
+   "answer": 1,
+   "explanation": "RAID 3 uses only one redundant disk to store parity values."
+  },
+  {
+   "prompt": "How is data distributed in RAID 3?",
+   "options": [
+    "In large blocks",
+    "In small strips (bit-wise)",
+    "In sectors",
+    "In cylinders"
+   ],
+   "answer": 1,
+   "explanation": "RAID 3 distributes data in small strips (bit-wise) for high data transfer rates."
+  },
+  {
+   "prompt": "What is a disadvantage of RAID 3?",
+   "options": [
+    "Low storage capacity",
+    "Poor I/O request performance",
+    "No redundancy",
+    "Too expensive"
+   ],
+   "answer": 1,
+   "explanation": "RAID 3 has poor I/O request performance because all disks are involved in each I/O."
+  },
+  {
+   "prompt": "How does RAID 4 divide data compared to RAID 3?",
+   "options": [
+    "Bit-wise like RAID 3",
+    "Block-wise with large strips",
+    "Byte-wise",
+    "Sector-wise"
+   ],
+   "answer": 1,
+   "explanation": "RAID 4 divides data block-wise with large strips (e.g., 16k or 32k), unlike RAID 3's bit-wise distribution."
+  },
+  {
+   "prompt": "What is the bottleneck in RAID 4?",
+   "options": [
+    "The data disks",
+    "The single parity drive",
+    "The controller",
+    "The cache memory"
+   ],
+   "answer": 1,
+   "explanation": "The single parity drive is a bottleneck in RAID 4."
+  },
+  {
+   "prompt": "How does RAID 5 avoid the RAID 4 bottleneck?",
+   "options": [
+    "Uses multiple parity disks",
+    "Eliminates parity completely",
+    "Distributes parity data across all disks",
+    "Uses faster drives"
+   ],
+   "answer": 2,
+   "explanation": "RAID 5 distributes parity data across ALL the disks to avoid the RAID 4 bottleneck."
+  },
+  {
+   "prompt": "What happens if two disks fail in RAID 5?",
+   "options": [
+    "Full recovery possible",
+    "Partial recovery possible",
+    "Will not be able to recover data",
+    "Automatic failover occurs"
+   ],
+   "answer": 2,
+   "explanation": "If two disks fail in RAID 5, it will not be able to recover data."
+  },
+  {
+   "prompt": "Is RAID 5 commonly used?",
+   "options": [
+    "Rarely used",
+    "One of the most widely used RAID schemes",
+    "Obsolete",
+    "Only in legacy systems"
+   ],
+   "answer": 1,
+   "explanation": "RAID 5 is one of the most widely used RAID schemes, commonly used in network servers."
+  },
+  {
+   "prompt": "How many parity calculations does RAID 6 use?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "Four"
+   ],
+   "answer": 1,
+   "explanation": "RAID 6 uses two parity calculations (2 bits) to protect against multiple disk failures."
+  },
+  {
+   "prompt": "For N disks, how many disks are needed in RAID 6?",
+   "options": [
+    "N disks",
+    "N+1 disks",
+    "N+2 disks",
+    "N+3 disks"
+   ],
+   "answer": 2,
+   "explanation": "RAID 6 requires N+2 disks for a user requirement of N disks."
+  },
+  {
+   "prompt": "How many disks need to fail in RAID 6 for data loss?",
+   "options": [
+    "One disk",
+    "Two disks",
+    "Three disks",
+    "Four disks"
+   ],
+   "answer": 2,
+   "explanation": "Three disks need to fail in RAID 6 for data loss to occur."
+  },
+  {
+   "prompt": "Why is RAID 6 rarely used?",
+   "options": [
+    "Too expensive",
+    "Too complex",
+    "Possibility of multiple simultaneous disk failure is very slim",
+    "Poor performance"
+   ],
+   "answer": 2,
+   "explanation": "RAID 6 is rarely used because the possibility of multiple simultaneous disk failure is very slim."
+  },
+  {
+   "prompt": "What is the significant disadvantage of RAID 6?",
+   "options": [
+    "Low storage capacity",
+    "Write penalty affecting two parity blocks",
+    "Slow read speeds",
+    "High power consumption"
+   ],
+   "answer": 1,
+   "explanation": "RAID 6 has a significant write penalty because each write affects two parity blocks."
+  },
+  {
+   "prompt": "What material is used as the medium for magnetic tape?",
+   "options": [
+    "Metal tape",
+    "Glass fiber",
+    "Polyester tape coated with magnetizable material",
+    "Plastic film only"
+   ],
+   "answer": 2,
+   "explanation": "Magnetic tape uses polyester tape coated with a magnetizable material as the medium."
+  },
+  {
+   "prompt": "What is the typical width range for magnetic tape?",
+   "options": [
+    "0.38cm to 1.27cm",
+    "1cm to 5cm",
+    "0.1cm to 0.5cm",
+    "2cm to 10cm"
+   ],
+   "answer": 0,
+   "explanation": "Tape width ranges from 0.38cm to 1.27cm."
+  },
+  {
+   "prompt": "What type of access does magnetic tape provide?",
+   "options": [
+    "Random access",
+    "Direct access",
+    "Sequential access",
+    "Parallel access"
+   ],
+   "answer": 2,
+   "explanation": "Magnetic tape provides sequential access."
+  },
+  {
+   "prompt": "Where does magnetic tape rank in the memory hierarchy in terms of speed?",
+   "options": [
+    "Fastest member",
+    "Middle tier",
+    "Slowest member",
+    "Second fastest"
+   ],
+   "answer": 2,
+   "explanation": "Magnetic tape is the slowest member of the memory hierarchy."
+  },
+  {
+   "prompt": "What is a key advantage of magnetic tape?",
+   "options": [
+    "Fastest access",
+    "Very cheap",
+    "Random access capability",
+    "High power efficiency"
+   ],
+   "answer": 1,
+   "explanation": "Magnetic tape is very cheap, which is its key advantage."
+  }
+ ]
+}

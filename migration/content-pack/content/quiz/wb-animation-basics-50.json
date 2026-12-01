@@ -1,0 +1,559 @@
+{
+ "id": "wb-animation-basics-50",
+ "title": "Animation Basics",
+ "category": "Multimedia",
+ "source": "MCQ bank",
+ "storageKey": "quizbank:wb-animation-basics-50",
+ "questions": [
+  {
+   "prompt": "What does the word 'animate' mean?",
+   "options": [
+    "To create graphics",
+    "To bring to life",
+    "To compress video",
+    "To edit images"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is animation primarily used for in multimedia?",
+   "options": [
+    "File compression",
+    "Bringing images to life",
+    "Color correction",
+    "Audio synchronization"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What physiological phenomenon creates the illusion of movement?",
+   "options": [
+    "Optical illusion",
+    "Persistence of vision",
+    "Color perception",
+    "Depth perception"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Where is the image focused in the human eye?",
+   "options": [
+    "On the cornea",
+    "On the lens",
+    "On the retina",
+    "On the pupil"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the brain do with retinal images?",
+   "options": [
+    "Immediately forgets them",
+    "Retains them slightly longer than registered",
+    "Processes them instantly",
+    "Stores them permanently"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What biological phenomenon makes animation possible?",
+   "options": [
+    "Color blindness",
+    "Persistence of vision",
+    "Depth perception",
+    "Peripheral vision"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What psychological phenomenon works with persistence of vision?",
+   "options": [
+    "Phi phenomenon",
+    "Gestalt theory",
+    "Color theory",
+    "Depth perception"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What creates the illusion of continuous motion in animation?",
+   "options": [
+    "Slow frame rates",
+    "Rapidly changing similar images",
+    "Static pictures",
+    "Color gradients"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does CGI stand for?",
+   "options": [
+    "Computer Graphics Interface",
+    "Computer-Generated Imagery",
+    "Central Graphics Integration",
+    "Creative Graphics Input"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is computer animation a branch of?",
+   "options": [
+    "Digital audio",
+    "CGI",
+    "Web design",
+    "Database management"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How is movement illusion created in computer animation?",
+   "options": [
+    "Using single static image",
+    "Displaying and replacing images quickly",
+    "Changing colors rapidly",
+    "Using vector graphics only"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is kinematics the study of?",
+   "options": [
+    "Color theory",
+    "Object movements",
+    "Sound waves",
+    "Image compression"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does kinematics focus on regarding movements?",
+   "options": [
+    "Speed and style",
+    "Color and texture",
+    "Size and shape",
+    "Format and type"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What structures does kinematics study?",
+   "options": [
+    "Flat surfaces",
+    "Objects with joints",
+    "Geometric shapes",
+    "Color gradients"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What matters most in animation quality?",
+   "options": [
+    "Individual frame quality",
+    "Quality of movement",
+    "Image resolution",
+    "File size"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What technique did early animators use?",
+   "options": [
+    "Pose to pose",
+    "Straight ahead animation",
+    "Reverse animation",
+    "Random frame creation"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is straight ahead animation?",
+   "options": [
+    "Drawing final frame first",
+    "Every frame is minor adjustment on previous",
+    "Skipping intermediate frames",
+    "Using computer generation only"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which is NOT a principle of animation?",
+   "options": [
+    "Anticipation",
+    "Exaggeration",
+    "Pixelation",
+    "Timing"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What technique involves drawing key poses for action?",
+   "options": [
+    "Straight ahead",
+    "Pose to pose",
+    "Follow through",
+    "Secondary action"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How long does it take viewers to refocus on new movement?",
+   "options": [
+    "One second",
+    "Half a second",
+    "A fifth of a second",
+    "Two seconds"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many frames equal a fifth of a second in standard animation?",
+   "options": [
+    "3 frames",
+    "6 frames",
+    "12 frames",
+    "24 frames"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is anticipation in animation?",
+   "options": [
+    "Final movement",
+    "Preliminary movement before main action",
+    "Post-action effect",
+    "Camera angle change"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What are follow through movements caused by?",
+   "options": [
+    "Computer errors",
+    "Physics of nature",
+    "Animator preference",
+    "Camera settings"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which is an example of follow through?",
+   "options": [
+    "Character standing still",
+    "Hair waving after turning head",
+    "Initial jump movement",
+    "Background scenery"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Why is exaggeration used in animation?",
+   "options": [
+    "To save time",
+    "To keep audience entertained",
+    "To reduce file size",
+    "To simplify drawing"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What should you do when showing character weight?",
+   "options": [
+    "Understate it",
+    "Show it realistically only",
+    "Overdo it for effect",
+    "Ignore it completely"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the charm of most animation characters?",
+   "options": [
+    "Perfect realism",
+    "Not being real",
+    "Photographic quality",
+    "Complex movements"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How is animation movement divided?",
+   "options": [
+    "Whole seconds",
+    "Tenths of seconds",
+    "Minutes",
+    "Hundredths of seconds"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What describes computer animation timing?",
+   "options": [
+    "Real-time clocks",
+    "Keyframes",
+    "Audio tracks",
+    "Color codes"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Who establishes keyframes in computer animation?",
+   "options": [
+    "The computer automatically",
+    "The animator",
+    "The rendering engine",
+    "The viewer"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does varying the spacing of key poses do?",
+   "options": [
+    "Changes color",
+    "Varies the speed",
+    "Adjusts resolution",
+    "Modifies file format"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does speed variation signal in animation?",
+   "options": [
+    "File size",
+    "Emotion",
+    "Resolution",
+    "Color depth"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What happens if a character appears off-balanced but never falls?",
+   "options": [
+    "Looks realistic",
+    "Narrative is ruined",
+    "Animation improves",
+    "Speed increases"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What should a character do when leaning forward and pointing?",
+   "options": [
+    "Stay perfectly still",
+    "Stretch other arm behind",
+    "Lean further forward",
+    "Close their eyes"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What determines how much an object weighs in animation?",
+   "options": [
+    "Color used",
+    "Effort required to move it",
+    "Size on screen",
+    "Frame rate"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How should thrown objects travel in animation?",
+   "options": [
+    "In straight lines only",
+    "In random patterns",
+    "Along realistic arcs",
+    "In circular paths always"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What do secondary actions support?",
+   "options": [
+    "Background scenery",
+    "The main action",
+    "Audio tracks",
+    "Camera movements"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which is an example of secondary action?",
+   "options": [
+    "Walking forward",
+    "Man twirling his mustache",
+    "Main character speaking",
+    "Scene transition"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What do secondary actions add to a character?",
+   "options": [
+    "File size",
+    "Personality",
+    "Resolution",
+    "Speed"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How do characters express feelings in animation?",
+   "options": [
+    "Through dialogue only",
+    "Through body language",
+    "Through background color",
+    "Through camera angles only"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What do angry characters typically do?",
+   "options": [
+    "Slouch backwards",
+    "Push out their chest",
+    "Close their eyes",
+    "Stand perfectly still"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What should staging convey?",
+   "options": [
+    "File format",
+    "The mood",
+    "Resolution",
+    "Frame rate"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does staging include?",
+   "options": [
+    "Audio levels only",
+    "Photography direction and composition",
+    "File compression",
+    "Color correction only"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What should a scary scene be filled with?",
+   "options": [
+    "Bright colors",
+    "Spooky symbols",
+    "Happy characters",
+    "Modern elements"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Why is squash and stretch used in animation?",
+   "options": [
+    "To save time",
+    "To exaggerate weight",
+    "To reduce file size",
+    "To simplify drawing"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How do rubber balls differ from cannon balls in animation?",
+   "options": [
+    "Rubber balls squash more",
+    "Cannon balls squash more",
+    "Both squash equally",
+    "Neither squashes"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is computer-assisted animation usually classed as?",
+   "options": [
+    "Three-dimensional",
+    "Two-dimensional",
+    "Four-dimensional",
+    "One-dimensional"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is tweening?",
+   "options": [
+    "Final rendering",
+    "Filling in-between frames",
+    "Creating keyframes",
+    "Audio synchronization"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What axes do 3D animation creators design with?",
+   "options": [
+    "X and Y only",
+    "X, Y, and Z",
+    "A, B, and C",
+    "R, G, and B"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which film is an example of computer-assisted animation?",
+   "options": [
+    "Toy Story",
+    "Beauty and the Beast",
+    "The Incredibles",
+    "Shrek"
+   ],
+   "answer": 1,
+   "explanation": ""
+  }
+ ]
+}

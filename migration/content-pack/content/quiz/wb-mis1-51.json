@@ -1,0 +1,570 @@
+{
+ "id": "wb-mis1-51",
+ "title": "Information Systems in Global Business Today - Lecture 01",
+ "category": "Management Information Systems",
+ "source": "MCQ bank",
+ "storageKey": "quizbank:wb-mis1-51",
+ "questions": [
+  {
+   "prompt": "What is the course code for Management Information Systems in this lecture?",
+   "options": [
+    "ICT2161",
+    "ICT2162",
+    "ICT3162",
+    "ICT2262"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many credits is the Management Information Systems course unit worth?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many lecture hours are allocated to this course unit?",
+   "options": [
+    "20h",
+    "25h",
+    "30h",
+    "40h"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the minimum attendance requirement for eligibility in this course?",
+   "options": [
+    "70%",
+    "75%",
+    "80%",
+    "90%"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What percentage of the total grade does Continuous Assessment (CA) contribute?",
+   "options": [
+    "20%",
+    "30%",
+    "40%",
+    "50%"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Within the Continuous Assessment, what percentage is allocated to Assignments?",
+   "options": [
+    "10%",
+    "15%",
+    "20%",
+    "25%"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Within the Continuous Assessment, what percentage is allocated to Quizzes?",
+   "options": [
+    "5%",
+    "10%",
+    "15%",
+    "20%"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What percentage of the final grade does the Final Assessment (Theory) contribute?",
+   "options": [
+    "50%",
+    "60%",
+    "70%",
+    "80%"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Who are the authors of the textbook 'Management Information Systems: Managing the Digital Firm'?",
+   "options": [
+    "K. C. Laudon, J. P. Laudon",
+    "M. Porter, P. Drucker",
+    "J. O'Brien, G. Marakas",
+    "R. Kelly, S. Alter"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "According to the lecture, what is an Information System?",
+   "options": [
+    "A computer network connecting multiple devices",
+    "A set of interrelated components that collect, process, store and distribute information to support decision making and control in an organization",
+    "A software application used only for data storage",
+    "A physical device used to input data"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Besides supporting decision making, coordination, and control, what else may information systems help managers and workers do?",
+   "options": [
+    "Reduce employee headcount only",
+    "Analyze problems, visualize complex subjects, and create new products",
+    "Only automate payroll processing",
+    "Replace all organizational structures"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the Data and Information example from a supermarket checkout counter, what does the 'Information System' produce from raw data?",
+   "options": [
+    "Random numbers",
+    "Meaningful information such as total unit sales or total sales revenue",
+    "Only employee schedules",
+    "Marketing advertisements"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What are the three activities in an information system that produce the information organizations need?",
+   "options": [
+    "Design, develop, deploy",
+    "Input, processing, and output",
+    "Plan, execute, review",
+    "Collect, delete, archive"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does 'Input' refer to in the context of an information system?",
+   "options": [
+    "Transferring processed information to users",
+    "Converting raw data into meaningful form",
+    "Capturing or collecting raw data from within the organization or its external environment",
+    "Correcting errors in the system"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does 'Processing' refer to in the context of an information system?",
+   "options": [
+    "Capturing raw data",
+    "Converting raw input into a meaningful form",
+    "Transferring information to external users",
+    "Storing data permanently"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does 'Output' refer to in the context of an information system?",
+   "options": [
+    "Collecting raw data",
+    "Converting data into a database",
+    "Transferring the processed information to the people who will use it or the activities for which it will be used",
+    "Encrypting sensitive information"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is 'Feedback' in an information system?",
+   "options": [
+    "The initial raw data collected",
+    "Output that is returned to appropriate members of the organization to help them evaluate or correct the input stage",
+    "A type of hardware component",
+    "A marketing strategy"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which example is given in the lecture for a system that uses feedback to control crowds?",
+   "options": [
+    "Amazon's warehouse system",
+    "Disney World's system for controlling crowds",
+    "Walmart's checkout system",
+    "Google's search algorithm"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "According to the 'Functions of an Information System' diagram, which of these is an environmental actor that interacts with the organization?",
+   "options": [
+    "Processing unit",
+    "Feedback loop",
+    "Customers",
+    "Output device"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What are the three dimensions of Information Systems described in the lecture?",
+   "options": [
+    "Hardware, Software, Networking",
+    "Organizations, Technology, and Management",
+    "Input, Processing, Output",
+    "Planning, Execution, Review"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "According to the lecture, what are the key elements of an organization?",
+   "options": [
+    "Only its hardware and software",
+    "Its people, structure, business processes, politics, and culture",
+    "Only its financial resources",
+    "Only its customer base"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How is authority and responsibility typically organized in a business firm?",
+   "options": [
+    "As a flat structure with no hierarchy",
+    "As a hierarchy or pyramid structure",
+    "As a random network",
+    "As a circular structure"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which management level makes long-range strategic decisions about products and services and ensures financial performance of the firm?",
+   "options": [
+    "Operational management",
+    "Middle management",
+    "Senior management",
+    "Data workers"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which management level carries out the programs and plans of senior management?",
+   "options": [
+    "Senior management",
+    "Middle management",
+    "Operational management",
+    "Stockholders"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which management level is responsible for monitoring the daily activities of the business?",
+   "options": [
+    "Senior management",
+    "Middle management",
+    "Operational management",
+    "Regulatory agencies"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "According to the management hierarchy pyramid, who typically occupies the middle management level?",
+   "options": [
+    "Production and service workers",
+    "Scientists and knowledge workers",
+    "Senior executives",
+    "External regulators"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is described as the physical equipment used for input, processing, and output activities in an information system?",
+   "options": [
+    "Computer software",
+    "Computer hardware",
+    "Networking technology",
+    "Data management technology"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What consists of detailed, preprogrammed instructions that control and coordinate the computer hardware components?",
+   "options": [
+    "Computer hardware",
+    "Computer software",
+    "Telecommunications",
+    "Data storage media"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What technology consists of software governing the organization of data on physical storage media?",
+   "options": [
+    "Networking technology",
+    "Data management technology",
+    "Computer hardware",
+    "Output devices"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What technology links various pieces of hardware and transfers data from one physical location to another?",
+   "options": [
+    "Data management technology",
+    "Computer hardware",
+    "Networking and telecommunications technology",
+    "Computer software"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which company is given as an example of a 'New Business Model' innovation in MIS?",
+   "options": [
+    "Walmart",
+    "Netflix",
+    "Toyota",
+    "HSBC"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which examples are given for 'IT Innovations' under cloud computing?",
+   "options": [
+    "Microsoft Word and Excel",
+    "Google Drive and OneDrive",
+    "Facebook and Instagram",
+    "Windows and macOS"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Approximately what percentage of toys sold in the U.S. are manufactured in China, according to the lecture?",
+   "options": [
+    "60%",
+    "70%",
+    "80%",
+    "90%"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Approximately what percentage of PCs manufactured in China use American-made Intel or AMD chips, according to the lecture?",
+   "options": [
+    "70%",
+    "80%",
+    "90%",
+    "95%"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "According to the lecture, what does globalization mean beyond just goods moving across borders?",
+   "options": [
+    "Only currency exchange increases",
+    "Jobs also move across borders",
+    "Only tourism increases",
+    "Only language barriers decrease"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is a 'Digital Firm' as defined in the lecture?",
+   "options": [
+    "A firm that only sells digital products",
+    "A firm that has no physical employees",
+    "One in which nearly all the organization's significant business relationships with customers, suppliers, and employees are digitally enabled and mediated",
+    "A firm that operates exclusively online with no physical office"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "In a digital firm, when and where is information required to support key business decisions available?",
+   "options": [
+    "Only during business hours",
+    "Only at headquarters",
+    "At any time and anywhere in the firm",
+    "Only to senior management"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which company is used as an example for achieving 'Operational Excellence' as a strategic business objective?",
+   "options": [
+    "Apple Inc.",
+    "Wal-Mart",
+    "Toyota",
+    "HSBC"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which company is used as an example for 'New products, services, and business models' as a strategic business objective?",
+   "options": [
+    "Wal-Mart",
+    "Apple Inc.",
+    "The Mandarin Oriental hotel group",
+    "HSBC"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which organization is used as an example for 'Customer and supplier intimacy' as a strategic business objective?",
+   "options": [
+    "Toyota",
+    "HSBC",
+    "The Mandarin Oriental hotel group",
+    "Wal-Mart"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which company is used as an example for achieving 'Competitive advantage' as a strategic business objective?",
+   "options": [
+    "Toyota",
+    "Apple Inc.",
+    "HSBC",
+    "Wal-Mart"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which company is used as an example for 'Survival' as a strategic business objective?",
+   "options": [
+    "Toyota",
+    "Apple Inc.",
+    "HSBC",
+    "Wal-Mart"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What are the two broad contemporary approaches to studying Information Systems described in the lecture?",
+   "options": [
+    "Hardware approach and Software approach",
+    "Technical approach and Behavioral approach",
+    "Local approach and Global approach",
+    "Academic approach and Industry approach"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which disciplines contribute to the Technical Approach to information systems?",
+   "options": [
+    "Sociology, Psychology, and Economics",
+    "Computer Science, Management Science, and Operations Research",
+    "Marketing, Finance, and Accounting",
+    "History, Literature, and Philosophy"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which discipline within the Technical Approach focuses on mathematical techniques for optimizing parameters such as transportation, inventory control, and transaction costs?",
+   "options": [
+    "Computer Science",
+    "Management Science",
+    "Operations Research",
+    "Sociology"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which discipline within the Technical Approach is concerned with theories of computability, methods of computation, and efficient data storage and access?",
+   "options": [
+    "Computer Science",
+    "Operations Research",
+    "Psychology",
+    "Economics"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which discipline within the Technical Approach emphasizes the development of models for decision-making and management practices?",
+   "options": [
+    "Computer Science",
+    "Operations Research",
+    "Management Science",
+    "Sociology"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which disciplines contribute to the Behavioral Approach to information systems, as shown in the diagram?",
+   "options": [
+    "Computer Science, Operations Research, Management Science",
+    "Sociology, Psychology, and Economics",
+    "Only Computer Science",
+    "Only Economics"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What issues does the Behavioral Approach primarily address regarding information systems?",
+   "options": [
+    "Only hardware manufacturing issues",
+    "Strategic business integration, design, implementation, utilization, and management",
+    "Only network cabling standards",
+    "Only programming language syntax"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "According to the diagram on the Interdependence Between Organizations and Information Systems, what three components make up the 'Information System' side (linked to Software)?",
+   "options": [
+    "Input, Processing, Output",
+    "Hardware, Data Management, Telecommunications",
+    "Senior, Middle, Operational Management",
+    "Technical, Behavioral, Organizational"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the Interdependence diagram suggest about the relationship between a business firm's strategy and its information system?",
+   "options": [
+    "They are completely independent of each other",
+    "Changes in strategy, rules, and business processes increasingly require changes in hardware, software, databases, and telecommunications, and what the organization can do often depends on what its systems permit",
+    "Information systems have no influence on business strategy",
+    "Only the IT department needs to consider this relationship"
+   ],
+   "answer": 1,
+   "explanation": ""
+  }
+ ]
+}

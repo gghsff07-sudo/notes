@@ -1,0 +1,559 @@
+{
+ "id": "wb-3-50",
+ "title": "Multimedia Technology (1-2)",
+ "category": "Multimedia",
+ "source": "MCQ bank",
+ "storageKey": "quizbank:wb-3-50",
+ "questions": [
+  {
+   "prompt": "What does CRAP stand for in design principles?",
+   "options": [
+    "Creative, Readable, Aesthetic, Professional",
+    "Contrast, Repetition, Alignment, Proximity",
+    "Color, Repetition, Art, Positioning",
+    "Contrast, Readability, Alignment, Placement"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which type of font is best for body text in print?",
+   "options": [
+    "Sans Serif",
+    "Modern",
+    "Serif",
+    "Occasional"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is kerning?",
+   "options": [
+    "Adjusting space between letter pairs",
+    "Font size measurement",
+    "Text alignment method",
+    "Vertical space in text"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does 'San' mean in Sans Serif?",
+   "options": [
+    "Standard",
+    "Without",
+    "Simple",
+    "Small"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is leading in typography?",
+   "options": [
+    "Bold text style",
+    "Vertical space for a line",
+    "The first letter style",
+    "Horizontal spacing method"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which character encoding uses 16-bit architecture?",
+   "options": [
+    "Unicode",
+    "ASCII",
+    "ANSI",
+    "ISO-Latin-1"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many characters does ASCII assign values to?",
+   "options": [
+    "64",
+    "128",
+    "256",
+    "512"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is anti-aliasing?",
+   "options": [
+    "Color inversion",
+    "Text alignment",
+    "Smoothing jagged edges",
+    "Font compression"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which font type is also known as 'True Type'?",
+   "options": [
+    "Bitmap",
+    "Vector",
+    "Raster",
+    "Pixel"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the standard unit for type measurement?",
+   "options": [
+    "Centimeters",
+    "Pixels",
+    "Points",
+    "Inches"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is tracking in typography?",
+   "options": [
+    "Font style",
+    "Adjusting space in text blocks",
+    "Following text cursor",
+    "Line thickness"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which design principle creates visual flow?",
+   "options": [
+    "Repetition",
+    "Proximity",
+    "Alignment",
+    "Contrast"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What should you do with similar elements according to contrast principle?",
+   "options": [
+    "Use different fonts",
+    "Keep them slightly different",
+    "Make them same or VERY different",
+    "Always use different colors"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does multimedia integrate?",
+   "options": [
+    "Only video and audio",
+    "Just text and images",
+    "Sound and pictures",
+    "Text, graphics, audio, video, animation"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is hypermedia?",
+   "options": [
+    "Internet videos",
+    "Hypertext with linked media",
+    "Fast media",
+    "High-quality multimedia"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which is an example of hypermedia?",
+   "options": [
+    "CD-ROM",
+    "World Wide Web",
+    "Cinema presentation",
+    "Radio broadcast"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What are the two types of graphics in multimedia?",
+   "options": [
+    "2D and 3D",
+    "Digital and analog",
+    "Bitmap and vector",
+    "Color and grayscale"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What type of audio is used in multimedia?",
+   "options": [
+    "Recorded",
+    "Digital",
+    "Synthetic",
+    "Analog"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many main key elements are in multimedia?",
+   "options": [
+    "Six",
+    "Three",
+    "Five",
+    "Four"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is hypertext?",
+   "options": [
+    "Bold text",
+    "Text linked to content",
+    "Very fast text",
+    "Large text files"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which device converts images to digital form?",
+   "options": [
+    "Speaker",
+    "Scanner",
+    "Monitor",
+    "Printer"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does DV stand for?",
+   "options": [
+    "Direct View",
+    "Digital Video",
+    "Dynamic Vision",
+    "Data Visual"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which software is used for vector graphics editing?",
+   "options": [
+    "Adobe Premiere",
+    "Corel Draw",
+    "Sound Forge",
+    "Microsoft Word"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the file format extension for PNG?",
+   "options": [
+    "Picture Node Graph",
+    "Portable Network Graphics",
+    "Photo Network Group",
+    "Personal Network Graphics"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which video format stands for Moving Picture Experts Group?",
+   "options": [
+    "WMV",
+    "AVI",
+    "MPEG",
+    "MOV"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What year was the World Wide Web developed?",
+   "options": [
+    "1995",
+    "1989",
+    "1991",
+    "1993"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Who developed the World Wide Web?",
+   "options": [
+    "Mark Zuckerberg",
+    "Tim Berners Lee",
+    "Steve Jobs",
+    "Bill Gates"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "When was YouTube launched?",
+   "options": [
+    "2005",
+    "2003",
+    "2007",
+    "2009"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What was the first feature-length computer-generated movie?",
+   "options": [
+    "Shrek",
+    "A Bug's Life",
+    "Toy Story",
+    "Finding Nemo"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which type font is best for headlines?",
+   "options": [
+    "Modern",
+    "Sans Serif",
+    "Old Style",
+    "Serif"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is intercap?",
+   "options": [
+    "All caps text",
+    "Uppercase letter in word middle",
+    "First letter capitalized",
+    "Large capital letters"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the main problem with bitmap fonts?",
+   "options": [
+    "They don't scale well",
+    "Too large",
+    "Limited colors",
+    "Slow rendering"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does proximity principle do?",
+   "options": [
+    "Creates repetition",
+    "Groups related items",
+    "Adds contrast",
+    "Aligns text"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which font is an example of Sans Serif?",
+   "options": [
+    "Monotype Corsiva",
+    "Book Antiqua",
+    "Arial",
+    "Times New Roman"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the purpose of repetition in design?",
+   "options": [
+    "Increases contrast",
+    "Creates unity",
+    "Makes text bold",
+    "To fill space"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What should occasional types never be used for?",
+   "options": [
+    "Captions",
+    "Logos",
+    "Headlines",
+    "Block text"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is a typeface?",
+   "options": [
+    "Font size",
+    "Family of graphic characters",
+    "A single font style",
+    "Bold text"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What feature makes multimedia 'interactive'?",
+   "options": [
+    "Internet connection",
+    "Multiple media types",
+    "User control",
+    "High quality graphics"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What are the two categories of digital animation?",
+   "options": [
+    "Static and dynamic",
+    "2D and 3D",
+    "Fast and slow",
+    "Color and black-white"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which editing software is used for video?",
+   "options": [
+    "Notepad",
+    "Microsoft Paint",
+    "Adobe Premiere",
+    "Sound Forge"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is Rotoscoping?",
+   "options": [
+    "Audio editing",
+    "Tracing live action films",
+    "Video compression",
+    "3D animation technique"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "When was Mosaic, the first graphical web browser, released?",
+   "options": [
+    "1997",
+    "1991",
+    "1993",
+    "1995"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does a FireWire help transfer?",
+   "options": [
+    "Images only",
+    "Audio files",
+    "Video from camera",
+    "Text documents"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which is NOT a key multimedia element?",
+   "options": [
+    "Animation",
+    "Temperature",
+    "Text",
+    "Audio"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What advantage do digital video files have?",
+   "options": [
+    "Never compress",
+    "Play on any device",
+    "Easily edited",
+    "Always small"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the ISO-Latin-1 character set used for?",
+   "options": [
+    "Video compression",
+    "Audio encoding",
+    "HTML programming",
+    "Creating images"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does too much white space cause?",
+   "options": [
+    "Increased contrast",
+    "Disjointed design",
+    "Better readability",
+    "Cramped design"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which application area uses multimedia for diagnosis and treatment?",
+   "options": [
+    "Entertainment",
+    "Education",
+    "Medicine",
+    "Business"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What captures images in a digital camera?",
+   "options": [
+    "Hard disk",
+    "Media card",
+    "Magnetic tape",
+    "Film roll"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What converts analog video to digital video?",
+   "options": [
+    "Monitor",
+    "Printer",
+    "Video capture device",
+    "Scanner"
+   ],
+   "answer": 2,
+   "explanation": ""
+  }
+ ]
+}

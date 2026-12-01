@@ -1,0 +1,449 @@
+{
+ "id": "wb-advanced-memory-systems-40",
+ "title": "Advanced Memory Systems | Internal & External",
+ "category": "Computer Architecture",
+ "source": "MCQ bank",
+ "storageKey": "quizbank:wb-advanced-memory-systems-40",
+ "questions": [
+  {
+   "prompt": "In a multiple zone recording system with 15 tracks organized into 5 zones, if the innermost two zones have 9 sectors each and the outermost zones have 16 sectors each, what advantage does this provide over CAV?",
+   "options": [
+    "Faster rotation speeds across all zones",
+    "Higher bit density on outer tracks maximizing storage capacity",
+    "Simpler addressing mechanism for data blocks",
+    "Reduced power consumption during operation"
+   ],
+   "answer": 1,
+   "explanation": "MZR allows zones remoter from the center to contain more sectors, providing higher bit density on outer tracks and maximizing storage capacity compared to CAV's uniform sector distribution."
+  },
+  {
+   "prompt": "When SDRAM moves data in time with the system clock, what operational advantage does this synchronization provide to the CPU?",
+   "options": [
+    "The CPU can predict data availability and perform other tasks during SDRAM processing",
+    "The CPU can overclock without stability issues",
+    "The CPU requires less cache memory",
+    "The CPU can reduce its voltage requirements"
+   ],
+   "answer": 0,
+   "explanation": "Since SDRAM moves data synchronized with the system clock, the CPU knows when data will be ready and can perform other tasks while SDRAM processes the request."
+  },
+  {
+   "prompt": "If a system uses 64 data bits with Hamming code error correction, what is the percentage increase in memory overhead?",
+   "options": [
+    "6.25%",
+    "10.94%",
+    "18.75%",
+    "12.50%"
+   ],
+   "answer": 1,
+   "explanation": "For M=64, K=7 check bits are required, giving an increase of (7/64)×100% = 10.94%."
+  },
+  {
+   "prompt": "In a RAID 5 configuration with 5 disks where parity is distributed across all disks, what is the effective storage capacity if each disk is 1TB?",
+   "options": [
+    "5TB total capacity",
+    "4TB usable capacity",
+    "3TB usable capacity",
+    "4.5TB usable capacity"
+   ],
+   "answer": 1,
+   "explanation": "RAID 5 uses one disk's worth of capacity for distributed parity, so 5 disks provide 4TB usable storage (N-1 effective capacity)."
+  },
+  {
+   "prompt": "Why does DRAM require periodic charge refreshing while SRAM does not?",
+   "options": [
+    "DRAM uses higher voltage levels",
+    "DRAM stores charge on capacitors that leak, while SRAM uses stable flip-flop circuits",
+    "DRAM has larger memory cells",
+    "DRAM operates at higher temperatures"
+   ],
+   "answer": 1,
+   "explanation": "DRAM stores data as charge on capacitors which can leak away even with power applied, while SRAM uses flip-flop logic-gate configurations that maintain state as long as power is supplied."
+  },
+  {
+   "prompt": "In the Hamming code calculation for an 8-bit word at positions 1-12, which data bits does check bit C2 (position 2) operate on?",
+   "options": [
+    "D1, D2, D4",
+    "D1, D3, D4",
+    "D2, D3, D4",
+    "All data bits"
+   ],
+   "answer": 1,
+   "explanation": "C2 at position 010 operates on data bits whose position numbers contain 1 in the second bit position: D1 (position 3=011), D3 (position 6=110), and D4 (position 7=111)."
+  },
+  {
+   "prompt": "What is the fundamental reason glass substrates provide better reliability than aluminum substrates in magnetic disks?",
+   "options": [
+    "Glass is less expensive to manufacture",
+    "Glass provides improvement in uniformity of magnetic film surface and reduction in surface defects",
+    "Glass allows faster rotation speeds",
+    "Glass has better thermal conductivity"
+   ],
+   "answer": 1,
+   "explanation": "Glass substrates improve uniformity of the magnetic film surface and significantly reduce overall surface defects, both contributing to reduced read-write errors and increased reliability."
+  },
+  {
+   "prompt": "In error correction, if the syndrome word Z is calculated as 110 (binary 6), what action should be taken?",
+   "options": [
+    "No correction needed",
+    "Report uncorrectable error",
+    "Correct the bit at position 6",
+    "Recalculate all parity bits"
+   ],
+   "answer": 2,
+   "explanation": "A non-zero syndrome indicates the position number of the error. Z=110 (binary 6) means bit position 6 is in error and should be inverted."
+  },
+  {
+   "prompt": "Why does RAID 3 provide high data transfer rates but poor I/O request performance?",
+   "options": [
+    "It uses only one parity disk",
+    "Data is distributed bit-wise requiring all disks for each I/O operation",
+    "It lacks error correction capability",
+    "The parity calculations are too complex"
+   ],
+   "answer": 1,
+   "explanation": "RAID 3 distributes data in small strips (bit-wise) with parallel access, meaning all disks are involved in each I/O operation, providing high transfer rates but poor individual request performance."
+  },
+  {
+   "prompt": "What is the primary trade-off between EPROM and EEPROM technologies?",
+   "options": [
+    "EPROM is volatile while EEPROM is non-volatile",
+    "EPROM requires UV erasure and is cheaper/denser; EEPROM allows in-place updates but is more expensive/less dense",
+    "EPROM is faster but EEPROM is more reliable",
+    "EPROM uses more power than EEPROM"
+   ],
+   "answer": 1,
+   "explanation": "EPROM requires UV light for erasure but is less expensive and denser, while EEPROM can be written without prior erasure but is less dense and more expensive."
+  },
+  {
+   "prompt": "In a cylinder concept for multiple-platter disks, why are all heads mechanically fixed at the same distance from the center?",
+   "options": [
+    "To reduce manufacturing costs",
+    "To allow simultaneous access to corresponding tracks on all platters, improving parallel I/O performance",
+    "To simplify the motor mechanism",
+    "To prevent head collisions"
+   ],
+   "answer": 1,
+   "explanation": "Mechanically fixing heads at the same distance allows all corresponding tracks (forming a cylinder) to be accessed simultaneously, enabling parallel I/O operations across multiple platters."
+  },
+  {
+   "prompt": "If RAID 0 stripes data D into blocks D1-D6 across 3 disks and one disk fails, what percentage of data is recoverable?",
+   "options": [
+    "100% - full recovery possible",
+    "67% - two disks remain",
+    "0% - no redundancy means complete data loss",
+    "33% - one disk's data lost"
+   ],
+   "answer": 2,
+   "explanation": "RAID 0 provides no redundancy, so any disk failure results in complete data loss as the striped data cannot be reconstructed."
+  },
+  {
+   "prompt": "Why is the inequality 2^K - 1 ≥ M + K critical for Hamming code design?",
+   "options": [
+    "It ensures enough parity bits to identify any single-bit error location in M data bits plus K check bits",
+    "It minimizes power consumption",
+    "It maximizes storage density",
+    "It reduces computational complexity"
+   ],
+   "answer": 0,
+   "explanation": "The syndrome word has 2^K possible values; one (zero) indicates no error, leaving 2^K-1 values to uniquely identify which of the M+K total bits is in error."
+  },
+  {
+   "prompt": "What happens when EEPROM is written with new data compared to EPROM?",
+   "options": [
+    "Both require complete erasure first",
+    "EEPROM can be written without erasing prior contents, EPROM requires UV erasure of all cells first",
+    "EPROM is faster to write than EEPROM",
+    "Both use the same writing mechanism"
+   ],
+   "answer": 1,
+   "explanation": "EEPROM can be written into at any time without erasing prior contents, while EPROM requires all storage cells to be erased to the same initial state using UV light before writing."
+  },
+  {
+   "prompt": "In CAV formatting, why does low bit density occur on outer tracks and high bit density on inner tracks?",
+   "options": [
+    "Outer tracks rotate faster",
+    "Bits are spaced equally in angular positions, so outer tracks have more physical space per bit",
+    "Inner tracks have more sectors",
+    "Magnetic properties vary with radius"
+   ],
+   "answer": 1,
+   "explanation": "With constant angular velocity and fixed bit spacing in angular terms, outer tracks have more physical circumference but the same number of bits as inner tracks, resulting in lower bit density (more wasted space)."
+  },
+  {
+   "prompt": "How does DDR SDRAM achieve twice the transfer speed of regular SDRAM?",
+   "options": [
+    "It uses a faster clock signal",
+    "It sends data on both rising and falling edges of clock cycle",
+    "It uses wider data buses",
+    "It employs parallel memory channels"
+   ],
+   "answer": 1,
+   "explanation": "DDR (Double-data-rate) SDRAM can send data twice per clock cycle by transferring on both the rising and falling edges of the clock signal."
+  },
+  {
+   "prompt": "If soft errors are caused by alpha particles from radioactive decay, what characteristic makes them different from hard failures?",
+   "options": [
+    "Soft errors cause permanent damage while hard failures are temporary",
+    "Soft errors are random and nondestructive, not damaging the memory physically",
+    "Soft errors only occur in DRAM",
+    "Soft errors cannot be corrected"
+   ],
+   "answer": 1,
+   "explanation": "Soft errors are random, nondestructive events that alter memory contents without damaging the memory itself, unlike hard failures which are permanent physical defects."
+  },
+  {
+   "prompt": "Why does RAID 4 have poor write performance on small requests despite allowing independent disk operations?",
+   "options": [
+    "All disks must be accessed for writes",
+    "The single parity disk becomes a bottleneck for all write operations",
+    "Data must be written sequentially",
+    "Write operations require double the time"
+   ],
+   "answer": 1,
+   "explanation": "In RAID 4, every write operation must update the single parity disk, creating a bottleneck even though data disks can operate independently."
+  },
+  {
+   "prompt": "In a Venn diagram implementation of Hamming code with three circles A, B, C, if an error creates inconsistencies in circles A and C but not B, which compartment contains the error?",
+   "options": [
+    "The center compartment in all three circles",
+    "The compartment that is only in circle B",
+    "The compartment in circles A and C but not B",
+    "The parity bit compartment"
+   ],
+   "answer": 2,
+   "explanation": "The error is located in the unique compartment that is in both A and C but not in B, as this is the only compartment that would cause parity failures in A and C while maintaining parity in B."
+  },
+  {
+   "prompt": "What fundamental advantage does Flash memory's electrical erasing provide over EPROM's UV erasing?",
+   "options": [
+    "Higher storage density",
+    "Entire memory can be erased in seconds without removing from circuit",
+    "Lower power consumption",
+    "Better data retention"
+   ],
+   "answer": 1,
+   "explanation": "Flash memory uses electrical erasing technology allowing entire memory or blocks to be erased in few seconds while in-circuit, unlike EPROM which requires UV light exposure and physical removal."
+  },
+  {
+   "prompt": "Why is SRAM preferred for cache memory despite being more expensive than DRAM?",
+   "options": [
+    "SRAM has higher density",
+    "SRAM is non-volatile",
+    "SRAM is faster and doesn't require refreshing",
+    "SRAM uses less power"
+   ],
+   "answer": 2,
+   "explanation": "SRAM is faster than DRAM and holds data without requiring periodic refresh cycles, making it ideal for cache memory where speed is critical despite higher cost."
+  },
+  {
+   "prompt": "In the compare circuit for error detection, what does each bit of the syndrome word indicate when comparing inputs X and Y?",
+   "options": [
+    "The parity of that position",
+    "Whether there is a match (0) or mismatch (1) in that bit position",
+    "The data value at that position",
+    "The error correction code"
+   ],
+   "answer": 1,
+   "explanation": "The syndrome is calculated using XOR, where each bit is 0 for a match and 1 for a mismatch between corresponding positions in X and Y."
+  },
+  {
+   "prompt": "Why does increasing data word size from 4 bits to 256 bits reduce error correction overhead from 75% to only 3.52%?",
+   "options": [
+    "Larger words have fewer errors",
+    "The relationship 2^K-1 ≥ M+K means check bits grow logarithmically while data bits grow linearly",
+    "Parity becomes more efficient",
+    "Error detection is disabled"
+   ],
+   "answer": 1,
+   "explanation": "Check bits (K) grow logarithmically (log2 of M) while data bits (M) grow linearly, so the ratio K/M decreases significantly as M increases, reducing overhead percentage."
+  },
+  {
+   "prompt": "What is the significance of positioning check bits at powers-of-2 positions in Hamming code?",
+   "options": [
+    "It makes calculations faster",
+    "Each check bit's position number has only one '1' bit, allowing it to uniquely cover specific data bit positions",
+    "It reduces memory requirements",
+    "It simplifies hardware implementation"
+   ],
+   "answer": 1,
+   "explanation": "Power-of-2 positions (1, 2, 4, 8...) have only one '1' bit in binary, allowing each check bit to cover a unique pattern of data bits based on binary position encoding."
+  },
+  {
+   "prompt": "If RAID 6 requires N+2 disks and provides protection against three-disk failure, what is the storage efficiency compared to RAID 5's N+1 requirement?",
+   "options": [
+    "RAID 6 is more efficient",
+    "Both have equal efficiency",
+    "RAID 5 is more efficient with higher usable capacity ratio",
+    "Efficiency depends on N value"
+   ],
+   "answer": 2,
+   "explanation": "RAID 5 uses 1 disk for parity (N-1)/N efficiency, while RAID 6 uses 2 disks for dual parity (N-2)/N efficiency, making RAID 5 more storage-efficient but less fault-tolerant."
+  },
+  {
+   "prompt": "Why does magnetic tape remain relevant despite being the slowest member of the memory hierarchy?",
+   "options": [
+    "It provides random access capability",
+    "It's very cheap and suitable for sequential backup/archival storage",
+    "It has the highest data density",
+    "It's the most reliable medium"
+   ],
+   "answer": 1,
+   "explanation": "Magnetic tape's extreme low cost makes it ideal for backup and archival purposes where sequential access is acceptable and storage capacity is more important than speed."
+  },
+  {
+   "prompt": "In ROM fabrication, why is 'one bit wrong' catastrophic for the entire batch?",
+   "options": [
+    "ROM can be rewritten multiple times",
+    "ROM is written during manufacturing with high fixed costs and no error correction capability",
+    "ROM is too expensive to test",
+    "ROM degradation spreads to other chips"
+   ],
+   "answer": 1,
+   "explanation": "ROM data insertion during fabrication has a large fixed cost, and since ROMs cannot be modified after manufacturing, a single bit error requires discarding the entire batch."
+  },
+  {
+   "prompt": "How does the relationship between bit position and check bit coverage work in Hamming code (e.g., C1 covering D1, D2, D4)?",
+   "options": [
+    "Random assignment for redundancy",
+    "Each check bit covers data bits whose position numbers have '1' in the same binary position as the check bit's position",
+    "Check bits cover adjacent data bits",
+    "Coverage is determined by physical distance"
+   ],
+   "answer": 1,
+   "explanation": "C1 at position 001 covers data bits with '1' in the rightmost position (D1=011, D2=101, D4=111); the binary encoding creates systematic coverage patterns."
+  },
+  {
+   "prompt": "What operational difference allows RAID 4 disks to be available for other I/O requests unlike RAID 3?",
+   "options": [
+    "RAID 4 has no parity disk",
+    "RAID 4 uses large block-wise strips allowing independent disk operation, while RAID 3's bit-wise distribution requires all disks",
+    "RAID 4 operates faster",
+    "RAID 4 uses fewer disks"
+   ],
+   "answer": 1,
+   "explanation": "RAID 4's large strips (16k-32k) allow each disk to operate independently for single I/O operations, while RAID 3's bit-wise striping requires parallel access to all disks for every operation."
+  },
+  {
+   "prompt": "Why is the threshold value critical in DRAM operation?",
+   "options": [
+    "It determines refresh rate",
+    "It distinguishes between binary 1 and 0 in an analog capacitor charge",
+    "It sets the voltage level",
+    "It controls access speed"
+   ],
+   "answer": 1,
+   "explanation": "Since DRAM is essentially an analog device storing variable charge values, a threshold determines whether the capacitor charge is interpreted as binary 1 or 0."
+  },
+  {
+   "prompt": "In a 12-bit Hamming code system (positions 1-12) with 8 data bits, if syndrome calculation yields 0011 (binary 3), what needs correction?",
+   "options": [
+    "Check bit C1",
+    "Check bit C2",
+    "Data bit at position 3 (D1)",
+    "No correction needed"
+   ],
+   "answer": 2,
+   "explanation": "Non-zero syndrome 0011 (decimal 3) indicates bit position 3 is in error, which contains data bit D1 in the standard Hamming code layout."
+  },
+  {
+   "prompt": "What makes intertrack gaps essential for reliable disk operation despite reducing storage capacity?",
+   "options": [
+    "They improve rotation speed",
+    "They prevent or minimize errors from head misalignment and magnetic field interference",
+    "They reduce power consumption",
+    "They allow faster seeks"
+   ],
+   "answer": 1,
+   "explanation": "Intertrack gaps sacrifice some storage capacity but are essential to prevent errors due to head misalignment or magnetic field interference between adjacent tracks."
+  },
+  {
+   "prompt": "Why does RAID 1 mirroring result in 'no down time' during recovery?",
+   "options": [
+    "Recovery is automated",
+    "Data exists on the mirror disk, allowing immediate access while faulty disk is swapped",
+    "RAID 1 never fails",
+    "Hot spare activation is instant"
+   ],
+   "answer": 1,
+   "explanation": "Since data is duplicated on mirrored disks, the system can continue operating from the functioning mirror while the faulty disk is swapped and re-mirrored without downtime."
+  },
+  {
+   "prompt": "What principle allows PROM to be 'a less expensive alternative for ROM' while providing flexibility?",
+   "options": [
+    "PROM uses cheaper materials",
+    "PROM eliminates the high fixed manufacturing cost by allowing electrical programming after fabrication",
+    "PROM has lower density",
+    "PROM requires less testing"
+   ],
+   "answer": 1,
+   "explanation": "PROM avoids ROM's high fixed fabrication cost by being electrically programmable after manufacturing, allowing suppliers or customers to program it later, providing flexibility at lower cost."
+  },
+  {
+   "prompt": "In multiple zone recording with 5 zones and 15 tracks, why do middle zones have 12 sectors while outermost zones have 16 sectors?",
+   "options": [
+    "Random distribution",
+    "Zones remoter from center have longer circumference allowing more sectors while maintaining bit density",
+    "Manufacturing limitations",
+    "Speed optimization"
+   ],
+   "answer": 1,
+   "explanation": "Outer zones have greater circumference, allowing more sectors per track while maintaining consistent linear bit density within each zone, maximizing overall storage capacity."
+  },
+  {
+   "prompt": "What fundamental limitation prevents RAID 5 from recovering data when two disks fail simultaneously?",
+   "options": [
+    "Insufficient parity calculations",
+    "RAID 5 uses only single parity per stripe, requiring N-1 disks to reconstruct the Nth disk",
+    "Controller limitations",
+    "Power requirements"
+   ],
+   "answer": 1,
+   "explanation": "RAID 5 distributes single parity across disks, allowing reconstruction of one missing disk from N-1 surviving disks; two simultaneous failures leave insufficient information for reconstruction."
+  },
+  {
+   "prompt": "Why does the ECC controller perform the 'same calculation' on read data and compare it to stored ECC?",
+   "options": [
+    "To verify controller functionality",
+    "To detect if data corruption occurred by checking if recalculated code matches stored code",
+    "To update the code",
+    "To refresh memory"
+   ],
+   "answer": 1,
+   "explanation": "Performing the same calculation on read data and comparing to the stored ECC code reveals discrepancies (syndrome word) indicating data corruption occurred between write and read operations."
+  },
+  {
+   "prompt": "What makes Flash memory 'intermediate' between EPROM and EEPROM beyond just cost?",
+   "options": [
+    "Flash uses both UV and electrical erasing",
+    "Flash provides electrical erasure like EEPROM but at block-level rather than byte-level like EEPROM",
+    "Flash has medium density",
+    "Flash speed is between them"
+   ],
+   "answer": 1,
+   "explanation": "Flash memory provides electrical erasing (like EEPROM) making it more convenient than EPROM's UV erasing, but only at block-level rather than EEPROM's byte-level, placing it functionally intermediate."
+  },
+  {
+   "prompt": "How does the fixed-head disk design trade-off manifest in modern systems?",
+   "options": [
+    "Fixed-head is slower but cheaper",
+    "Fixed-head provides faster access but is rare due to cost/complexity of one head per track",
+    "Fixed-head is more reliable",
+    "Fixed-head uses less power"
+   ],
+   "answer": 1,
+   "explanation": "Fixed-head disks eliminate seek time with one head per track, providing faster access, but the cost and mechanical complexity of multiple heads make them rare in modern systems."
+  },
+  {
+   "prompt": "Why is RAID 2's use of Hamming code considered redundant in modern systems?",
+   "options": [
+    "RAID 2 is too slow",
+    "Most modern disks incorporate ECC already, making RAID-level Hamming code unnecessary",
+    "RAID 2 requires too many disks",
+    "RAID 2 cannot correct errors"
+   ],
+   "answer": 1,
+   "explanation": "RAID 2 is no longer used because modern disk drives already incorporate internal ECC (Error Correcting Code), making the RAID-level Hamming code implementation redundant and inefficient."
+  }
+ ]
+}

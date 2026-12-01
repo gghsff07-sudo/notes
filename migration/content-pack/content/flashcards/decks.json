@@ -1,0 +1,1175 @@
+{
+ "decks": [
+  {
+   "id": "deck-dsa-02-introduction-to-dsa",
+   "book": "Data structures & algorithms",
+   "bookSlug": "dsa",
+   "code": "ICT2113",
+   "chapter": "Introduction to DSA",
+   "chapterSlug": "02-introduction-to-dsa",
+   "cards": [
+    {
+     "front": "<span class=\"fc-q\">What is an algorithm?</span>",
+     "back": "<div class=\"fc-a\">A step-by-step procedure applied to data to achieve some goal</div>",
+     "category": "Definition"
+    },
+    {
+     "front": "<span class=\"fc-q\">What is a data structure?</span>",
+     "back": "<div class=\"fc-a\">The manner in which data is represented in the computer to facilitate its access and manipulation by an algorithm</div>",
+     "category": "Definition"
+    },
+    {
+     "front": "<span class=\"fc-q\">What is an ADT?</span>",
+     "back": "<div class=\"fc-a\">A collection of data + a set of operations on it, independent of implementation</div>",
+     "category": "Definition"
+    },
+    {
+     "front": "<span class=\"fc-q\">Linear vs non-linear examples?</span>",
+     "back": "<div class=\"fc-a\">Linear: array, linked list, stack, queue · Non-linear: tree, graph</div>",
+     "category": "Recall"
+    }
+   ]
+  },
+  {
+   "id": "deck-dsa-03-algorithms-and-complexity",
+   "book": "Data structures & algorithms",
+   "bookSlug": "dsa",
+   "code": "ICT2113",
+   "chapter": "Algorithms & complexity",
+   "chapterSlug": "03-algorithms-and-complexity",
+   "cards": [
+    {
+     "front": "<span class=\"fc-q\">Big-O describes which case?</span>",
+     "back": "<div class=\"fc-a\">Worst case: the upper bound on running time</div>",
+     "category": "Notation"
+    },
+    {
+     "front": "<span class=\"fc-q\">Big-Ω stands for…?</span>",
+     "back": "<div class=\"fc-a\">The lower bound (best case) of an algorithm's growth</div>",
+     "category": "Notation"
+    },
+    {
+     "front": "<span class=\"fc-q\">Big-Θ means…?</span>",
+     "back": "<div class=\"fc-a\">Tight bound: upper and lower bounds coincide</div>",
+     "category": "Notation"
+    },
+    {
+     "front": "<span class=\"fc-q\">O(3n² + 3n + 7) = ?</span>",
+     "back": "<div class=\"fc-a\">O(n²): polynomials of the same degree are equivalent</div>",
+     "category": "Rule"
+    }
+   ]
+  },
+  {
+   "id": "deck-dsa-04-stacks",
+   "book": "Data structures & algorithms",
+   "bookSlug": "dsa",
+   "code": "ICT2113",
+   "chapter": "Stacks",
+   "chapterSlug": "04-stacks",
+   "cards": [
+    {
+     "front": "<span class=\"fc-q\">Stack order principle?</span>",
+     "back": "<div class=\"fc-a\">LIFO: Last In, First Out</div>",
+     "category": "Principle"
+    },
+    {
+     "front": "<span class=\"fc-q\">Value of TOP when stack is empty?</span>",
+     "back": "<div class=\"fc-a\">−1 (so top == −1 tests emptiness)</div>",
+     "category": "Pointer"
+    },
+    {
+     "front": "<span class=\"fc-q\">Infix (A+B)*C in postfix?</span>",
+     "back": "<div class=\"fc-a\">A B + C *</div>",
+     "category": "Notation"
+    },
+    {
+     "front": "<span class=\"fc-q\">Postfix rule for operators?</span>",
+     "back": "<div class=\"fc-a\">Pop two operands, evaluate, push the result</div>",
+     "category": "Evaluation"
+    }
+   ]
+  },
+  {
+   "id": "deck-dsa-05-queues",
+   "book": "Data structures & algorithms",
+   "bookSlug": "dsa",
+   "code": "ICT2113",
+   "chapter": "Queues",
+   "chapterSlug": "05-queues",
+   "cards": [
+    {
+     "front": "<span class=\"fc-q\">Queue order principle?</span>",
+     "back": "<div class=\"fc-a\">FIFO: First In, First Out</div>",
+     "category": "Principle"
+    },
+    {
+     "front": "<span class=\"fc-q\">Number of elements in a queue?</span>",
+     "back": "<div class=\"fc-a\">rear − front + 1</div>",
+     "category": "Formula"
+    },
+    {
+     "front": "<span class=\"fc-q\">Another name for a circular queue?</span>",
+     "back": "<div class=\"fc-a\">Ring buffer</div>",
+     "category": "Circular"
+    },
+    {
+     "front": "<span class=\"fc-q\">Name the four queue types</span>",
+     "back": "<div class=\"fc-a\">Normal (FIFO), Circular, Deque, Priority</div>",
+     "category": "Variants"
+    },
+    {
+     "front": "<span class=\"fc-q\">Why does a linear array queue waste space?</span>",
+     "back": "<div class=\"fc-a\">Dequeue only moves front forward; freed cells at the front are never reusable, so the queue reports “full” while mostly empty</div>",
+     "category": "Circular"
+    },
+    {
+     "front": "<span class=\"fc-q\">Circular queue: how do the indices wrap?</span>",
+     "back": "<div class=\"fc-a\">rear = (rear + 1) % SIZE on enqueue; front = (front + 1) % SIZE on dequeue</div>",
+     "category": "Circular"
+    },
+    {
+     "front": "<span class=\"fc-q\">Full & empty with a count variable?</span>",
+     "back": "<div class=\"fc-a\">Full: count == SIZE · Empty: count == 0</div>",
+     "category": "Circular"
+    },
+    {
+     "front": "<span class=\"fc-q\">Full & empty when one slot is sacrificed?</span>",
+     "back": "<div class=\"fc-a\">Full: (rear + 1) % SIZE == front · Empty: front == rear · Capacity: SIZE − 1</div>",
+     "category": "Circular"
+    }
+   ]
+  },
+  {
+   "id": "deck-dsa-06-linked-lists",
+   "book": "Data structures & algorithms",
+   "bookSlug": "dsa",
+   "code": "ICT2113",
+   "chapter": "Linked lists",
+   "chapterSlug": "06-linked-lists",
+   "cards": [
+    {
+     "front": "<span class=\"fc-q\">What does a DLL node store?</span>",
+     "back": "<div class=\"fc-a\">prev pointer + data + next pointer</div>",
+     "category": "Node"
+    },
+    {
+     "front": "<span class=\"fc-q\">Can you binary search a linked list?</span>",
+     "back": "<div class=\"fc-a\">No: no random access; access is sequential from the first node</div>",
+     "category": "Rule"
+    },
+    {
+     "front": "<span class=\"fc-q\">What does malloc() do?</span>",
+     "back": "<div class=\"fc-a\">Requests a block of memory from the heap at run time</div>",
+     "category": "Malloc"
+    },
+    {
+     "front": "<span class=\"fc-q\">Why do OS round-robin schedulers use circular lists?</span>",
+     "back": "<div class=\"fc-a\">The list wraps to the front, so cycling through apps never stops</div>",
+     "category": "Circular"
+    }
+   ]
+  },
+  {
+   "id": "deck-dsa-07-trees-and-binary-trees",
+   "book": "Data structures & algorithms",
+   "bookSlug": "dsa",
+   "code": "ICT2113",
+   "chapter": "Trees & binary trees",
+   "chapterSlug": "07-trees-and-binary-trees",
+   "cards": [
+    {
+     "front": "<span class=\"fc-q\">Max nodes at level L?</span>",
+     "back": "<div class=\"fc-a\">2<sup>L</sup>: level 0 has 1, level 1 has 2…</div>",
+     "category": "Fact"
+    },
+    {
+     "front": "<span class=\"fc-q\">Strictly binary tree with n leaves has…?</span>",
+     "back": "<div class=\"fc-a\">2n − 1 nodes</div>",
+     "category": "Fact"
+    },
+    {
+     "front": "<span class=\"fc-q\">Node with no children is called…?</span>",
+     "back": "<div class=\"fc-a\">A leaf (external / terminal node), degree 0</div>",
+     "category": "Term"
+    },
+    {
+     "front": "<span class=\"fc-q\">Worst-case search in a balanced tree?</span>",
+     "back": "<div class=\"fc-a\">log₂(N+1) levels: proportional to log₂ N</div>",
+     "category": "Search"
+    }
+   ]
+  },
+  {
+   "id": "deck-dsa-08-tree-traversals",
+   "book": "Data structures & algorithms",
+   "bookSlug": "dsa",
+   "code": "ICT2113",
+   "chapter": "Tree traversals",
+   "chapterSlug": "08-tree-traversals",
+   "cards": [
+    {
+     "front": "<span class=\"fc-q\">Preorder sequence?</span>",
+     "back": "<div class=\"fc-a\">Root → Left → Right</div>",
+     "category": "Order"
+    },
+    {
+     "front": "<span class=\"fc-q\">Inorder of a BST gives…?</span>",
+     "back": "<div class=\"fc-a\">Sorted (ascending) order</div>",
+     "category": "Order"
+    },
+    {
+     "front": "<span class=\"fc-q\">Postorder sequence?</span>",
+     "back": "<div class=\"fc-a\">Left → Right → Root</div>",
+     "category": "Order"
+    },
+    {
+     "front": "<span class=\"fc-q\">Level-order traversal is also called…?</span>",
+     "back": "<div class=\"fc-a\">Breadth-First traversal: visit level by level</div>",
+     "category": "BFS"
+    }
+   ]
+  },
+  {
+   "id": "deck-dsa-09-binary-search-trees",
+   "book": "Data structures & algorithms",
+   "bookSlug": "dsa",
+   "code": "ICT2113",
+   "chapter": "Binary search trees",
+   "chapterSlug": "09-binary-search-trees",
+   "cards": [
+    {
+     "front": "<span class=\"fc-q\">BST left-subtree rule?</span>",
+     "back": "<div class=\"fc-a\">Left subtree keys are all less than the node's key</div>",
+     "category": "Property"
+    },
+    {
+     "front": "<span class=\"fc-q\">Inorder successor of a node?</span>",
+     "back": "<div class=\"fc-a\">The smallest key in its right subtree</div>",
+     "category": "Delete"
+    },
+    {
+     "front": "<span class=\"fc-q\">Inorder predecessor?</span>",
+     "back": "<div class=\"fc-a\">The largest key in its left subtree</div>",
+     "category": "Delete"
+    },
+    {
+     "front": "<span class=\"fc-q\">Are duplicate keys allowed in a BST?</span>",
+     "back": "<div class=\"fc-a\">No: the definition excludes duplicates</div>",
+     "category": "Rule"
+    }
+   ]
+  },
+  {
+   "id": "deck-dsa-10-avl-trees-and-balanced-trees",
+   "book": "Data structures & algorithms",
+   "bookSlug": "dsa",
+   "code": "ICT2113",
+   "chapter": "AVL trees & balanced trees",
+   "chapterSlug": "10-avl-trees-and-balanced-trees",
+   "cards": [
+    {
+     "front": "<span class=\"fc-q\">Balance factor = ?</span>",
+     "back": "<div class=\"fc-a\">height(left subtree) − height(right subtree)</div>",
+     "category": "Formula"
+    },
+    {
+     "front": "<span class=\"fc-q\">Valid balance factors in an AVL tree?</span>",
+     "back": "<div class=\"fc-a\">Only −1, 0 and +1</div>",
+     "category": "Rule"
+    },
+    {
+     "front": "<span class=\"fc-q\">BF = +2, insertion in Left-Left → ?</span>",
+     "back": "<div class=\"fc-a\">Single RIGHT (LL) rotation</div>",
+     "category": "Rotation"
+    },
+    {
+     "front": "<span class=\"fc-q\">Colour of a newly inserted node?</span>",
+     "back": "<div class=\"fc-a\">RED: always (and the root is always BLACK)</div>",
+     "category": "Red-Black"
+    }
+   ]
+  },
+  {
+   "id": "deck-dsa-11-heaps-and-heap-sort",
+   "book": "Data structures & algorithms",
+   "bookSlug": "dsa",
+   "code": "ICT2113",
+   "chapter": "Heaps & heap sort",
+   "chapterSlug": "11-heaps-and-heap-sort",
+   "cards": [
+    {
+     "front": "<span class=\"fc-q\">A heap must be a ______ binary tree</span>",
+     "back": "<div class=\"fc-a\">Complete: full levels, last level filled left to right</div>",
+     "category": "Shape"
+    },
+    {
+     "front": "<span class=\"fc-q\">Children of index i?</span>",
+     "back": "<div class=\"fc-a\">2i+1 (left) and 2i+2 (right)</div>",
+     "category": "Array"
+    },
+    {
+     "front": "<span class=\"fc-q\">Sorting ascending requires a…</span>",
+     "back": "<div class=\"fc-a\">MAX-heap (root maximum goes to the end first)</div>",
+     "category": "Sort"
+    },
+    {
+     "front": "<span class=\"fc-q\">Heap sort time / space?</span>",
+     "back": "<div class=\"fc-a\">O(n log n) in ALL cases · O(1) space (not recursive)</div>",
+     "category": "Complexity"
+    }
+   ]
+  },
+  {
+   "id": "deck-dsa-12-sorting-algorithms",
+   "book": "Data structures & algorithms",
+   "bookSlug": "dsa",
+   "code": "ICT2113",
+   "chapter": "Sorting algorithms",
+   "chapterSlug": "12-sorting-algorithms",
+   "cards": [
+    {
+     "front": "<span class=\"fc-q\">How does bubble sort know it's done?</span>",
+     "back": "<div class=\"fc-a\">A full pass with zero swaps</div>",
+     "category": "Bubble"
+    },
+    {
+     "front": "<span class=\"fc-q\">Why is selection often faster than bubble?</span>",
+     "back": "<div class=\"fc-a\">At most n−1 swaps: far fewer writes</div>",
+     "category": "Selection"
+    },
+    {
+     "front": "<span class=\"fc-q\">The 3 divide-and-conquer steps?</span>",
+     "back": "<div class=\"fc-a\">Divide → Recur → Conquer (merge)</div>",
+     "category": "Merge"
+    },
+    {
+     "front": "<span class=\"fc-q\">Quick sort's basic idea?</span>",
+     "back": "<div class=\"fc-a\">Partition around a pivot, then recursively sort both sides</div>",
+     "category": "Quick"
+    }
+   ]
+  },
+  {
+   "id": "deck-dsa-13-hashing",
+   "book": "Data structures & algorithms",
+   "bookSlug": "dsa",
+   "code": "ICT2113",
+   "chapter": "Hashing",
+   "chapterSlug": "13-hashing",
+   "cards": [
+    {
+     "front": "<span class=\"fc-q\">Division-remainder hash?</span>",
+     "back": "<div class=\"fc-a\">ArrayIndex = key % arraySize</div>",
+     "category": "Formula"
+    },
+    {
+     "front": "<span class=\"fc-q\">Keys that hash to the same slot are…</span>",
+     "back": "<div class=\"fc-a\">Synonyms, and the event is a collision</div>",
+     "category": "Terms"
+    },
+    {
+     "front": "<span class=\"fc-q\">Linear probing does what on collision?</span>",
+     "back": "<div class=\"fc-a\">Moves forward one slot at a time until an empty spot</div>",
+     "category": "Probe"
+    },
+    {
+     "front": "<span class=\"fc-q\">Why not leave deleted slots plainly empty?</span>",
+     "back": "<div class=\"fc-a\">Searches would stop early and miss keys probed beyond that slot</div>",
+     "category": "Delete"
+    }
+   ]
+  },
+  {
+   "id": "deck-oop-12-master-cheat-sheet",
+   "book": "Object oriented programming",
+   "bookSlug": "oop",
+   "code": "ICT2122",
+   "chapter": "Master cheat sheet",
+   "chapterSlug": "12-master-cheat-sheet",
+   "cards": [
+    {
+     "front": "<b>Class vs Object</b><small>tap to flip</small>",
+     "back": "<b>Class</b> = blueprint, visible in source code, not duplicated.<br><b>Object</b> = instance, active in the running program, has its own copy of data, occupies memory.",
+     "category": "Foundations"
+    },
+    {
+     "front": "<b>3 characteristics of an object</b><small>tap to flip</small>",
+     "back": "<b>State</b> (properties/values), <b>Behavior</b> (methods), <b>Identity</b> (e.g. account number, serial no).",
+     "category": "Foundations"
+    },
+    {
+     "front": "<b>Why OOP? (4)</b><small>tap to flip</small>",
+     "back": "Modularity · Information-hiding · Code re-use · Pluggability &amp; debugging ease.",
+     "category": "Foundations"
+    },
+    {
+     "front": "<b>Constructor rules</b><small>tap to flip</small>",
+     "back": "Same name as the class · no explicit return type · called by new, can’t be called again · compiler supplies a public default constructor if none is written · types: default &amp; parameterized.",
+     "category": "Constructors"
+    },
+    {
+     "front": "<b>this</b><small>tap to flip</small>",
+     "back": "Reference to the <b>current object</b>. Disambiguates shadowed fields (<code class=\"inl\">this.a = a</code>) · this(...) calls another constructor (first statement only, no loops).",
+     "category": "Keywords"
+    },
+    {
+     "front": "<b>super</b><small>tap to flip</small>",
+     "back": "<code class=\"inl\">super.field</code> → parent field · <code class=\"inl\">super.method()</code> → parent method · <code class=\"inl\">super(...)</code> → parent constructor, must be the <b>first statement</b>; inserted implicitly if missing (needs parent default constructor).",
+     "category": "Keywords"
+    },
+    {
+     "front": "<b>final</b><small>tap to flip</small>",
+     "back": "variable → constant · method → cannot be overridden · class → cannot be extended (all its methods effectively final).",
+     "category": "Keywords"
+    },
+    {
+     "front": "<b>static members</b><small>tap to flip</small>",
+     "back": "Belong to the <b>class</b>, not instances; initialized at <b>class load</b>. Static methods (like main) <b>cannot access instance members directly</b>; instance methods can access statics. Prevent instantiation with a <b>private constructor</b> (Math class).",
+     "category": "static"
+    },
+    {
+     "front": "<b>Garbage collection</b><small>tap to flip</small>",
+     "back": "Automatic removal of <b>unreferenced objects</b> from heap memory by the JVM. Objects become unreferenced by: nulling the reference, reassigning the reference, or anonymous objects.",
+     "category": "Memory"
+    },
+    {
+     "front": "<b>Types of inheritance</b><small>tap to flip</small>",
+     "back": "Single · Multilevel · Hierarchical · Hybrid, supported. <b>Multiple: NOT supported</b> (diamond problem): solved with interfaces.",
+     "category": "Inheritance"
+    },
+    {
+     "front": "<b>Overloading vs Overriding</b><small>tap to flip</small>",
+     "back": "<b>Overloading</b>: same class, same name, different parameter lists, resolved at <b>compile time</b> (NOT by return type). <b>Overriding</b>: subclass, same signature + return type, resolved at <b>run time</b> (dynamic binding).",
+     "category": "Polymorphism"
+    },
+    {
+     "front": "<b>Dynamic binding</b><small>tap to flip</small>",
+     "back": "<code class=\"inl\">Vehicle v = new Car(); v.start();</code> → <b>Car’s</b> start runs: the <b>object type</b> decides. Exceptions: private methods, constructors, super calls, final methods. <b>Fields</b> bind statically (reference type decides).",
+     "category": "Polymorphism"
+    },
+    {
+     "front": "<b>Abstract class facts</b><small>tap to flip</small>",
+     "back": "Can’t be instantiated · can be extended · may mix abstract + concrete methods · <b>can have constructors</b> · any abstract method forces the class abstract · subclass implements all abstract methods or is abstract itself.",
+     "category": "Abstraction"
+    },
+    {
+     "front": "<b>The recipe</b><small>tap to flip</small>",
+     "back": "Private fields + public methods. <b>get</b> = accessor (view), <b>set</b> = mutator (change). Enables validation (SalesPerson 0–0.20 rate), read-only/write-only fields, hidden storage. AKA data hiding.",
+     "category": "Encapsulation"
+    },
+    {
+     "front": "<b>Implicit modifiers</b><small>tap to flip</small>",
+     "back": "Methods → <b>public abstract</b>. Fields → <b>public static final</b> (must be initialized at declaration). No constructors; can’t instantiate; class implements many; interface extends one or more interfaces.",
+     "category": "Interfaces"
+    },
+    {
+     "front": "<b>Default &amp; static methods</b><small>tap to flip</small>",
+     "back": "Java 8+. <b>default</b> methods carry a body used as a fallback implementation, lets interfaces evolve without breaking implementers. <b>static</b> interface methods are utility methods called on the interface name.",
+     "category": "Interfaces"
+    },
+    {
+     "front": "<b>Checked vs Unchecked vs Error</b><small>tap to flip</small>",
+     "back": "<b>Checked</b>: compiler-enforced, predictable (FileNotFoundException). <b>Unchecked/Runtime</b>: compiler ignores, programmer’s duty (ArithmeticException). <b>Error</b>: beyond control (memory/JVM), rarely handled. All extend Throwable.",
+     "category": "Exceptions"
+    },
+    {
+     "front": "<b>try / catch / finally facts</b><small>tap to flip</small>",
+     "back": "No catch without try · try needs catch or finally · only ONE finally per try · no code between blocks · <b>finally always runs</b> (cleanup) · empty catch = swallowing = bad practice.",
+     "category": "Exceptions"
+    },
+    {
+     "front": "<b>throw vs throws</b><small>tap to flip</small>",
+     "back": "<b>throw</b>: inside the body, throws ONE <i>instance</i> explicitly (<code class=\"inl\">throw new ArithmeticException(\"...\")</code>). <b>throws</b>: end of the signature, declares many <i>class names</i> (<code class=\"inl\">throws IOException, SQLException</code>).",
+     "category": "Exceptions"
+    },
+    {
+     "front": "<b>The four chains</b><small>tap to flip</small>",
+     "back": "Text read: File → FileReader → <b>BufferedReader</b>.readLine() (null at EOF)<br>Text write: FileWriter → BufferedWriter → <b>PrintWriter</b>.print/println<br>Binary read: FileInputStream → BufferedInputStream → <b>DataInputStream</b> (EOFException ends loop)<br>Binary write: FileOutputStream → BufferedOutputStream → <b>DataOutputStream</b>.writeUTF/writeInt",
+     "category": "File I/O"
+    },
+    {
+     "front": "<b>Append mode</b><small>tap to flip</small>",
+     "back": "Pass <code class=\"inl\">true</code> as the second constructor argument: <code class=\"inl\">new FileWriter(f, true)</code> / <code class=\"inl\">new FileOutputStream(file, true)</code>. Omit it (or false) to replace. Always <b>flush()</b> then <b>close()</b> after writing.",
+     "category": "File I/O"
+    },
+    {
+     "front": "<b>The 5 steps</b><small>tap to flip</small>",
+     "back": "1. <code class=\"inl\">Class.forName(\"com.mysql.cj.jdbc.Driver\")</code><br>2. <code class=\"inl\">DriverManager.getConnection(url, user, pass)</code><br>3. <code class=\"inl\">con.createStatement()</code><br>4. executeQuery / executeUpdate / execute<br>5. <code class=\"inl\">con.close()</code>",
+     "category": "JDBC"
+    },
+    {
+     "front": "<b>Drivers &amp; execute methods</b><small>tap to flip</small>",
+     "back": "4 driver types: JDBC-ODBC bridge, Native-API, Network Protocol, <b>Thin (best, Type 4. Connector/J)</b>. executeQuery → ResultSet (SELECT only); executeUpdate → int rows (INSERT/UPDATE/DELETE); execute → boolean.",
+     "category": "JDBC"
+    },
+    {
+     "front": "<b>ResultSet &amp; PreparedStatement</b><small>tap to flip</small>",
+     "back": "ResultSet: cursor + <code class=\"inl\">next()</code>; get by name or index. <b>indices start at 1</b>. PreparedStatement: precompiled once, <code class=\"inl\">?</code> placeholders, better performance + prevents SQL injection.",
+     "category": "JDBC"
+    }
+   ]
+  },
+  {
+   "id": "deck-ood-09-master-cheat-sheet",
+   "book": "Object oriented analysis & design",
+   "bookSlug": "ood",
+   "code": "ICT2152",
+   "chapter": "Master cheat sheet",
+   "chapterSlug": "09-master-cheat-sheet",
+   "cards": [
+    {
+     "front": "<b>Object Orientation</b><small>the one-line definition</small>",
+     "back": "Viewing a system as a set of interacting, interrelated objects, each object encapsulating its data and behavior.",
+     "category": "Basics"
+    },
+    {
+     "front": "<b>OOA / OOD / OOP</b><small>three stages, three questions</small>",
+     "back": "OOA: what exists in the problem domain? · OOD: how should software objects work together? · OOP: how do we implement them in code?",
+     "category": "Basics"
+    },
+    {
+     "front": "<b>Class vs Object</b><small>blueprint analogy</small>",
+     "back": "Class = blueprint/template describing similar objects. Object = an actual instance created from it. House blueprint vs built house. Instance = one particular object with its own state.",
+     "category": "Basics"
+    },
+    {
+     "front": "<b>Attributes vs Methods</b><small>knows vs does</small>",
+     "back": "Attributes → what does it know? (state) · Methods → what can it do? (behavior). State = attribute values now; behavior = operations available.",
+     "category": "Basics"
+    },
+    {
+     "front": "<b>Message passing</b><small>3 steps + 3 components</small>",
+     "back": "Steps: sender sends → receiver receives → method executes (maybe returns). Components: object reference + method name + parameters. Sender = client, receiver = server.",
+     "category": "Basics"
+    },
+    {
+     "front": "<b>Method signature</b><small>what identifies an operation</small>",
+     "back": "Method name + parameter list. getMyFundsFromBank(String bankName) → signature: getMyFundsFromBank(String).",
+     "category": "Basics"
+    },
+    {
+     "front": "<b>Abstraction</b><small>what, not how</small>",
+     "back": "Focus on important aspects while ignoring unnecessary details; hides unnecessary complexity and exposes essential functionality. Map example; phone Accept/Reject example.",
+     "category": "Pillars"
+    },
+    {
+     "front": "<b>Encapsulation</b><small>package + protect</small>",
+     "back": "Package data + operations together and control access (private balance; deposit/withdraw enforce rules). = separating external interface from hidden internal implementation. Advantages: integrity, security, control, flexibility, less complexity.",
+     "category": "Pillars"
+    },
+    {
+     "front": "<b>Encapsulation vs Abstraction</b><small>the exam classic</small>",
+     "back": "Encapsulation: HOW do we package and protect data/implementation? · Abstraction: WHAT do we expose and what complexity do we hide?",
+     "category": "Pillars"
+    },
+    {
+     "front": "<b>Inheritance</b><small>is-a</small>",
+     "back": "A class derives from another (parent/base/superclass → child/derived/subclass); mechanism for sharing and reusing attributes and behaviors. Car is-a Vehicle. Prefer composition when overused.",
+     "category": "Pillars"
+    },
+    {
+     "front": "<b>Polymorphism</b><small>many forms</small>",
+     "back": "Same operation/interface produces different behavior depending on the object: vehicle.calculateParkingFee() differs for Car/Bike/Truck; payment.pay() for Card/PayPal/BankTransfer.",
+     "category": "Pillars"
+    },
+    {
+     "front": "<b>Cohesion vs Coupling</b><small>the golden rule</small>",
+     "back": "Cohesion = internal relatedness of ONE class (want HIGH, one clear purpose). Coupling = dependency BETWEEN classes (want LOW, depend on abstractions). High cohesion + low coupling = good OO design.",
+     "category": "Design quality"
+    },
+    {
+     "front": "<b>Model vs Diagram</b><small>WHAT vs HOW</small>",
+     "back": "Model = simplified/abstract representation of the whole system (the blueprint, WHAT). Diagram = one particular view of the model (floor plan, electrical, plumbing. HOW). Several diagrams represent one model.",
+     "category": "Modelling"
+    },
+    {
+     "front": "<b>UML: building blocks &amp; categories</b><small>3 blocks, 2 categories</small>",
+     "back": "Building blocks: Things, Relationships, Diagrams. Structural: Class, Object, Component, Deployment. Behavioral: Use Case, Sequence, Activity, State Machine.",
+     "category": "Modelling"
+    },
+    {
+     "front": "<b>Functional vs Non-functional</b><small>what vs how-well</small>",
+     "back": "FR = what the system should do (\"validate PIN\"). NFR = constraint on how it operates (\"validate within 3 seconds\", encryption, 99.9% availability, 500 concurrent users).",
+     "category": "Use cases"
+    },
+    {
+     "front": "<b>Actor types</b><small>primary / supporting / offstage</small>",
+     "back": "Primary: has the goal, uses the system (Customer). Supporting: provides a service TO the system (Payment Gateway). Offstage: has an interest, never touches the system (Tax Authority). Actor = role, not name.",
+     "category": "Use cases"
+    },
+    {
+     "front": "<b>«include» vs «extend»</b><small>MUST vs EXTRA</small>",
+     "back": "Include: mandatory reuse, Base → Included (Deposit Funds → Update Balance; Place Order → Login). Extend: optional addition, Extension → Base (Calculate Bonus → Deposit Funds; Issue Fine → Return Book).",
+     "category": "Use cases"
+    },
+    {
+     "front": "<b>Fully dressed fields</b><small>the template</small>",
+     "back": "Name · Primary Actor · Stakeholders &amp; Interests · Preconditions (true before start) · Main Success Scenario · Extensions (what can go wrong) · Postconditions/Success Guarantees (true after).",
+     "category": "Use cases"
+    },
+    {
+     "front": "<b>Naming + CRUD</b><small>verb + object</small>",
+     "back": "Name use cases Verb + Object: \"Borrow Book\", \"Place Order\" (not \"Ticket Purchase\" or \"Pay\"). CRUD exception: Create/Read/Update/Delete goals combine into \"Manage Users\". One user goal → one use case.",
+     "category": "Use cases"
+    },
+    {
+     "front": "<b>Visibility modifiers</b><small>+ - # ~</small>",
+     "back": "+ public (any class) · - private (same class only) · # protected (class + subclasses) · ~ package (same package). Attribute: visibility name : type. Operation: visibility name(params) : returnType.",
+     "category": "Class diagrams"
+    },
+    {
+     "front": "<b>Multiplicity</b><small>how many links</small>",
+     "back": "1 exactly one (person–passport) · 0..1 optional (person–car) · * / 0..* many (library–books) · 1..* one or more (teacher–students) · m..n range (team 6..12 players).",
+     "category": "Class diagrams"
+    },
+    {
+     "front": "<b>Aggregation vs Composition</b><small>hollow vs solid diamond</small>",
+     "back": "Aggregation: hollow diamond; part can exist independently (Instructor–Faculty; Department–Employee). Composition: solid diamond at the owner, multiplicity 1; parts die with the whole (House–Room; \"is entirely made of\").",
+     "category": "Class diagrams"
+    },
+    {
+     "front": "<b>Decision vs Fork</b><small>choose one vs run all</small>",
+     "back": "Decision: one in, guarded flows out, ONE selected. Fork: one in, ALL flows out concurrently. Merge: any one incoming continues. Join: waits for ALL incoming to complete. Flow final kills one flow; activity final kills everything.",
+     "category": "Activity diagrams"
+    },
+    {
+     "front": "<b>Sequence vs Communication + message types</b><small>when vs how-connected</small>",
+     "back": "Sequence: horizontal lifelines, top-to-bottom time. Communication: free layout + numbered messages (2.1 = nested in 2). Sync = wait; async = don't wait; return = dashed; X = destroy; self = reflexive. Lifelines: actor, boundary, control, entity.",
+     "category": "Interaction"
+    }
+   ]
+  },
+  {
+   "id": "deck-mis-10-key-term-flashcards",
+   "book": "Management information systems",
+   "bookSlug": "mis",
+   "code": "ICT2162",
+   "chapter": "Key-Term flashcards",
+   "chapterSlug": "10-key-term-flashcards",
+   "cards": [
+    {
+     "front": "<b>Information System</b><small>definition</small>",
+     "back": "A set of <b>interrelated components</b> that <b>collect, process, store and distribute information</b> to support <b>decision making and control</b> in an organization, also to analyze problems, visualize complex subjects, create new products.",
+     "category": "Lecture 1"
+    },
+    {
+     "front": "<b>Feedback</b><small>IS activity</small>",
+     "back": "Output that is <b>returned to appropriate members of the organization</b> to help them <b>evaluate or correct the input stage</b>. E.g. Disney World's crowd control system.",
+     "category": "Lecture 1"
+    },
+    {
+     "front": "<b>Six strategic business objectives</b><small>why firms invest in IS</small>",
+     "back": "1 Operational excellence (Wal-Mart) · 2 New products/services/models (Apple) · 3 Customer &amp; supplier intimacy (Mandarin Oriental) · 4 Improved decision making · 5 Competitive advantage (Toyota) · 6 Survival (HSBC).",
+     "category": "Lecture 1"
+    },
+    {
+     "front": "<b>Business processes</b><small>definition</small>",
+     "back": "Sets of activities: steps required to produce a product or service; <b>workflows of material, information and knowledge</b>. May be tied to a functional area or be cross-functional. The firm = collection of business processes.",
+     "category": "Lecture 2"
+    },
+    {
+     "front": "<b>TPS</b><small>system type</small>",
+     "back": "<b>Transaction Processing System</b>: performs and records <b>daily routine transactions</b> (payroll, sales order entry, shipping); serves the <b>operational level</b>; structured, predefined decisions; <b>major source of data for other systems</b>.",
+     "category": "Lecture 2"
+    },
+    {
+     "front": "<b>MIS vs DSS</b><small>contrast</small>",
+     "back": "<b>MIS</b>: routine reports on current performance from TPS data, predefined procedures, little analytics. <b>DSS</b>: supports <b>non-routine</b> decisions, uses external data too, \"what-if\" analysis. Both serve middle management.",
+     "category": "Lecture 2"
+    },
+    {
+     "front": "<b>Four enterprise applications</b><small>linking the enterprise</small>",
+     "back": "1 <b>Enterprise systems (ERP)</b> · 2 <b>Supply chain management (SCM)</b> · 3 <b>Customer relationship management (CRM)</b> · 4 <b>Knowledge management systems (KMS)</b>. They span functional areas, execute firm-wide processes, include all management levels.",
+     "category": "Lecture 2"
+    },
+    {
+     "front": "<b>Porter's Five Forces</b><small>competitive model</small>",
+     "back": "1 Threat of <b>new entrants</b> · 2 Rivalry among existing <b>competitors</b> · 3 Threat of <b>substitutes</b> · 4 Bargaining power of <b>customers/buyers</b> · 5 Bargaining power of <b>suppliers</b>.",
+     "category": "Lecture 3"
+    },
+    {
+     "front": "<b>Value chain: primary activities</b><small>Porter</small>",
+     "back": "1 <b>Inbound logistics</b> (receive/store raw materials) · 2 <b>Operations</b> (convert inputs) · 3 <b>Outbound logistics</b> (store/distribute finished goods) · 4 <b>Marketing &amp; sales</b> · 5 <b>[After-sales] Services</b>.",
+     "category": "Lecture 3"
+    },
+    {
+     "front": "<b>Value chain: support activities</b><small>Porter</small>",
+     "back": "1 <b>Procurement</b> (purchase inputs) · 2 <b>Technological development / R&amp;D</b> · 3 <b>Human resources</b> · 4 <b>Firm infrastructure</b> (structure, culture, planning, finance).",
+     "category": "Lecture 3"
+    },
+    {
+     "front": "<b>Five moral dimensions</b><small>information age</small>",
+     "back": "1 <b>Information rights</b> &amp; obligations (privacy) · 2 <b>Property rights</b> &amp; obligations (IP) · 3 <b>Accountability &amp; control</b> · 4 <b>System quality</b> · 5 <b>Quality of life</b>.",
+     "category": "Lecture 4"
+    },
+    {
+     "front": "<b>Responsibility · Accountability · Liability · Due process</b><small>ethics basics</small>",
+     "back": "<b>Responsibility</b>: accept costs/duties for decisions · <b>Accountability</b>: determine who takes responsibility · <b>Liability</b>: legally place responsibility with a person/group · <b>Due process</b>: laws applied fairly and correctly.",
+     "category": "Lecture 4"
+    },
+    {
+     "front": "<b>ERP characteristics</b><small>enterprise systems</small>",
+     "back": "1 <b>Real-time operations</b> · 2 <b>Integration of all business activities</b> · 3 <b>Flow of information</b>, data entered in one process is immediately available to all others. Suite of integrated modules + one central database.",
+     "category": "Lecture 5"
+    },
+    {
+     "front": "<b>Bullwhip effect</b><small>SCM concept</small>",
+     "back": "Information about product demand <b>gets distorted as it passes from one entity to the next</b> across the supply chain, small demand changes cause huge order swings upstream. Cure: shared, immediate demand information (SCM systems).",
+     "category": "Lecture 5"
+    },
+    {
+     "front": "<b>Push vs Pull supply chains</b><small>models</small>",
+     "back": "<b>Push (build-to-stock)</b>: schedules based on <b>best guesses of demand</b>. <b>Pull (demand-driven)</b>: <b>customer orders trigger</b> supply chain events. Also: sequential (company-to-company) vs concurrent (many-direction) flows.",
+     "category": "Lecture 5"
+    },
+    {
+     "front": "<b>Operational vs Analytical CRM</b><small>CRM types</small>",
+     "back": "<b>Operational CRM</b>: customer-facing apps. SFA, call center/service support, marketing automation. <b>Analytical CRM</b>: analyzes that data to improve performance, incl. <b>Customer Lifetime Value (CLTV)</b>.",
+     "category": "Lecture 6"
+    },
+    {
+     "front": "<b>Churn rate</b><small>CRM metric</small>",
+     "back": "The number of customers who <b>stop using or purchasing</b> products/services from a company, an <b>indicator of growth or decline</b> of the firm's customer base. CRM aims to reduce it.",
+     "category": "Lecture 6"
+    },
+    {
+     "front": "<b>KM value chain</b><small>knowledge stages</small>",
+     "back": "1 <b>Knowledge acquisition</b> · 2 <b>Knowledge storage</b> · 3 <b>Knowledge dissemination</b> · 4 <b>Knowledge application</b>, each stage adds value to data/information as it becomes usable knowledge.",
+     "category": "Lecture 7"
+    },
+    {
+     "front": "<b>Tacit vs Explicit knowledge</b><small>knowledge forms</small>",
+     "back": "<b>Tacit</b>: human expertise and experience (in heads, hard to move, \"sticky\", situated, contextual). <b>Explicit</b>: codified: documents, reports, rules. Plus <b>AI-generated</b>: machine-assisted insights.",
+     "category": "Lecture 7"
+    },
+    {
+     "front": "<b>Expert system anatomy</b><small>intelligent technique</small>",
+     "back": "<b>Knowledge base</b> (hundreds/thousands of IF-THEN rules) + <b>Inference engine</b> (search strategy): <b>forward chaining</b> = facts → conclusion; <b>backward chaining</b> = hypothesis → questions until confirmed/disproved.",
+     "category": "Lecture 7"
+    },
+    {
+     "front": "<b>Four stages of decision making</b><small>process model</small>",
+     "back": "1 <b>Intelligence</b>: discover/identify/understand problems · 2 <b>Design</b>, identify &amp; explore solutions · 3 <b>Choice</b>: choose among alternatives · 4 <b>Implementation</b>, make it work, monitor how well it works.",
+     "category": "Lecture 8"
+    },
+    {
+     "front": "<b>Mintzberg's 10 roles</b><small>managerial roles</small>",
+     "back": "<b>Interpersonal</b>: Figurehead, Leader, Liaison · <b>Informational</b>: Monitor, Disseminator, Spokesperson · <b>Decisional</b>: Entrepreneur, Disturbance handler, Resource allocator, Negotiator.",
+     "category": "Lecture 8"
+    },
+    {
+     "front": "<b>Security vs Controls</b><small>definitions</small>",
+     "back": "<b>Security</b>: policies, procedures &amp; technical measures preventing unauthorized access, alteration, theft, physical damage to IS. <b>Controls</b>: methods, policies &amp; procedures ensuring safety of assets, accuracy of accounting records, adherence to management standards.",
+     "category": "Lecture 9"
+    },
+    {
+     "front": "<b>Symmetric vs Public key encryption</b><small>encryption</small>",
+     "back": "<b>Symmetric</b>: single shared key for sender &amp; receiver. <b>Public key</b>: two mathematically related keys: encrypt with recipient's <b>public</b> key, decrypt with their <b>private</b> key. Digital certificates + CA + PKI enable e-commerce trust.",
+     "category": "Lecture 9"
+    }
+   ]
+  },
+  {
+   "id": "deck-econ-09-master-formula-and-key-facts-sheet",
+   "book": "Business economics",
+   "bookSlug": "econ",
+   "code": "TCS2112",
+   "chapter": "Master formula & key-facts sheet",
+   "chapterSlug": "09-master-formula-and-key-facts-sheet",
+   "cards": [
+    {
+     "front": "",
+     "back": "<div class=\"f-b\">Q<sub>d</sub> = a − bP<br>b = ΔQ/ΔP (negative); a = Q at P = 0</div>",
+     "category": "Demand"
+    },
+    {
+     "front": "",
+     "back": "<div class=\"f-b\">Q<sub>s</sub> = a + bP<br>Often −c + dP, c &gt; 0 (positive price intercept)</div>",
+     "category": "Supply"
+    },
+    {
+     "front": "",
+     "back": "<div class=\"f-b\">Q<sub>d</sub> = Q<sub>s</sub> → solve for P₀, then Q₀<br>Shortage: Q<sub>d</sub> &gt; Q<sub>s</sub> (P too low)<br>Surplus: Q<sub>s</sub> &gt; Q<sub>d</sub> (P too high)</div>",
+     "category": "Equilibrium"
+    },
+    {
+     "front": "",
+     "back": "<div class=\"f-b\">CS = ½ × Q₀ × (P<sub>max</sub> − P₀)<br>P<sub>max</sub> = demand price intercept (Q<sub>d</sub> = 0)</div>",
+     "category": "Welfare"
+    },
+    {
+     "front": "",
+     "back": "<div class=\"f-b\">PS = ½ × Q₀ × (P₀ − P<sub>min</sub>)<br>P<sub>min</sub> = supply price intercept (Q<sub>s</sub> = 0)</div>",
+     "category": "Welfare"
+    },
+    {
+     "front": "",
+     "back": "<div class=\"f-b\">DWL = ½ × (Q₀ − Q<sub>traded</sub>) × (P<sub>d</sub> − P<sub>s</sub>) at Q<sub>traded</sub><br>The two lost triangles B + C</div>",
+     "category": "Welfare"
+    },
+    {
+     "front": "",
+     "back": "<div class=\"f-b\">Q₁ₛ = Q₁(P − t)<br>Revenue = t × Qₜ · DWL = ½(Q₀−Qₜ)t</div>",
+     "category": "Tax"
+    },
+    {
+     "front": "",
+     "back": "<div class=\"f-b\">Q₁ₛ = Q₁(P + s)<br>Govt cost = s × Qₜ · DWL = ½(Qₜ−Q₀)s</div>",
+     "category": "Subsidy"
+    },
+    {
+     "front": "",
+     "back": "<div class=\"f-b\">MP = ΔTP/ΔL · AP = TP/L<br>MP &gt; AP → AP rising; MP &lt; AP → AP falling<br>MP = 0 where TP peaks</div>",
+     "category": "Production"
+    },
+    {
+     "front": "",
+     "back": "<div class=\"f-b\">TC = TFC + TVC · AFC = TFC/Q<br>AVC = TVC/Q · ATC = TC/Q = AFC + AVC</div>",
+     "category": "Costs"
+    },
+    {
+     "front": "",
+     "back": "<div class=\"f-b\">MC = ΔTC/ΔQ<br>MC crosses AVC and ATC at their minimum points; MC is U-shaped because MP rises then falls</div>",
+     "category": "Costs"
+    },
+    {
+     "front": "",
+     "back": "<div class=\"f-b\">Accounting profit = TR − explicit costs<br>Economic profit = TR − (explicit + implicit costs)<br>Implicit = normal profit</div>",
+     "category": "Profit"
+    },
+    {
+     "front": "",
+     "back": "<div class=\"f-b\">MU = ΔTU/ΔQ<br>Law of diminishing MU: added satisfaction declines with additional units</div>",
+     "category": "Utility"
+    },
+    {
+     "front": "",
+     "back": "<div class=\"f-b\">MU = P &nbsp;and&nbsp; M = P × Q<br>Free good (P = 0): consume until MU = 0</div>",
+     "category": "Utility"
+    },
+    {
+     "front": "",
+     "back": "<div class=\"f-b\">MU<sub>A</sub>/P<sub>A</sub> = MU<sub>B</sub>/P<sub>B</sub> = … = MU of the last rupee<br>Allocate so the last rupee on each good yields equal MU</div>",
+     "category": "Utility"
+    },
+    {
+     "front": "",
+     "back": "<div class=\"f-b\">1. Fixed resources · 2. Full employment &amp; efficiency · 3. Fixed technology · 4. Two goods only</div>",
+     "category": "PPC"
+    },
+    {
+     "front": "",
+     "back": "<div class=\"f-b\">1. Resource quantity/quality · 2. Technology · 3. Trade<br>Demand changes &amp; unemployment do NOT shift it</div>",
+     "category": "PPC"
+    },
+    {
+     "front": "",
+     "back": "<div class=\"f-b\">(Unemployed ÷ Labour force) × 100<br>Labour force = employed + actively-seeking unemployed</div>",
+     "category": "Macro"
+    },
+    {
+     "front": "",
+     "back": "<div class=\"f-b\">Monetary value of all <b>finished</b> goods &amp; services produced <b>within a country’s borders</b> in a period<br>= C + I + G + (X − M)</div>",
+     "category": "Macro"
+    },
+    {
+     "front": "",
+     "back": "<div class=\"f-b\">Creeping (slow) · Hyper (very rapid) · Deflation (falling level)<br>Causes: demand-pull (excess spending) &amp; cost-push (rising production costs)</div>",
+     "category": "Macro"
+    },
+    {
+     "front": "",
+     "back": "<div class=\"f-b\">Monetary (central bank): money supply &amp; interest rates<br>Fiscal (government): spending &amp; taxes</div>",
+     "category": "Policy"
+    },
+    {
+     "front": "",
+     "back": "<div class=\"f-b\">OC of X = Y given up ÷ X produced<br>Lower OC → comparative advantage → specialise &amp; trade</div>",
+     "category": "Trade"
+    },
+    {
+     "front": "",
+     "back": "<div class=\"f-b\">Nominal: currency-for-currency<br>Real: goods-for-goods (price-level adjusted)</div>",
+     "category": "Trade"
+    },
+    {
+     "front": "",
+     "back": "<div class=\"f-b\">CA 30% (need ≥ 40%) · ESA 70% (need ≥ 35%)<br>Attendance ≥ 80% to sit the final</div>",
+     "category": "Passing"
+    }
+   ]
+  },
+  {
+   "id": "deck-maths-14-master-formula-sheet",
+   "book": "Foundation of mathematics",
+   "bookSlug": "maths",
+   "code": "TMS1113",
+   "chapter": "Master formula sheet",
+   "chapterSlug": "14-master-formula-sheet",
+   "cards": [
+    {
+     "front": "<b>Decimal → fraction</b><small>e.g. 0.75, 1.2, 0.333…</small>",
+     "back": "0.75 = 75/100 = 3/4<br>1.2 = 12/10 = 6/5<br>0.333… = 1/3",
+     "category": "Numbers"
+    },
+    {
+     "front": "<b>Primes below 50</b><small>and the first ones after</small>",
+     "back": "2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47<br>→ then 53, 59, 61, 67, 71",
+     "category": "Numbers"
+    },
+    {
+     "front": "<b>Perfect squares</b><small>expand without FOIL-ing</small>",
+     "back": "(a+b)² = a² + 2ab + b²<br>(a−b)² = a² − 2ab + b²<br>a² − b² = (a+b)(a−b)",
+     "category": "Algebra"
+    },
+    {
+     "front": "<b>Cross-multiplication</b><small>a/b = c/d → ?</small>",
+     "back": "a·d = b·c<br><small>e.g. (2x+1)/3 = (x−2)/4 → 4(2x+1) = 3(x−2)</small>",
+     "category": "Algebra"
+    },
+    {
+     "front": "<b>Subsets &amp; Cartesian product</b>",
+     "back": "n elements → 2ⁿ subsets<br>|A×B| = |A|·|B|",
+     "category": "Sets"
+    },
+    {
+     "front": "<b>The six laws</b><small>know all six cold</small>",
+     "back": "aʰ·aⁿ = aʰ⁺ⁿ &nbsp;·&nbsp; aʰ÷aⁿ = aʰ⁻ⁿ<br>(aʰ)ⁿ = aʰⁿ &nbsp;·&nbsp; a⁰ = 1<br>a<sup>−ⁿ</sup> = 1/aⁿ &nbsp;·&nbsp; a<sup>m/n</sup> = ⁿ√aʰ",
+     "category": "Indices"
+    },
+    {
+     "front": "<b>Standard form</b>",
+     "back": "a × 10ⁿ, 1 ≤ a &lt; 10<br>multiply: add n's · divide: subtract n's",
+     "category": "Scientific notation"
+    },
+    {
+     "front": "<b>Definition &amp; laws</b><small>the definition IS the law</small>",
+     "back": "log<sub>b</sub> n = p ⇔ b⇨ = n<br>log xy = log x + log y<br>log(x/y) = log x − log y<br>log xⁿ = n log x",
+     "category": "Logarithms"
+    },
+    {
+     "front": "<b>Special values</b>",
+     "back": "log<sub>a</sub> 1 = 0 · log<sub>a</sub> a = 1<br>lg = log₁₀ · ln = log<sub>e</sub> (e ≈ 2.7183)",
+     "category": "Logarithms"
+    },
+    {
+     "front": "<b>Slope &amp; equation</b>",
+     "back": "m = (y₂−y₁)/(x₂−x₁)<br>y = mx + c · y − y₁ = m(x − x₁)",
+     "category": "Straight lines"
+    },
+    {
+     "front": "<b>Parallel &amp; perpendicular</b>",
+     "back": "parallel: m₁ = m₂<br>perpendicular: m₁·m₂ = −1",
+     "category": "Straight lines"
+    },
+    {
+     "front": "<b>The quadratic formula</b><small>the single most important card</small>",
+     "back": "x = (−b ± √(b²−4ac)) / 2a<br><small>for ax² + bx + c = 0, a ≠ 0</small>",
+     "category": "Quadratics"
+    },
+    {
+     "front": "<b>Discriminant</b><small>nature of the roots</small>",
+     "back": "Δ = b² − 4ac<br>Δ &gt; 0: two real roots<br>Δ = 0: one repeated root<br>Δ &lt; 0: no real roots",
+     "category": "Quadratics"
+    },
+    {
+     "front": "<b>Vertex &amp; axis</b>",
+     "back": "axis: x = −b/2a<br>vertex (−b/2a, c − b²/4a)<br>a &gt; 0 min · a &lt; 0 max",
+     "category": "Quadratic graphs"
+    },
+    {
+     "front": "<b>SOH · CAH · TOA</b>",
+     "back": "sin = opp/hyp<br>cos = adj/hyp<br>tan = opp/adj",
+     "category": "Trigonometry"
+    },
+    {
+     "front": "<b>Pythagoras &amp; identity</b>",
+     "back": "a² + b² = c²<br>sin²θ + cos²θ = 1<br>1 + tan²θ = sec²θ",
+     "category": "Trigonometry"
+    },
+    {
+     "front": "<b>Exact values</b><small>sin / cos / tan</small>",
+     "back": "30°: 1/2 · √3/2 · 1/√3<br>45°: √2/2 · √2/2 · 1<br>60°: √3/2 · 1/2 · √3",
+     "category": "Trigonometry"
+    },
+    {
+     "front": "<b>CAST rule</b><small>which ratios are positive</small>",
+     "back": "QIV: Cos · QI: All · QII: Sin · QIII: Tan<br><small>(anticlockwise from fourth quadrant)</small>",
+     "category": "Trigonometry"
+    },
+    {
+     "front": "<b>Compound angles</b>",
+     "back": "sin(A±B) = sinA cosB ± cosA sinB<br>cos(A±B) = cosA cosB ∓ sinA sinB",
+     "category": "Trigonometry"
+    },
+    {
+     "front": "<b>Double angles</b>",
+     "back": "sin2A = 2 sinA cosA<br>cos2A = cos²A − sin²A<br>tan2A = 2tanA/(1−tan²A)",
+     "category": "Trigonometry"
+    },
+    {
+     "front": "<b>2×2 determinant &amp; inverse</b>",
+     "back": "det = ad − bc<br>A⁻¹ = 1/(ad−bc) · [d −b; −c a]",
+     "category": "Matrices"
+    },
+    {
+     "front": "<b>3×3 inverse steps</b>",
+     "back": "det → cofactors Cₑₒ = (−1)<sup>i+j</sup>Mₑₒ<br>→ adj(A) = (cofactor matrix)ᵖ<br>→ A⁻¹ = adj(A)/det(A)",
+     "category": "Matrices"
+    },
+    {
+     "front": "<b>Solving AX = B</b>",
+     "back": "X = A⁻¹B<br><small>requires det(A) ≠ 0</small>",
+     "category": "Matrices"
+    },
+    {
+     "front": "<b>Magnitude &amp; unit vector</b>",
+     "back": "‖a‖ = √(x²+y²)<br>â = a/‖a‖<br>‖λa‖ = |λ|‖a‖",
+     "category": "Vectors"
+    },
+    {
+     "front": "<b>Component operations</b>",
+     "back": "a+b = (x₁+x₂, y₁+y₂)<br>a−b = (x₁−x₂, y₁−y₂)<br>b−a = b+(−a)",
+     "category": "Vectors"
+    }
+   ]
+  },
+  {
+   "id": "deck-ebiz-10-master-cheat-sheet",
+   "book": "E-Business Systems",
+   "bookSlug": "ebiz",
+   "code": "ICT2142",
+   "chapter": "Master cheat sheet",
+   "chapterSlug": "10-master-cheat-sheet",
+   "cards": [
+    {
+     "front": "<b>E-business vs E-commerce</b><small>the superset rule</small>",
+     "back": "E-business = doing business over open networks, <b>substituting information for physical processes</b>. E-commerce = buying &amp; selling over (primarily) the internet. E-commerce ⊂ e-business. E-business stack: e-commerce + CRM + SCM + knowledge mgmt + BI + collaboration.",
+     "category": "Basics"
+    },
+    {
+     "front": "<b>Six e-commerce categories</b><small>with examples</small>",
+     "back": "B2B (producers/wholesalers) · B2C (retail goods) · C2C (eBay) · C2B (logo creation) · B2A (social security, legal docs) · C2A (distance learning, medical appointments, health payments).",
+     "category": "Basics"
+    },
+    {
+     "front": "<b>Evolution milestones</b><small>five stages, four dates</small>",
+     "back": "Pre-Internet: 1948 Berlin airlift telex, EDI 1975 · Boom: web 1991, secure card tx 1994, IBM coins \"e-business\" 1997 · 2000s: post dot-com recovery, PayPal · 2010s: m-commerce + social · Present: AI/cloud/omnichannel ecosystems.",
+     "category": "Basics"
+    },
+    {
+     "front": "<b>SWOT: internal vs external</b><small>the classic mix-up</small>",
+     "back": "Strengths &amp; Weaknesses = <b>inside</b> the business unit. Opportunities &amp; Threats = the <b>operating environment</b> (external). Lecture activity: SWOT for DELL.",
+     "category": "Basics"
+    },
+    {
+     "front": "<b>Business model</b><small>creates, delivers, captures</small>",
+     "back": "A company's core strategy for how it <b>creates, delivers and captures value</b>: what is sold, who the target customers are, how it reaches them, and the plan to cover costs and make a profit.",
+     "category": "Models"
+    },
+    {
+     "front": "<b>Five digital model patterns</b><small>P-S-F-O-M</small>",
+     "back": "Platform (Daraz/Uber/Airbnb: facilitates interactions between interdependent groups) · Subscription (recurring fee) · Freemium (free basic + paid advanced) · On-demand (when requested) · Marketplace (many buyers × many sellers; commission, transaction fees, seller fees, ads, premium seller services).",
+     "category": "Models"
+    },
+    {
+     "front": "<b>Direct vs Indirect network effect</b><small>who joins, who gains</small>",
+     "back": "Direct: value rises as more <b>same-type</b> users join (messaging app). Indirect: value for <b>one group</b> rises as <b>another group</b> grows (more buyers → more sellers → more choice).",
+     "category": "Models"
+    },
+    {
+     "front": "<b>DNS role + its attacks</b><small>names to numbers</small>",
+     "back": "Translates human-readable domain names into IP addresses. Supports availability via multiple records, routing policies, failover. Attack risks: <b>domain hijacking, DNS spoofing</b>.",
+     "category": "Infrastructure"
+    },
+    {
+     "front": "<b>TCP vs IP</b><small>reliability vs routing</small>",
+     "back": "TCP: <b>reliable delivery</b>; splits data into <b>segments</b>, ensures correct order and arrival. IP: <b>addressing and routing</b>; every device has an IP address; IP decides where data is sent.",
+     "category": "Infrastructure"
+    },
+    {
+     "front": "<b>HTTP vs HTTPS</b><small>what TLS buys</small>",
+     "back": "HTTPS = HTTP + TLS → encryption, protection in transit, <b>server authentication</b>, integrity protection. HTTP: none of these; not suitable for sensitive transactions; HTTPS is <b>essential for e-commerce</b>.",
+     "category": "Infrastructure"
+    },
+    {
+     "front": "<b>Vertical vs Horizontal scaling</b><small>up vs out</small>",
+     "back": "Vertical = increase resources of one server. Horizontal = add more servers/instances (cloud default; needs load balancers). Availability levers: redundancy, health checks, failover, backups, monitoring.",
+     "category": "Infrastructure"
+    },
+    {
+     "front": "<b>Authentication vs Authorization</b><small>who vs what</small>",
+     "back": "Authentication: <b>who is the user?</b> Authorization: <b>what is the user allowed to do?</b> Tech: sessions, cookies, access tokens, OAuth 2.0, OpenID Connect, MFA; social login reduces friction.",
+     "category": "Infrastructure"
+    },
+    {
+     "front": "<b>Payment gateway vocabulary</b><small>seven terms</small>",
+     "back": "Transaction ID · authorization · capture · refund · cancellation · webhook/callback · reconciliation. Approaches: hosted pages, redirects, embedded components, direct API. Design for timeouts, duplicates, failed payments, retries.",
+     "category": "Infrastructure"
+    },
+    {
+     "front": "<b>Checkout trust stack</b><small>four safeguards</small>",
+     "back": "SSL/TLS encryption (data in transit) · PCI-DSS compliance (cardholder data standard) · Tokenization (replace card details with non-reversible token) · Fraud detection (flag unusual patterns before confirmation). Gateways: PayHere, Stripe, PayPal.",
+     "category": "Web design"
+    },
+    {
+     "front": "<b>UX vs UI</b><small>journey vs surface</small>",
+     "back": "UX: how easily and confidently a customer completes a task. UI: the visual/interactive layer: buttons, typography, colors, cards, spacing. Six principles: simplicity, consistency, visual hierarchy, immediate feedback, accessibility, trust.",
+     "category": "Web design"
+    },
+    {
+     "front": "<b>Mobile-first four tactics</b><small>design small first</small>",
+     "back": "Thumb-friendly targets <b>~44×44px</b> · simplified navigation (hamburger) · streamlined checkout (fewer fields, autofill, Apple/Google Pay) · fast loads (compressed images, lazy loading). Responsive trio: fluid grids, flexible media, media queries.",
+     "category": "Web design"
+    },
+    {
+     "front": "<b>Platform choice</b><small>three-way fork</small>",
+     "back": "Open-source (WooCommerce/Magento/PrestaShop/OpenCart (free licence, you host/secure; for teams wanting ownership) · SaaS (Shopify/BigCommerce/Wix) subscription, provider manages; for fast launches) · Custom (full flexibility + ERP/CRM integration; highest cost &amp; timeline). Six factors: budget, expertise, customization, time-to-market, scalability, integration.",
+     "category": "Platforms"
+    },
+    {
+     "front": "<b>SEO vs SEM</b><small>organic vs paid</small>",
+     "back": "SEO: organic visibility, on-page/technical/off-page, long-term asset. SEM: paid search: keywords, bids, landing pages; metrics: impressions, clicks, CTR, CPC, conversions, ROAS. Use together: SEM tests demand while SEO compounds.",
+     "category": "Marketing"
+    },
+    {
+     "front": "<b>Affiliate vs Influencer</b><small>performance vs relationship</small>",
+     "back": "Affiliate: performance-based, tracked links/codes, cost per sale/lead; participants = merchant, affiliate, customer, tracking platform. Influencer: creator/audience relationship, fixed fees/products/commissions; select on relevance, quality, credibility, engagement: <b>not follower count alone</b>; disclose clearly.",
+     "category": "Marketing"
+    },
+    {
+     "front": "<b>KPI families</b><small>one per journey stage</small>",
+     "back": "Awareness (reach, impressions) · Acquisition (traffic, CTR, CPC, CPA) · Engagement (interaction rate, email engagement) · Conversion (leads, purchases, conversion rate, AOV, ROAS) · Retention (repeat purchase, churn, CSAT, CLV). Match KPIs to the objective.",
+     "category": "Marketing"
+    },
+    {
+     "front": "<b>Fulfilment: stages & models</b><small>six stages, four models</small>",
+     "back": "Stages: Order received → Pick → Pack → Ship → Deliver → Returns. Models: In-house (control, needs space/staff) · 3PL (external, scales, less control) · Dropshipping (no stock, low cost, thin margins) · Fulfilment centers (shared network, fast, for a fee).",
+     "category": "Logistics"
+    },
+    {
+     "front": "<b>Inventory techniques</b><small>ABC, JIT, EOQ, safety</small>",
+     "back": "ABC: 'A' high-value/low-quantity, close control; 'C' low-value/high-quantity. JIT: stock arrives close to need, minimal holding cost. EOQ: order size minimizing ordering + holding costs. Safety stock + reorder point: buffer vs stockouts. Tech: barcode, RFID (bulk, non-line-of-sight), WMS, cloud IMS.",
+     "category": "Logistics"
+    },
+    {
+     "front": "<b>CIA triad + frameworks</b><small>security spine</small>",
+     "back": "Confidentiality (no unauthorized access) · Integrity (accurate totals/records) · Availability (services up). Frameworks: NIST CSF 2.0 (Govern, Identify, Protect, Detect, Respond, Recover) · ISO/IEC 27001 (ISMS) · PCI DSS (cardholder data). Threats: phishing, DDoS, ATO, card-not-present fraud, injection, third-party scripts.",
+     "category": "Security"
+    },
+    {
+     "front": "<b>Privacy law map</b><small>Sri Lanka + EU</small>",
+     "back": "Sri Lanka: <b>PDPA No. 9 of 2022</b> (amended by <b>No. 22 of 2025</b>), Data Protection Authority at dpa.gov.lk. EU: GDPR: lawfulness, fairness, transparency, purpose limitation, minimization; can reach non-EU businesses. Principles: transparency, minimization, security/retention, rights/accountability.",
+     "category": "Security"
+    },
+    {
+     "front": "<b>Five emerging trends</b><small>value + risk pairs</small>",
+     "back": "AI (personalization/automation; risk bias, privacy) · Blockchain (shared trust/traceability; scalability, governance) · Social/Live (discovery/engagement; platform risk) · AR (visualization; cost, device/data) · Cross-border (expansion; customs, payments, logistics). Value test: customer experience, efficiency, trust, reach, or decision quality.",
+     "category": "Trends"
+    }
+   ]
+  }
+ ],
+ "totalCards": 198
+}

@@ -1,0 +1,339 @@
+{
+ "id": "wb-ebs8-30",
+ "title": "Logistics, Fulfilment & Supply Chain in E-Business - Lecture 08",
+ "category": "E-Business Systems",
+ "source": "MCQ bank",
+ "storageKey": "quizbank:wb-ebs8-30",
+ "questions": [
+  {
+   "prompt": "What does logistics and supply chain management cover, according to the lecture?",
+   "options": [
+    "Only the design of the online storefront",
+    "Every process that moves a product from a supplier to a warehouse and finally to the customer's door",
+    "Only the marketing of products to customers",
+    "Only the payment processing after an order is placed"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the 'key idea' about the supply chain in e-business?",
+   "options": [
+    "It ends as soon as the customer pays",
+    "It only matters for large manufacturers",
+    "It is handled entirely by the customer",
+    "It doesn't stop at the sale; it continues until the product, or a refund, safely completes its journey"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which term describes the procurement activity devoted to identifying suppliers and determining their qualifications?",
+   "options": [
+    "Sourcing",
+    "Replenishment",
+    "Distribution",
+    "Order picking"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What are direct materials?",
+   "options": [
+    "Factory supplies such as cleaning products",
+    "Materials bought only through long-term contracts",
+    "Materials that become part of the finished product in a manufacturing process",
+    "Materials returned by customers"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What are Tier 1 suppliers?",
+   "options": [
+    "Firms that have a direct relationship with and sell to OEMs",
+    "Suppliers of raw metals and plastic only",
+    "Small firms that supply parts to Tier 3 companies",
+    "Retailers who sell directly to consumers"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What role do Tier 3 suppliers play in the supply chain?",
+   "options": [
+    "They deliver finished goods to customers",
+    "They assemble the final product",
+    "They manage returns and refunds",
+    "They are the foundation, providing raw or almost raw materials such as metals and plastic to Tier 2 and Tier 1 companies"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "What must Tier 2 suppliers do so that their products can go forward to Tier 1 companies?",
+   "options": [
+    "Sell directly to consumers",
+    "Supply raw materials only",
+    "Adhere to safety and quality standards",
+    "Be larger than Tier 1 firms"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the lecture identify as the major disadvantage of using Internet technologies in supply chain management?",
+   "options": [
+    "They slow down transaction processing",
+    "The cost of the technologies",
+    "They increase errors in data entry",
+    "They prevent suppliers from sharing information"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What are the key elements for building trust in the supply chain?",
+   "options": [
+    "Continual communication and information sharing",
+    "Keeping supplier information secret",
+    "Changing suppliers frequently",
+    "Avoiding long-term relationships"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the objective of logistics?",
+   "options": [
+    "To produce goods at the lowest possible quality",
+    "To store as much stock as possible",
+    "To provide the right goods in the right quantities in the right place at the right time",
+    "To advertise products to the widest audience"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the correct sequence of the order fulfilment process shown in the lecture?",
+   "options": [
+    "Pick → Order Received → Pack → Ship → Deliver → Returns",
+    "Order Received → Pick → Pack → Ship → Deliver → Returns",
+    "Order Received → Pack → Pick → Deliver → Ship → Returns",
+    "Order Received → Pick → Ship → Pack → Returns → Deliver"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which fulfilment model has the business store, pick, pack and ship its own orders?",
+   "options": [
+    "Dropshipping",
+    "Third-Party Logistics (3PL)",
+    "Fulfilment centers",
+    "In-house fulfilment"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is true of Third-Party Logistics (3PL)?",
+   "options": [
+    "An external provider handles warehousing, picking and shipping, reducing overhead and scaling easily with less direct control",
+    "The retailer never holds stock and the supplier ships directly",
+    "The business gains full control but needs its own space and staff",
+    "Stock is held only in the retailer's physical shop"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which fulfilment model has the supplier ship directly to the customer so that the retailer never holds stock?",
+   "options": [
+    "In-house fulfilment",
+    "Fulfilment centers",
+    "Dropshipping",
+    "Click-and-collect"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What are the typical trade-offs of dropshipping?",
+   "options": [
+    "High start-up cost and full control over fulfilment",
+    "Low start-up cost, but thinner margins and less fulfilment control",
+    "High margins and full control over packaging",
+    "No supplier involvement and unlimited stock"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which two risks does inventory management aim to balance?",
+   "options": [
+    "Late delivery and early delivery",
+    "High prices and low prices",
+    "Packaging waste and packaging cost",
+    "Stockouts, which lose sales and damage trust, and overstocking, which ties up capital and storage space"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the lecture's example, what does the IMS do when a customer completes checkout?",
+   "options": [
+    "Instantly reduces the available stock count so the item is not oversold on other channels",
+    "Prints the shipping label for the courier",
+    "Deletes the product from the catalogue",
+    "Sends the stock to the supplier"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does ABC analysis do?",
+   "options": [
+    "Orders stock to arrive exactly when it is needed",
+    "Calculates the order size that minimizes ordering and holding costs",
+    "Classifies inventory by value and importance, with 'A' items being high-value/low-quantity and needing close control",
+    "Tracks delivery vehicles by GPS"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does Just-In-Time (JIT) inventory management aim to do?",
+   "options": [
+    "Keep large buffer stocks at all times",
+    "Order stock to arrive close to when it is actually needed, minimizing holding cost and warehouse space",
+    "Classify items by value",
+    "Replace the need for suppliers"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does Economic Order Quantity (EOQ) calculate?",
+   "options": [
+    "The delivery time for an order",
+    "The maximum stock a warehouse can hold",
+    "The price customers should pay",
+    "The order size that minimizes combined ordering and holding costs"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the purpose of safety stock and a reorder point?",
+   "options": [
+    "A buffer quantity and trigger level that protect against stockouts caused by demand spikes or supplier delays",
+    "A way to avoid ever placing orders",
+    "A method for classifying items by value",
+    "A tool for tracking vehicles in transit"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What advantage do RFID tags offer in inventory and warehouse management?",
+   "options": [
+    "They require every item to be scanned one by one in line of sight",
+    "They only work for temperature-sensitive goods",
+    "They allow bulk, non-line-of-sight scanning for faster and more accurate stock counts",
+    "They replace the need for any software"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does a Warehouse Management System (WMS) do?",
+   "options": [
+    "Processes customer payments",
+    "Directs put-away, optimizes picking routes and tracks exact stock locations",
+    "Designs the online storefront",
+    "Sends marketing emails to customers"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "According to the lecture, what actually prevents overselling out-of-stock items?",
+   "options": [
+    "Offering fewer products",
+    "Using only barcode scanners",
+    "Raising product prices",
+    "Connecting the IMS/WMS directly to the e-commerce platform"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is click-and-collect (BOPIS)?",
+   "options": [
+    "Customers order online and collect in-store or from a locker, cutting last-mile cost",
+    "Customers order in-store and have it delivered by courier",
+    "Suppliers ship directly to customers",
+    "Customers return items to the warehouse by post"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is last-mile delivery?",
+   "options": [
+    "The first leg from the supplier to the warehouse",
+    "The transfer of goods between two warehouses",
+    "The final leg from the local hub to the customer's door, typically the most expensive and complex part",
+    "The process of handling returns"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does GPS tracking provide in delivery tracking?",
+   "options": [
+    "The temperature inside a parcel",
+    "The real-time location of delivery vehicles and parcels, enabling live route visibility and accurate ETA updates",
+    "The stock level of each SKU",
+    "The customer's payment history"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which tracking technologies monitor the location and condition of goods in transit, including temperature-sensitive shipments?",
+   "options": [
+    "Automated notifications",
+    "Barcode scanning only",
+    "GPS tracking only",
+    "RFID and IoT sensors"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the correct sequence of the end-to-end logistics and delivery flow?",
+   "options": [
+    "Customer Order → Inventory Check (IMS) → Pick & Pack (Warehouse) → Carrier Handoff → Last-Mile Delivery → Customer Receives",
+    "Customer Order → Pick & Pack → Inventory Check → Last-Mile Delivery → Carrier Handoff → Customer Receives",
+    "Inventory Check → Customer Order → Carrier Handoff → Pick & Pack → Last-Mile Delivery → Customer Receives",
+    "Customer Order → Carrier Handoff → Inventory Check → Pick & Pack → Customer Receives → Last-Mile Delivery"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following is listed as a best practice in the lecture?",
+   "options": [
+    "Offering only one delivery option to keep things simple",
+    "Handling inventory manually without software",
+    "Maintaining real-time inventory visibility across all channels",
+    "Communicating with customers only after a delivery fails"
+   ],
+   "answer": 2,
+   "explanation": ""
+  }
+ ]
+}

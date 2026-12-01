@@ -1,0 +1,319 @@
+{
+ "book": {
+  "slug": "oop",
+  "code": "ICT2122",
+  "title": "Object oriented programming"
+ },
+ "meta": {
+  "slug": "01-introduction-to-oop",
+  "number": 1,
+  "title": "Introduction to OOP",
+  "subtitle": "Lesson 01 · Paradigm, classes vs objects, why object orientation",
+  "kind": "topic",
+  "words": 1075,
+  "minutes": 5
+ },
+ "blocks": [
+  {
+   "type": "heading",
+   "depth": 3,
+   "id": "what-is-object-oriented-programming",
+   "text": "What is object oriented programming?"
+  },
+  {
+   "type": "paragraph",
+   "html": "Object-oriented programming (OOP) is a <b>paradigm</b>, a way of thinking about and structuring programs. It is based on the concept of wrapping pieces of <b>data</b>, and <b>behavior related to that data</b>, into special bundles called <b>objects</b>. Objects are constructed from a set of “blueprints”, defined by a programmer, called <b>classes</b>. Instead of thinking about a program as a sequence of instructions, an OO developer thinks about it as a collection of collaborating objects."
+  },
+  {
+   "type": "paragraph",
+   "html": "The fundamentals of object orientation view a program as a <b>collection of objects</b> that <b>pass messages to each other</b>. Each object decides for itself what to do with a received message. In fact, it is more meaningful to talk about an <b>object-oriented system</b> than a program, an object-oriented system is a set of interacting objects organized into classes. Crucially, the focus is on <b>data and not on function</b>: the definition of data, its attributes and how it will be manipulated is the primary concern, while the exact mechanism of manipulation (procedure or algorithm) is not."
+  },
+  {
+   "type": "figure",
+   "svg": "<svg class=\"fig\" viewBox=\"0 0 640 300\" role=\"img\" aria-label=\"Class as blueprint producing objects\">\n    <rect x=\"40\" y=\"60\" width=\"200\" height=\"120\" rx=\"10\" class=\"boxp\"></rect>\n    <text x=\"140\" y=\"90\" text-anchor=\"middle\" class=\"lbl\">Class: BankAccount</text>\n    <text x=\"140\" y=\"115\" text-anchor=\"middle\">fields: name, balance</text>\n    <text x=\"140\" y=\"135\" text-anchor=\"middle\">methods: deposit()</text>\n    <text x=\"140\" y=\"155\" text-anchor=\"middle\">withdraw(), transfer()</text>\n    <text x=\"140\" y=\"42\" text-anchor=\"middle\" fill=\"var(--primary)\" class=\"lbl\">BLUEPRINT (source code)</text>\n    <path d=\"M255 120 L315 120\" class=\"lnp\" stroke-width=\"2\" fill=\"none\"></path>\n    <polygon points=\"315,120 303,114 303,126\" fill=\"var(--primary)\"></polygon>\n    <text x=\"285\" y=\"105\" text-anchor=\"middle\" class=\"lbl\">new</text>\n    <rect x=\"330\" y=\"30\" width=\"150\" height=\"95\" rx=\"9\" class=\"box\"></rect>\n    <text x=\"405\" y=\"60\" text-anchor=\"middle\" class=\"lbl\">myAccount</text>\n    <text x=\"405\" y=\"82\" text-anchor=\"middle\">name = \"Nimal\"</text>\n    <text x=\"405\" y=\"102\" text-anchor=\"middle\">balance = 5000</text>\n    <rect x=\"330\" y=\"165\" width=\"150\" height=\"95\" rx=\"9\" class=\"box\"></rect>\n    <text x=\"405\" y=\"195\" text-anchor=\"middle\" class=\"lbl\">gatesAccount</text>\n    <text x=\"405\" y=\"217\" text-anchor=\"middle\">name = \"Bill\"</text>\n    <text x=\"405\" y=\"237\" text-anchor=\"middle\">balance = 999999</text>\n    <path d=\"M315 120 L330 80\" class=\"lnp\" fill=\"none\"></path>\n    <path d=\"M315 120 L330 210\" class=\"lnp\" fill=\"none\"></path>\n    <text x=\"480\" y=\"140\" text-anchor=\"middle\" fill=\"var(--accent)\" class=\"lbl\" font-size=\"11\">OBJECTS (in memory)</text>\n    <text x=\"480\" y=\"158\" text-anchor=\"middle\" font-size=\"11\">own copy of data · occupy memory</text>\n  </svg>",
+   "alt": "Class as blueprint producing objects",
+   "caption": "One class (the blueprint) → many objects (instances), each with its own data."
+  },
+  {
+   "type": "heading",
+   "depth": 3,
+   "id": "why-object-orientation",
+   "text": "Why object orientation?"
+  },
+  {
+   "type": "paragraph",
+   "html": "Object orientation exists to keep <b>large software projects manageable</b> by human programmers. The lecture highlights four specific benefits, and each one is a favourite theory question:"
+  },
+  {
+   "type": "htmlFigure",
+   "html": "<div class=\"fgrid\">\n    <div class=\"fcard\"><div class=\"f-t\">Modularity</div><div class=\"f-b\">The source code for an object can be written and maintained <b>independently</b> of the source code for other objects. Once created, an object can be easily passed around inside the system.</div></div>\n    <div class=\"fcard\"><div class=\"f-t\">Information-hiding</div><div class=\"f-b\">By interacting only with an object's <b>methods</b>, the details of its internal implementation remain <b>hidden</b> from the outside world.</div></div>\n    <div class=\"fcard\"><div class=\"f-t\">Code re-use</div><div class=\"f-b\">If an object already exists (perhaps written by another developer), you can use it in your program. Specialists implement/test/debug complex, task-specific objects you can trust.</div></div>\n    <div class=\"fcard\"><div class=\"f-t\">Pluggability &amp; debugging ease</div><div class=\"f-b\">If an object is problematic, simply <b>remove it and plug in a replacement</b>, like replacing a broken bolt, not the entire machine.</div></div>\n  </div>",
+   "alt": "Formula reference cards"
+  },
+  {
+   "type": "heading",
+   "depth": 3,
+   "id": "procedural-vs-object-oriented-the-bank-scenario",
+   "text": "Procedural vs object-oriented: the bank scenario"
+  },
+  {
+   "type": "paragraph",
+   "html": "The lecture uses one real-world requirement to contrast both approaches: <i>“…customers are allowed to have different types of bank accounts, deposit money, withdraw money and transfer money between accounts.”</i>"
+  },
+  {
+   "type": "paragraph",
+   "html": "In the <b>procedural approach</b>, the focus is on procedures, and data lives in shared structures with no protection:"
+  },
+  {
+   "type": "code",
+   "language": "c-style",
+   "header": {
+    "file": "ProceduralApproach.c",
+    "tag": "C-style"
+   },
+   "html": "<code>bool MakeDeposit(int accountNum, float amount);\nfloat Withdraw(int accountNum, float amount);\n\nstruct Account {\n    char *name;\n    int accountNum;\n    float balance;\n    char accountType;\n};</code>"
+  },
+  {
+   "type": "paragraph",
+   "html": "The problems: focus is on <b>procedures</b>; <b>all data is shared</b> (no protection); it is <b>more difficult to modify</b>; and it is <b>hard to manage complexity</b>. In the <b>object-oriented approach</b>, data and the operations that belong to it are <b>grouped together</b>, an <code class=\"inl\">Account</code> class owns its balance and exposes <code class=\"inl\">deposit()</code>, <code class=\"inl\">withdraw()</code> and <code class=\"inl\">transfer()</code> methods. Objects in the problem domain are mapped directly to objects in software, which is why OO modelling feels natural."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Class",
+    "Object"
+   ],
+   "rows": [
+    [
+     "Visible in <b>source code</b>",
+     "Active in the <b>running program</b>"
+    ],
+    [
+     "The code is <b>not duplicated</b>",
+     "Has its <b>own copy of data</b>"
+    ],
+    [
+     "A blueprint / template",
+     "<b>Occupies memory</b>"
+    ],
+    [
+     "Reflects a <b>concept</b>",
+     "Has the set of <b>operations</b> given in the class"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "depth": 3,
+   "id": "objects-as-instances-of-classes",
+   "text": "Objects as instances of classes"
+  },
+  {
+   "type": "paragraph",
+   "html": "The world conceptually consists of objects, and many objects are of the same <b>type or class</b>. My bank account, your bank account and Bill Gates’ bank account are all different objects, but they share the type <code class=\"inl\">BankAccount</code>. We call the object type a <b>class</b>. An <b>object is instantiated from a class</b> using the <code class=\"inl\">new</code> keyword:"
+  },
+  {
+   "type": "code",
+   "language": "java",
+   "header": {
+    "file": "InstantiationDemo.java",
+    "tag": "Java"
+   },
+   "html": "<code>BankAccount myAccount;               // declaration\nmyAccount = new BankAccount();      // instantiation + initialization\n\nBankAccount gatesAccount = new BankAccount();   // both in one statement</code>"
+  },
+  {
+   "type": "paragraph",
+   "html": "Three definitions you must be able to write precisely:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "<b>Object</b>: an instance of a class.",
+    "<b>Instance</b>: a specific realization of any object; each realized variation of an object is an instance.",
+    "<b>Instantiation</b>: the creation of a real instance (a realized object) from a class."
+   ]
+  },
+  {
+   "type": "heading",
+   "depth": 3,
+   "id": "characteristics-of-an-object",
+   "text": "Characteristics of an object"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Characteristic",
+    "Meaning",
+    "Dog example",
+    "BankAccount example"
+   ],
+   "rows": [
+    [
+     "<b>State</b>",
+     "The properties and their values",
+     "name, color, breed",
+     "balance, interest rate"
+    ],
+    [
+     "<b>Behavior</b>",
+     "Interaction with the outside world (methods)",
+     "barking, wagging tail",
+     "withdraw, deposit"
+    ],
+    [
+     "<b>Identity</b>",
+     "How to differentiate two objects of the same class",
+     "serial number",
+     "account number"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "variant": "info",
+   "title": "Alan kay's five rules (exam favourite)",
+   "html": "1. Everything is an object. &nbsp;2. A program is a bunch of objects telling each other what to do by <b>sending messages</b>. &nbsp;3. Each object has its own memory, made up of other objects. &nbsp;4. Every object has a <b>type</b>. &nbsp;5. All objects of a particular type can receive the <b>same messages</b> (invoke the same methods)."
+  },
+  {
+   "type": "heading",
+   "depth": 3,
+   "id": "how-to-start-designing-objects",
+   "text": "How to start designing objects"
+  },
+  {
+   "type": "paragraph",
+   "html": "Think about the real world and be natural. First <b>identify objects</b>. Then, for each object, ask two questions: <b>what possible states can this object be in?</b> (its fields) and <b>what possible behavior can this object perform?</b> (its methods). The advantages of OOP follow from this modelling mindset: ease of modeling the real world in a software context, the ability to upgrade systems from small to large scale, easy partitioning of project work based on objects, and reduced maintenance and development costs."
+  },
+  {
+   "type": "accordion",
+   "items": [
+    {
+     "title": "Exercise set A: OOP fundamentals",
+     "html": "<ol>\n        <li>Define <b>object-oriented programming</b> in one sentence, mentioning classes and objects.</li>\n        <li>List the four reasons for using object orientation and explain each in one line.</li>\n        <li>In your own words, explain the difference between a class and an object, using a bicycle example.</li>\n        <li>A dog has name, color, breed, can bark and wag its tail. Identify its state, behavior and a possible identity.</li>\n        <li>State Alan Kay's rule about how objects interact with each other.</li>\n        <li>Give two disadvantages of the procedural approach highlighted in the lecture.</li>\n      </ol>\n      <button class=\"reveal-btn\">Show answers</button>\n      <div class=\"solution\"><div class=\"sol-label\">Answers</div>\n        <ol>\n          <li>OOP is a paradigm based on wrapping data and behavior related to that data into objects, which are constructed from blueprints called classes.</li>\n          <li><b>Modularity</b>: code written/maintained independently; <b>Information-hiding</b>: internal details hidden behind methods; <b>Code re-use</b>: existing trusted objects used anywhere; <b>Pluggability &amp; debugging ease</b>: swap a bad object like replacing a broken bolt.</li>\n          <li>A class is the blueprint from which individual objects are created; thousands of bicycles of the same make and model are built from the same blueprint, your bicycle is an <b>instance</b> of the class of objects known as bicycles.</li>\n          <li>State: name, color, breed. Behavior: barking, wagging tail. Identity: a serial number / registration id.</li>\n          <li>A program is a bunch of objects telling each other what to do by sending messages.</li>\n          <li>All data is shared (no protection); hard to manage complexity / more difficult to modify.</li>\n        </ol>\n      </div>"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "title": "Topic 1 Quiz: Introduction to OOP",
+   "count": 7,
+   "quizSlug": "01-introduction-to-oop"
+  }
+ ],
+ "headings": [
+  {
+   "id": "what-is-object-oriented-programming",
+   "text": "What is object oriented programming?",
+   "depth": 3
+  },
+  {
+   "id": "why-object-orientation",
+   "text": "Why object orientation?",
+   "depth": 3
+  },
+  {
+   "id": "procedural-vs-object-oriented-the-bank-scenario",
+   "text": "Procedural vs object-oriented: the bank scenario",
+   "depth": 3
+  },
+  {
+   "id": "objects-as-instances-of-classes",
+   "text": "Objects as instances of classes",
+   "depth": 3
+  },
+  {
+   "id": "characteristics-of-an-object",
+   "text": "Characteristics of an object",
+   "depth": 3
+  },
+  {
+   "id": "how-to-start-designing-objects",
+   "text": "How to start designing objects",
+   "depth": 3
+  }
+ ],
+ "hasQuiz": true,
+ "quiz": {
+  "title": "Topic 1 Quiz: Introduction to OOP",
+  "storageKey": "notequiz:oop:01-introduction-to-oop",
+  "questions": [
+   {
+    "prompt": "1. Object-oriented programming is best described as…",
+    "options": [
+     "<input type=\"radio\" name=\"q1a\" value=\"0\">A programming language that replaced C",
+     "<input type=\"radio\" name=\"q1a\" value=\"1\">A way to make programs run without objects",
+     "<input type=\"radio\" name=\"q1a\" value=\"2\">A paradigm based on wrapping data and related behavior into objects built from classes",
+     "<input type=\"radio\" name=\"q1a\" value=\"3\">A technique for compiling code faster"
+    ],
+    "answer": 2,
+    "explanation": "OOP is a paradigm: data + behavior are bundled into objects, constructed from class \"blueprints\"."
+   },
+   {
+    "prompt": "2. Which is NOT one of the four reasons for object orientation given in the lecture?",
+    "options": [
+     "<input type=\"radio\" name=\"q1b\" value=\"0\">Modularity",
+     "<input type=\"radio\" name=\"q1b\" value=\"1\">Faster hardware utilisation",
+     "<input type=\"radio\" name=\"q1b\" value=\"2\">Information-hiding",
+     "<input type=\"radio\" name=\"q1b\" value=\"3\">Pluggability and debugging ease"
+    ],
+    "answer": 1,
+    "explanation": "The four reasons are modularity, information-hiding, code re-use, and pluggability/debugging ease."
+   },
+   {
+    "prompt": "3. A class is…",
+    "options": [
+     "<input type=\"radio\" name=\"q1c\" value=\"0\">A blueprint from which individual objects are created",
+     "<input type=\"radio\" name=\"q1c\" value=\"1\">A running instance in memory",
+     "<input type=\"radio\" name=\"q1c\" value=\"2\">A message passed between objects",
+     "<input type=\"radio\" name=\"q1c\" value=\"3\">A special kind of variable"
+    ],
+    "answer": 0,
+    "explanation": "\"A class is the blueprint from which individual objects are created\", objects are instances of a class."
+   },
+   {
+    "prompt": "4. Which is NOT one of the three characteristics of an object?",
+    "options": [
+     "<input type=\"radio\" name=\"q1d\" value=\"0\">State",
+     "<input type=\"radio\" name=\"q1d\" value=\"1\">Behavior",
+     "<input type=\"radio\" name=\"q1d\" value=\"2\">Identity",
+     "<input type=\"radio\" name=\"q1d\" value=\"3\">Compilation"
+    ],
+    "answer": 3,
+    "explanation": "Objects have state (properties/values), behavior (methods) and identity (e.g. account number, serial no)."
+   },
+   {
+    "prompt": "5. In the object-oriented view, a program is a collection of objects that…",
+    "options": [
+     "<input type=\"radio\" name=\"q1e\" value=\"0\">Share all their data globally",
+     "<input type=\"radio\" name=\"q1e\" value=\"1\">Pass messages to each other, and each object decides what to do with a received message",
+     "<input type=\"radio\" name=\"q1e\" value=\"2\">Execute strictly in a fixed sequence",
+     "<input type=\"radio\" name=\"q1e\" value=\"3\">Are deleted after every method call"
+    ],
+    "answer": 1,
+    "explanation": "Objects pass messages; each object decides what to do with a received message."
+   },
+   {
+    "prompt": "6. The focus of object orientation is on…",
+    "options": [
+     "<input type=\"radio\" name=\"q1f\" value=\"0\">Functions and procedures",
+     "<input type=\"radio\" name=\"q1f\" value=\"1\">Hardware efficiency",
+     "<input type=\"radio\" name=\"q1f\" value=\"2\">Data, its attributes and how it is manipulated",
+     "<input type=\"radio\" name=\"q1f\" value=\"3\">The exact algorithm of manipulation"
+    ],
+    "answer": 2,
+    "explanation": "OO focuses on data and not on function; the exact mechanism of manipulation is not the primary focus."
+   },
+   {
+    "prompt": "7. Instantiation is…",
+    "options": [
+     "<input type=\"radio\" name=\"q1g\" value=\"0\">The creation of a realized instance from a class (e.g. with new)",
+     "<input type=\"radio\" name=\"q1g\" value=\"1\">Deleting an object from memory",
+     "<input type=\"radio\" name=\"q1g\" value=\"2\">Writing the class source code",
+     "<input type=\"radio\" name=\"q1g\" value=\"3\">Passing a message between two objects"
+    ],
+    "answer": 0,
+    "explanation": "Instantiation = creating a real instance of a class; in Java the new keyword performs it."
+   }
+  ]
+ }
+}

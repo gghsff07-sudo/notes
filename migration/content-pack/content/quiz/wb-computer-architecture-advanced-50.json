@@ -1,0 +1,559 @@
+{
+ "id": "wb-computer-architecture-advanced-50",
+ "title": "Computer Architecture Advanced",
+ "category": "Computer Architecture",
+ "source": "MCQ bank",
+ "storageKey": "quizbank:wb-computer-architecture-advanced-50",
+ "questions": [
+  {
+   "prompt": "What is the relationship between cache levels?",
+   "options": [
+    "All same size",
+    "Level n is smaller and faster than n+1",
+    "Higher levels are slower",
+    "L3 is fastest"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which IBM architecture survived from 1970 to modern times?",
+   "options": [
+    "System/360",
+    "System/370",
+    "System/390",
+    "zSeries"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does propagation delay affect in bus systems?",
+   "options": [
+    "Power consumption",
+    "Performance",
+    "Data storage",
+    "Instruction set"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which component is responsible for overall system operation control?",
+   "options": [
+    "Memory",
+    "I/O Module",
+    "CPU",
+    "Bus Controller"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What makes I/O functionally similar to memory from computer's viewpoint?",
+   "options": [
+    "Both use same voltage",
+    "Both have Read and Write operations",
+    "Both are on motherboard",
+    "Both use same speed"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the instruction format example, how many bits are for opcode?",
+   "options": [
+    "8 bits",
+    "4 bits",
+    "12 bits",
+    "16 bits"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is a chip in computer systems?",
+   "options": [
+    "Metal connector",
+    "Cooling device",
+    "Silicon with integrated circuits",
+    "Power supply unit"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which is fixed first when designing a computer?",
+   "options": [
+    "Organization",
+    "Architecture",
+    "Both simultaneously",
+    "Power requirements"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the opcode 0001 (hex 1) represent in the example?",
+   "options": [
+    "Store AC",
+    "Add to AC",
+    "Load AC from memory",
+    "Jump"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many words can be directly addressed with 12-bit address?",
+   "options": [
+    "1024",
+    "2048",
+    "4096",
+    "8192"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the disadvantage of interrupts?",
+   "options": [
+    "Slower I/O",
+    "CPU overhead",
+    "More power usage",
+    "Less memory"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which state comes after instruction fetch in the detailed cycle?",
+   "options": [
+    "Execute",
+    "Operand fetch",
+    "Instruction operation decoding",
+    "Data operation"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What sends interrupt signals to the processor?",
+   "options": [
+    "Only memory",
+    "Only timer",
+    "I/O modules can",
+    "Only software"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "In a 32-bit data bus, how many bits transfer at once?",
+   "options": [
+    "8",
+    "16",
+    "32",
+    "64"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is an ISR in interrupt context?",
+   "options": [
+    "Instruction Set Register",
+    "Interrupt Service Routine",
+    "Internal System Resource",
+    "Input Signal Register"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which bus type uses separate lines for different functions?",
+   "options": [
+    "Multiplexed",
+    "Functional dedication",
+    "Shared",
+    "Virtual"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What happens during operand fetch state?",
+   "options": [
+    "Instruction is decoded",
+    "Get operand from memory or I/O",
+    "Calculate next address",
+    "Store result"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which is an example of a program interrupt?",
+   "options": [
+    "Power failure",
+    "Printer done",
+    "Division by zero",
+    "Timer expired"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does a bus controller also referred to as?",
+   "options": [
+    "Manager",
+    "Arbiter",
+    "Coordinator",
+    "Scheduler"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the timing example, what priority was the printer ISR?",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "5"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What determines if instruction or data on data bus?",
+   "options": [
+    "Bus speed",
+    "No difference at this level",
+    "Special flag bit",
+    "Memory location"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which interconnection structure is most common?",
+   "options": [
+    "Ring topology",
+    "Star topology",
+    "Bus structures",
+    "Mesh network"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does physical dedication in buses involve?",
+   "options": [
+    "Separate data and address",
+    "Multiple buses for module subsets",
+    "Single shared bus",
+    "Wireless connections"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "When does processor check for interrupts?",
+   "options": [
+    "Start of fetch cycle",
+    "During execution",
+    "End of instruction cycle",
+    "Randomly"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the purpose of MBR register?",
+   "options": [
+    "Store addresses",
+    "Buffer data to/from memory",
+    "Hold instructions",
+    "Control I/O"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which modern computers use point-to-point interconnection?",
+   "options": [
+    "Only mainframes",
+    "Embedded systems primarily",
+    "Modern systems increasingly",
+    "Legacy systems only"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does distributed bus arbitration lack?",
+   "options": [
+    "Access control",
+    "Central controller",
+    "Bus lines",
+    "Timing mechanism"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How does higher-order bits usage differ from lower-order in address bus?",
+   "options": [
+    "Speed difference",
+    "Higher selects module, lower selects location within",
+    "No difference",
+    "Power consumption"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What type of processing do nested interrupts use?",
+   "options": [
+    "Sequential only",
+    "Priority-based",
+    "Random",
+    "First-come-first-served"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the example, what is stored at memory location 940?",
+   "options": [
+    "Instruction",
+    "Data value 0003",
+    "Address",
+    "Control signal"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What do control signals transmit?",
+   "options": [
+    "Only data",
+    "Only addresses",
+    "Command and timing information",
+    "Power"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which generation used vacuum tubes?",
+   "options": [
+    "1st",
+    "2nd",
+    "3rd",
+    "4th"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the main printed circuit board called?",
+   "options": [
+    "Expansion board",
+    "Motherboard or system board",
+    "Logic board",
+    "Memory board"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many different opcodes possible with 4 bits?",
+   "options": [
+    "4",
+    "8",
+    "16",
+    "32"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does instruction address calculation determine?",
+   "options": [
+    "Operand location",
+    "Address of next instruction",
+    "Memory capacity",
+    "Bus speed"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which is NOT an advantage of interrupts?",
+   "options": [
+    "Increases efficiency",
+    "Decreases waiting",
+    "Simpler hardware",
+    "Stops instruction wastage"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is placed on system stack during interrupt?",
+   "options": [
+    "Next instruction only",
+    "User information and state",
+    "I/O data",
+    "Bus address"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In Von Neumann, how is memory addressable?",
+   "options": [
+    "By data type",
+    "By location regardless of type",
+    "By priority",
+    "By module"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What happens if no interrupt is pending?",
+   "options": [
+    "System halts",
+    "Proceeds to fetch cycle",
+    "Waits for interrupt",
+    "Resets PC"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which component would you find on a motherboard slot?",
+   "options": [
+    "Power supply",
+    "Monitor",
+    "Processor chip",
+    "Keyboard"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What makes buses still used in embedded systems?",
+   "options": [
+    "They are faster",
+    "Better for microcontrollers",
+    "Cheaper always",
+    "More reliable always"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the example at t=20, what interrupt occurred?",
+   "options": [
+    "Printer",
+    "Communication",
+    "Disk",
+    "Timer"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What must a module do to send data to another via bus?",
+   "options": [
+    "Wait for permission only",
+    "Obtain bus use and transfer data",
+    "Send signal only",
+    "Nothing special"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which register tells CPU which instruction is executing?",
+   "options": [
+    "PC",
+    "MAR",
+    "IR",
+    "MBR"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the key for describing complex computer systems?",
+   "options": [
+    "Detailed diagrams",
+    "Mathematical formulas",
+    "Recognize hierarchical nature",
+    "Component lists"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "In operand store state, where is result written?",
+   "options": [
+    "Only to memory",
+    "Only to registers",
+    "Memory or I/O",
+    "Cache only"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What occurs in a bus cycle?",
+   "options": [
+    "Complete program execution",
+    "Single 1-0 clock transmission",
+    "Memory refresh",
+    "Interrupt handling"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which has better scalability?",
+   "options": [
+    "Single bus",
+    "Point-to-point",
+    "Multiplexed bus",
+    "All equal"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the example opcode 0101 (hex 5) do?",
+   "options": [
+    "Load AC",
+    "Store AC",
+    "Add to AC from memory",
+    "Subtract"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Where does John von Neumann develop the architecture?",
+   "options": [
+    "MIT",
+    "Stanford",
+    "Institute for Advanced Studies, Princeton",
+    "Harvard"
+   ],
+   "answer": 2,
+   "explanation": ""
+  }
+ ]
+}

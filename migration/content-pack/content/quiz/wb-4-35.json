@@ -1,0 +1,394 @@
+{
+ "id": "wb-4-35",
+ "title": "E-Business Systems (Lecture 01)",
+ "category": "E-Business",
+ "source": "MCQ bank",
+ "storageKey": "quizbank:wb-4-35",
+ "questions": [
+  {
+   "prompt": "What is electronic business (e-business)?",
+   "options": [
+    "Buying and selling goods over the internet only",
+    "Doing business electronically over open networks, substituting information for physical processes",
+    "A social media marketing strategy",
+    "A type of accounting software"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is electronic commerce (e-commerce)?",
+   "options": [
+    "Running an entire business using the internet",
+    "Managing supply chains digitally",
+    "The buying and selling of goods and services over an electronic network, primarily the internet",
+    "A collaborative business technology"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "E-Business is described as a collection of which of the following?",
+   "options": [
+    "Only e-commerce and CRM",
+    "E-commerce, CRM, supply chain management, knowledge management, business intelligence, and collaborative technologies",
+    "Only supply chain and logistics tools",
+    "Payment gateways and hosting services"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Between e-commerce and e-business, which is the superset?",
+   "options": [
+    "E-commerce",
+    "E-business",
+    "Both are equal",
+    "Neither"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Is e-commerce limited to monetary transactions?",
+   "options": [
+    "Yes",
+    "No",
+    "Only for B2B",
+    "Only for C2C"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Is e-business limited to monetary transactions?",
+   "options": [
+    "Yes",
+    "No",
+    "Only for B2C",
+    "Only online retailers"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does e-commerce primarily require?",
+   "options": [
+    "A website",
+    "Website, CRM, ERP, etc.",
+    "Only a payment gateway",
+    "A mobile app"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which networks does e-business use?",
+   "options": [
+    "Internet only",
+    "Intranet only",
+    "Internet, Intranet, and Extranet",
+    "Extranet only"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is a primary objective of e-commerce?",
+   "options": [
+    "Increasing the speed and efficiency of business transactions and processes",
+    "Reducing the number of online businesses",
+    "Limiting customer reach",
+    "Increasing prices through reduced competition"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many general categories of e-commerce are there?",
+   "options": [
+    "Four",
+    "Five",
+    "Six",
+    "Seven"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does B2B stand for in e-commerce?",
+   "options": [
+    "Business-to-Broker",
+    "Business-to-Business",
+    "Buyer-to-Business",
+    "Business-to-Bank"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which e-commerce category corresponds to the retail section of e-commerce?",
+   "options": [
+    "B2B",
+    "B2C",
+    "C2C",
+    "B2A"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which e-commerce category is exemplified by eBay.com?",
+   "options": [
+    "B2B",
+    "B2C",
+    "C2C",
+    "C2B"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Logo creation offered by an individual to a company is an example of which category?",
+   "options": [
+    "B2B",
+    "C2B",
+    "B2A",
+    "C2A"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Transactions conducted online between companies and public administration fall under which category?",
+   "options": [
+    "B2A",
+    "C2A",
+    "B2C",
+    "C2C"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Distance learning and medical appointments are examples of which e-commerce category?",
+   "options": [
+    "B2A",
+    "C2A",
+    "B2B",
+    "C2B"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which period marks the Pre-Internet Era of e-business evolution?",
+   "options": [
+    "1940s-1980s",
+    "1990s",
+    "2000s",
+    "2010s"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What form of electronic messaging began during the 1948 Berlin airlift?",
+   "options": [
+    "Email",
+    "Telex",
+    "Fax",
+    "SMS"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In what year was Electronic Data Interchange (EDI) introduced?",
+   "options": [
+    "1965",
+    "1975",
+    "1985",
+    "1995"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does EDI stand for?",
+   "options": [
+    "Electronic Data Integration",
+    "Electronic Digital Interchange",
+    "Computer-to-Computer Electronic Data Interchange",
+    "Enterprise Data Interface"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "In what year was the World Wide Web launched?",
+   "options": [
+    "1989",
+    "1991",
+    "1993",
+    "1995"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "When did the first secure online credit card transaction take place?",
+   "options": [
+    "1991",
+    "1994",
+    "1997",
+    "2000"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which term did IBM officially popularize in 1997?",
+   "options": [
+    "E-commerce",
+    "E-business",
+    "M-commerce",
+    "Digital economy"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which secure payment platform helped make online buying trusted in the 2000s?",
+   "options": [
+    "Stripe",
+    "PayPal",
+    "Venmo",
+    "Square"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Shopping conducted primarily through smartphone apps is known as?",
+   "options": [
+    "E-commerce",
+    "M-commerce",
+    "C-commerce",
+    "T-commerce"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What technologies power the 'Intelligent Digital Ecosystems' era of e-business?",
+   "options": [
+    "Fax machines and telex",
+    "Cloud computing, artificial intelligence, and big data",
+    "Dial-up modems",
+    "EDI only"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What do intelligent digital ecosystems merge according to the lecture?",
+   "options": [
+    "Online and physical stores into omnichannel experiences",
+    "B2B and C2C markets",
+    "CRM and ERP systems",
+    "Text and hypermedia"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "One advantage of e-commerce is that buying/selling can happen when?",
+   "options": [
+    "Only during business hours",
+    "24/7",
+    "Only on weekdays",
+    "Only during sales events"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of these is an advantage of e-commerce mentioned in the lecture?",
+   "options": [
+    "Requires physical company set-ups",
+    "No need of physical company set-ups",
+    "Higher operational costs",
+    "Limited geographic reach"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which type of products are harder to sell online according to the lecture's disadvantages?",
+   "options": [
+    "Electronics",
+    "Perishable grocery products",
+    "Books",
+    "Software"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What happens during a site crash, as noted as a disadvantage of e-commerce?",
+   "options": [
+    "No one can buy",
+    "Prices automatically drop",
+    "Sales increase",
+    "Customer loyalty improves"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does SWOT analysis help identify about a business unit?",
+   "options": [
+    "Only its profits",
+    "Strengths, Weaknesses, Opportunities, and Threats",
+    "Only its competitors",
+    "Only its employees"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In a SWOT analysis, what does the analyst review first?",
+   "options": [
+    "The operating environment for opportunities and threats",
+    "The business unit's strengths and weaknesses",
+    "Competitor pricing",
+    "Government regulations"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many credits is the ICT2142 module worth?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What percentage does the Theory Exam contribute to the evaluation criteria?",
+   "options": [
+    "50%",
+    "60%",
+    "70%",
+    "80%"
+   ],
+   "answer": 2,
+   "explanation": ""
+  }
+ ]
+}

@@ -1,0 +1,394 @@
+{
+ "id": "wb-5-35",
+ "title": "E-Business Models and Digital Value Creation (Lecture 02)",
+ "category": "E-Business",
+ "source": "MCQ bank",
+ "storageKey": "quizbank:wb-5-35",
+ "questions": [
+  {
+   "prompt": "What is a business model?",
+   "options": [
+    "A legal document required to start a company",
+    "A company's core strategy for how it creates, delivers, and captures value",
+    "A marketing slogan",
+    "A financial statement"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following does a business model outline?",
+   "options": [
+    "Only the company's logo and branding",
+    "What is sold, who the customers are, how they are reached, and how the company profits",
+    "Only the office location",
+    "Only employee salaries"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is a digital business model?",
+   "options": [
+    "A model where only digital products can be sold",
+    "A model that uses digital technologies to create, deliver, and/or capture value",
+    "A model limited to software companies",
+    "A model that avoids physical products entirely"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Does digital business necessarily mean the product itself is digital?",
+   "options": [
+    "Yes, always",
+    "No, physical products can be sold through a digital platform",
+    "Only for subscription models",
+    "Only for marketplaces"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which example combines physical accommodation with a digital platform?",
+   "options": [
+    "Daraz",
+    "Uber",
+    "Airbnb",
+    "Netflix"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which example combines physical transportation with a digital platform?",
+   "options": [
+    "Uber",
+    "Airbnb",
+    "Daraz",
+    "Spotify"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "In traditional business models, customer interaction is mainly?",
+   "options": [
+    "Digital",
+    "Physical",
+    "Omnichannel",
+    "Automated"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In digital business models, market reach is typically?",
+   "options": [
+    "Geographically limited",
+    "Potentially global",
+    "Restricted to one city",
+    "Limited to a single country"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Compared to traditional models, digital models generate what kind of customer data?",
+   "options": [
+    "Relatively limited data",
+    "No customer data",
+    "Large volumes of behavioral data",
+    "Only financial data"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "How does scalability typically compare between traditional and digital models?",
+   "options": [
+    "Traditional models are often highly scalable",
+    "Digital models are often highly scalable",
+    "Both are equally limited",
+    "Neither model is scalable"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which revenue models are commonly associated with digital business models?",
+   "options": [
+    "Only wholesale and retail",
+    "Subscription, commission, advertising, freemium, etc.",
+    "Only cash sales",
+    "Only barter systems"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How does customer feedback speed typically differ between traditional and digital models?",
+   "options": [
+    "Traditional feedback is often real-time",
+    "Digital feedback is often real-time",
+    "Both are equally slow",
+    "Feedback speed does not differ"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does an e-business model describe?",
+   "options": [
+    "How a company designs its logo",
+    "How an organization uses electronic networks and digital technologies to conduct business activities and create value",
+    "How a company hires employees",
+    "How a company files taxes"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following is included under e-business activities?",
+   "options": [
+    "Only buying and selling",
+    "Buying/selling, marketing, customer service, procurement, supply-chain management, payments, and collaboration",
+    "Only marketing",
+    "Only electronic payments"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many categories of e-business models are listed in the lecture?",
+   "options": [
+    "Four",
+    "Five",
+    "Six",
+    "Seven"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is a digital platform, as defined in the lecture?",
+   "options": [
+    "A physical marketplace",
+    "A digital service that facilitates interactions between two or more distinct but interdependent groups of users",
+    "A single company's internal database",
+    "A type of programming language"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of these is given as an example of a platform-based business model?",
+   "options": [
+    "Daraz, Uber, Airbnb",
+    "PayPal only",
+    "EDI systems",
+    "Telex networks"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does a subscription business model charge customers?",
+   "options": [
+    "A one-time fee only",
+    "A recurring fee for continued access to a product or service",
+    "No fee at all",
+    "A fee only after cancellation"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of these is an example of a subscription business model?",
+   "options": [
+    "Streaming services",
+    "One-time product purchase",
+    "Garage sale",
+    "Barter trade"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What defines a freemium business model?",
+   "options": [
+    "All features require payment upfront",
+    "Customers receive a basic version for free, while advanced features require payment",
+    "Everything is free permanently",
+    "Only businesses can use the product"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is an on-demand business model?",
+   "options": [
+    "A model that provides a product or service when the customer requests it",
+    "A model that only sells subscriptions",
+    "A model limited to physical stores",
+    "A model with fixed delivery schedules only"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following is an example of an on-demand business model?",
+   "options": [
+    "Ride-hailing",
+    "Print newspaper subscription",
+    "Traditional retail store",
+    "Wholesale distribution"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does a marketplace business model create?",
+   "options": [
+    "A single-seller online store",
+    "A digital environment where multiple buyers and sellers can interact",
+    "A physical retail chain",
+    "A private internal company network"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of these is NOT listed as a marketplace revenue source?",
+   "options": [
+    "Commission",
+    "Transaction fees",
+    "Advertising",
+    "Government subsidies"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which company is given as an example of a marketplace business model?",
+   "options": [
+    "Daraz",
+    "Netflix",
+    "Spotify",
+    "Zoom"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "How is 'value' defined in the context of digital value creation?",
+   "options": [
+    "The price printed on a product",
+    "The benefit a customer receives from a product, service, or experience relative to what they give up to obtain it",
+    "The number of features in a product",
+    "The cost of manufacturing a product"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following can digital businesses use to create value?",
+   "options": [
+    "Only advertising",
+    "Information, convenience, personalization, speed, connectivity, automation, data analytics, network effects",
+    "Only lower prices",
+    "Only physical location"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does a value chain represent?",
+   "options": [
+    "The list of a company's shareholders",
+    "The activities through which an organization creates value for customers",
+    "The company's tax obligations",
+    "A company's advertising budget"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the digital value chain example, what comes immediately after 'Online Order'?",
+   "options": [
+    "Digital Payment",
+    "Ratings & Reviews",
+    "Customer Data",
+    "Analytics"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the digital value chain example, what follows 'Customer' after delivery?",
+   "options": [
+    "Digital Payment",
+    "Ratings & Reviews",
+    "Digital Inventory System",
+    "Online Marketplace"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "According to the lecture, what can customer-generated data become?",
+   "options": [
+    "Irrelevant once collected",
+    "An input into future value creation",
+    "Only used for advertising to competitors",
+    "Discarded immediately"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is a network effect?",
+   "options": [
+    "A decrease in server performance under high traffic",
+    "When the value or usefulness of a product/service changes as the number of users changes",
+    "A type of internet connection",
+    "A pricing discount for referrals"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is a direct network effect?",
+   "options": [
+    "Value increases for one group because a different group grows",
+    "Value to a user increases as more users of the same type join the network",
+    "Value decreases as more users join",
+    "Value stays constant regardless of users"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is an indirect network effect?",
+   "options": [
+    "Value to a user increases as more users of the same type join",
+    "Value for one group increases because the number of users in another group increases",
+    "A network effect that never occurs in digital platforms",
+    "A decrease in value for all users over time"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following is one of the lecture's objectives for this session?",
+   "options": [
+    "Explain digital value chains and network effects",
+    "Teach how to write EDI code",
+    "Design a company logo",
+    "Calculate tax obligations for e-businesses"
+   ],
+   "answer": 0,
+   "explanation": ""
+  }
+ ]
+}

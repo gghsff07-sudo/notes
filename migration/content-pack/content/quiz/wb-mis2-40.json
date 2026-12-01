@@ -1,0 +1,449 @@
+{
+ "id": "wb-mis2-40",
+ "title": "Global E-Business - Lecture 02",
+ "category": "Management Information Systems",
+ "source": "MCQ bank",
+ "storageKey": "quizbank:wb-mis2-40",
+ "questions": [
+  {
+   "prompt": "What are business processes?",
+   "options": [
+    "Sets of activities and steps required to produce a product or service",
+    "Only the financial transactions of a firm",
+    "Software applications used by managers",
+    "Hardware components of an information system"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Business processes may be tied to a functional area or be:",
+   "options": [
+    "Cross functional",
+    "Externally managed only",
+    "Unrelated to information systems",
+    "Limited to manufacturing"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which is an example of a cross-functional business process?",
+   "options": [
+    "Hiring employees",
+    "Fulfilling a customer order",
+    "Paying creditors",
+    "Checking product quality"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "A business can be seen as a collection of:",
+   "options": [
+    "Departments only",
+    "Business processes",
+    "Software systems",
+    "Employees only"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which is a functional business process in Sales and Marketing?",
+   "options": [
+    "Paying creditors",
+    "Identifying customers",
+    "Hiring employees",
+    "Creating financial statements"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which is a functional business process in Finance and Accounting?",
+   "options": [
+    "Assembling the product",
+    "Enrolling employees in benefits plans",
+    "Creating financial statements",
+    "Making customers aware of the product"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the Order Fulfillment Process example, which department generates and submits the order?",
+   "options": [
+    "Accounting",
+    "Manufacturing and Production",
+    "Sales",
+    "Human Resources"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Information technology enhances business processes mainly by:",
+   "options": [
+    "Increasing efficiency of existing processes and enabling entirely new processes",
+    "Removing the need for management",
+    "Eliminating all manual work permanently",
+    "Reducing the number of business functions"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Amazon's Kindle e-book and buying a computer online at Best Buy are examples of:",
+   "options": [
+    "Transaction Processing Systems",
+    "New business models enabled by IT",
+    "Executive Support Systems",
+    "Knowledge Management Systems"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Transaction Processing Systems (TPS) primarily:",
+   "options": [
+    "Support senior executive strategic decisions",
+    "Perform and record daily routine transactions necessary to conduct business",
+    "Analyze historical trends only",
+    "Link the enterprise with external partners only"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "TPS serve which organizational level?",
+   "options": [
+    "Operational level",
+    "Senior management level only",
+    "Middle management level only",
+    "External stakeholders only"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "TPS serve decision making that is:",
+   "options": [
+    "Non-routine and unstructured",
+    "Predefined and structured",
+    "Random and unpredictable",
+    "Entirely manual"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "A payroll TPS keeps track of:",
+   "options": [
+    "Customer complaints",
+    "Money paid to employees",
+    "Supplier contracts",
+    "Marketing campaigns"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Business Intelligence software applications are used to:",
+   "options": [
+    "Record daily routine transactions",
+    "Analyze current and historical data to find patterns and trends for decision-making",
+    "Replace TPS entirely",
+    "Manage only payroll data"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Business Intelligence systems mainly support:",
+   "options": [
+    "Operational employees",
+    "Middle and senior management",
+    "External customers",
+    "Suppliers only"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Management Information Systems (MIS) primarily serve:",
+   "options": [
+    "Operational employees",
+    "Middle management",
+    "External vendors",
+    "Customers directly"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "MIS provide reports on the firm's current performance based on data from:",
+   "options": [
+    "DSS",
+    "ESS",
+    "TPS",
+    "CRM"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "MIS typically have:",
+   "options": [
+    "High analytic capability",
+    "Little analytic capability",
+    "No connection to TPS data",
+    "Only external data sources"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Marketing Information Systems help managers identify key customers and assist with:",
+   "options": [
+    "Payroll processing",
+    "Market segmentation",
+    "Production planning",
+    "Plant location"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which module is NOT part of a Human Resource Information System (HRIS)?",
+   "options": [
+    "Payroll Module",
+    "Time and Attendance Module",
+    "Production Control Module",
+    "Employee Self-Service Module"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Financial Management Information Systems (FMIS) help managers evaluate:",
+   "options": [
+    "Sources of funds best suited for the firm, risk, and gain",
+    "Employee attendance records",
+    "Product design specifications",
+    "Customer complaint logs"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Production Management Information Systems (PMIS) are concerned with:",
+   "options": [
+    "Recruiting employees",
+    "Planning and control of activities that transform input into output",
+    "Managing customer relationships",
+    "Evaluating stock market prices"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Decision Support Systems (DSS) primarily serve:",
+   "options": [
+    "Operational employees",
+    "Middle management for non-routine decision making",
+    "Only senior executives",
+    "External suppliers"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "'What is the impact on production schedule if December sales doubled?' is an example question addressed by:",
+   "options": [
+    "Transaction Processing Systems",
+    "Decision Support Systems",
+    "Knowledge Management Systems",
+    "Intranets"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Executive Support Systems (ESS) support:",
+   "options": [
+    "Operational staff",
+    "Senior management",
+    "Only IT department",
+    "Only external auditors"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "ESS address decisions that require:",
+   "options": [
+    "Predefined structured procedures only",
+    "Judgment, evaluation, and insight",
+    "No management input",
+    "Only routine calculations"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "A digital dashboard showing working capital, receivables, payables, cash flow, and inventory is an example of:",
+   "options": [
+    "Transaction Processing System",
+    "Executive Support System",
+    "Marketing Information System",
+    "Human Resource Information System"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Regarding the relationship of systems to one another, TPS is described as:",
+   "options": [
+    "A recipient of data only",
+    "A major source of data for other systems",
+    "Irrelevant to other systems",
+    "Only used by executives"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Enterprise applications are designed to:",
+   "options": [
+    "Serve only one functional area",
+    "Span functional areas and execute business processes across the firm",
+    "Replace all TPS systems",
+    "Only be used by senior executives"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following is one of the four major enterprise applications?",
+   "options": [
+    "Payroll Module",
+    "Supply Chain Management Systems",
+    "Digital Dashboard",
+    "Time and Attendance Module"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Enterprise Systems (ERP) collect data from different firm functions and store it in:",
+   "options": [
+    "Multiple fragmented databases",
+    "A single central data repository",
+    "External vendor systems only",
+    "Paper-based ledgers"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Enterprise Systems mainly resolve the problem of:",
+   "options": [
+    "Fragmented, redundant data sets and systems",
+    "Excessive centralization",
+    "Lack of employees",
+    "Too much market competition"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Supply Chain Management (SCM) Systems manage the firm's relationship with:",
+   "options": [
+    "Customers",
+    "Suppliers",
+    "Shareholders",
+    "Government agencies"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Customer Relationship Management (CRM) Systems aim to optimize:",
+   "options": [
+    "Employee payroll accuracy",
+    "Revenue, customer satisfaction, and customer retention",
+    "Supplier delivery schedules",
+    "Production line speed"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Knowledge Management Systems (KMS) support processes for:",
+   "options": [
+    "Only storing financial records",
+    "Acquiring, creating, storing, distributing, applying, and integrating knowledge",
+    "Managing supplier contracts exclusively",
+    "Processing payroll transactions"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Intranets are:",
+   "options": [
+    "Web sites accessible externally to vendors only",
+    "Internal company web sites accessible only by employees",
+    "Public websites with no restrictions",
+    "Used exclusively for e-commerce"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Extranets are often used to:",
+   "options": [
+    "Restrict all external access completely",
+    "Coordinate the supply chain with vendors and suppliers",
+    "Replace intranets entirely",
+    "Manage only internal payroll data"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "E-business refers to:",
+   "options": [
+    "Only buying and selling goods online",
+    "Use of digital technology and the Internet to drive major business processes",
+    "Only government online services",
+    "Only internal company communication"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "E-commerce is best described as:",
+   "options": [
+    "A broader concept than e-business",
+    "A subset of e-business involving buying and selling goods and services through the Internet",
+    "Unrelated to e-business",
+    "Only applicable to government services"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "E-government refers to using Internet technology to deliver information and services to:",
+   "options": [
+    "Only private corporations",
+    "Citizens, employees, and businesses",
+    "Only foreign governments",
+    "Only shareholders"
+   ],
+   "answer": 1,
+   "explanation": ""
+  }
+ ]
+}

@@ -1,0 +1,559 @@
+{
+ "id": "wb-ebs6-50",
+ "title": "E-Commerce Platforms and Tools - Lecture 06",
+ "category": "E-Business Systems",
+ "source": "MCQ bank",
+ "storageKey": "quizbank:wb-ebs6-50",
+ "questions": [
+  {
+   "prompt": "Which three main categories of e-commerce platforms are covered in this lecture?",
+   "options": [
+    "Free, premium and enterprise",
+    "Open-source, SaaS and custom-developed",
+    "Mobile, desktop and tablet",
+    "B2B, B2C and C2C"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How are open-source e-commerce platforms described in the lecture?",
+   "options": [
+    "Fully hosted and managed by a third-party provider on a subscription basis",
+    "Built entirely from scratch for a single business",
+    "Free, publicly available source code that a business can download, host and customize itself",
+    "Closed software licensed per transaction"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following is an example of an open-source e-commerce platform?",
+   "options": [
+    "Shopify",
+    "BigCommerce",
+    "Wix eCommerce",
+    "WooCommerce"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following is NOT an open-source e-commerce platform?",
+   "options": [
+    "Shopify",
+    "PrestaShop",
+    "OpenCart",
+    "Magento Open Source"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Open-source platforms are free to use, but which costs still apply?",
+   "options": [
+    "None; everything is free",
+    "Only a monthly subscription fee to the platform owner",
+    "Hosting, development and maintenance",
+    "Only per-transaction fees"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What level of control do open-source platforms give a business?",
+   "options": [
+    "Control over design only",
+    "Full control over source code, design and functionality",
+    "No control over functionality",
+    "Control over pricing only"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does an open-source platform typically require from the business?",
+   "options": [
+    "In-house or hired technical expertise to build and maintain",
+    "No technical expertise at all",
+    "Only a credit card to sign up",
+    "A dedicated hardware vendor"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is a key strength of the open-source ecosystem mentioned in the lecture?",
+   "options": [
+    "Guaranteed 24/7 provider-managed hosting",
+    "A fixed monthly subscription",
+    "Automatic security updates by the provider",
+    "Large plugin/extension ecosystems and community support"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "On an open-source platform, who is responsible for security updates and scaling?",
+   "options": [
+    "The platform's subscription provider",
+    "The payment gateway",
+    "The business itself",
+    "The customers"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which type of business is an open-source platform best suited for?",
+   "options": [
+    "Startups with no technical staff that need to launch within days",
+    "Businesses with technical skills in-house that want complete ownership and customization",
+    "Companies that want zero responsibility for security",
+    "Businesses that want to pay only a monthly fee"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does SaaS stand for?",
+   "options": [
+    "Software-as-a-Service",
+    "System-as-a-Server",
+    "Storefront-as-a-Solution",
+    "Secure-as-a-Service"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "How are SaaS e-commerce platforms delivered?",
+   "options": [
+    "As source code the business downloads and hosts",
+    "As original code written from scratch",
+    "As a one-time purchased package installed locally",
+    "Fully hosted and managed by a third-party provider on a subscription basis"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following are examples of SaaS e-commerce platforms?",
+   "options": [
+    "WooCommerce, PrestaShop and OpenCart",
+    "Shopify, BigCommerce and Wix eCommerce",
+    "Magento Open Source, OpenCart and WooCommerce",
+    "Laravel, Django and Spring"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Why are SaaS platforms quick to set up?",
+   "options": [
+    "Because they have no payment features",
+    "Because the business writes the code itself",
+    "Because there are no servers or infrastructure to manage",
+    "Because they require a dedicated development team"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "On a SaaS platform, which of the following does the provider handle?",
+   "options": [
+    "Hosting, security, updates and scalability",
+    "Only the design of the store",
+    "Only product photography",
+    "Nothing; the business handles everything"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "How do SaaS platforms typically charge businesses?",
+   "options": [
+    "A one-time lifetime licence",
+    "Free forever with no charges",
+    "A fee based on source code downloads",
+    "A monthly or annual subscription fee"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the main limitation of SaaS platforms mentioned in the lecture?",
+   "options": [
+    "Customization is unlimited",
+    "Customization is more limited",
+    "Customization is impossible",
+    "Customization requires access to the source code"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which built-in features are typical of SaaS platforms?",
+   "options": [
+    "Payment gateways, themes and an apps/add-ons marketplace",
+    "A blank code editor only",
+    "Physical warehouse management",
+    "A dedicated development staff"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "How much technical expertise is needed to launch and run a SaaS store?",
+   "options": [
+    "Advanced server administration skills",
+    "A full software development team",
+    "Minimal technical expertise",
+    "Database design certification"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which type of business is a SaaS platform best suited for?",
+   "options": [
+    "Large enterprises with unique, complex requirements",
+    "Businesses that want full ownership of source code",
+    "Companies with large in-house development teams",
+    "Startups and SMEs that want to launch quickly with minimal technical overhead"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "How is a custom-developed e-commerce solution built?",
+   "options": [
+    "By subscribing to a hosted service",
+    "From scratch (or heavily customized) using web frameworks and original code",
+    "By installing a free plugin",
+    "By choosing a theme from a marketplace"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following is a key benefit of a custom-developed solution?",
+   "options": [
+    "Complete flexibility with tailored features, workflows and UX",
+    "The lowest cost and fastest launch",
+    "No need for a development team",
+    "Provider-managed security updates"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What kind of integration can a custom-developed solution provide?",
+   "options": [
+    "Integration limited to the platform's app marketplace",
+    "Integration only with social media",
+    "Deep integration with existing ERP, CRM or legacy systems",
+    "No integration with other systems"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following is a drawback of custom-developed solutions?",
+   "options": [
+    "Limited customization",
+    "Licensing limits on the code",
+    "Dependence on a provider's subscription",
+    "Higher development cost and longer time-to-market"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does a business get regarding code and data with a custom-built solution?",
+   "options": [
+    "Full ownership of code and data, with no licensing limits",
+    "Shared ownership with the platform provider",
+    "Ownership of data only",
+    "Temporary licensed access to the code"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What team does a custom-developed solution need?",
+   "options": [
+    "No team; it maintains itself",
+    "A dedicated development and maintenance team",
+    "Only a part-time content editor",
+    "Only the provider's support staff"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which kind of business is a custom-developed solution best suited for?",
+   "options": [
+    "Small startups wanting a quick launch",
+    "Hobbyists with no budget",
+    "Large enterprises with unique, complex requirements that no existing platform can meet",
+    "Businesses that want the cheapest option"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the comparison of the three approaches, which one has the highest cost and timeline?",
+   "options": [
+    "Custom-Built",
+    "Open-Source",
+    "SaaS",
+    "All three are equal"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which approach is described as having a low license cost and DIY hosting?",
+   "options": [
+    "SaaS",
+    "Custom-Built",
+    "A hosted marketplace",
+    "Open-Source"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which approach is described as having a subscription fee, limited customization, and a provider who manages security/updates?",
+   "options": [
+    "Open-Source",
+    "SaaS",
+    "Custom-Built",
+    "None of them"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which approach is described as offering unlimited customization and full control & ownership?",
+   "options": [
+    "SaaS",
+    "Open-Source",
+    "Custom-Built",
+    "A marketplace plugin"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "According to the comparison slide, which approach is labelled 'You manage security/updates'?",
+   "options": [
+    "SaaS",
+    "Custom-Built",
+    "A hosted marketplace",
+    "Open-Source"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which decision factor refers to upfront cost versus ongoing subscription fees?",
+   "options": [
+    "Budget",
+    "Scalability",
+    "Time-to-market",
+    "Integration needs"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which decision factor refers to the skills available in-house or via hire?",
+   "options": [
+    "Budget",
+    "Scalability",
+    "Technical expertise",
+    "Time-to-market"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "'How unique the required features are' describes which decision factor?",
+   "options": [
+    "Budget",
+    "Customization needs",
+    "Integration needs",
+    "Scalability"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which decision factor asks how quickly the store must launch?",
+   "options": [
+    "Budget",
+    "Scalability",
+    "Customization needs",
+    "Time-to-market"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which decision factor concerns the expected growth in traffic and orders?",
+   "options": [
+    "Scalability",
+    "Budget",
+    "Integration needs",
+    "Technical expertise"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which decision factor is about connecting the store with ERP, CRM or other systems?",
+   "options": [
+    "Budget",
+    "Time-to-market",
+    "Integration needs",
+    "Customization needs"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following is NOT one of the key decision factors listed in the lecture?",
+   "options": [
+    "Budget",
+    "Colour of the company logo",
+    "Scalability",
+    "Technical expertise"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the lecture's overall conclusion about choosing an e-commerce platform?",
+   "options": [
+    "Open-source is always the best choice",
+    "SaaS is always the best choice",
+    "Custom-built is always the best choice",
+    "The right choice depends on budget, technical expertise, customization needs, timeline, scalability and integration, not on which platform is 'best' in general"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "A startup with limited technical staff needs to launch its store quickly. Which platform type is the most suitable?",
+   "options": [
+    "SaaS",
+    "Custom-developed",
+    "Open-source",
+    "None of them"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "A large enterprise has unique requirements, must integrate with a legacy ERP, and finds that no existing platform meets its needs. What is its best option?",
+   "options": [
+    "SaaS",
+    "Open-source with default settings",
+    "Custom-developed",
+    "A free theme"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "A small company with skilled in-house developers wants full ownership of its store at a low license cost. Which option fits best?",
+   "options": [
+    "SaaS",
+    "Open-source",
+    "Custom-developed",
+    "Any option; there is no difference"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "A business does not want to manage servers, security patches or scaling. Which approach shifts these responsibilities to a provider?",
+   "options": [
+    "Open-source",
+    "Custom-developed",
+    "Self-hosted",
+    "SaaS"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "Why would a startup with limited technical staff prefer a SaaS platform over a custom-developed solution?",
+   "options": [
+    "It launches quickly with minimal technical overhead and no dedicated development team",
+    "It offers unlimited customization",
+    "It gives full ownership of the source code",
+    "It avoids any monthly fees"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What do SaaS platforms trade off in exchange for quick launch and low technical overhead?",
+   "options": [
+    "Security",
+    "Flexibility",
+    "Hosting",
+    "Payment support"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the price a business pays for the full control and customization of open-source platforms?",
+   "options": [
+    "Needing a monthly subscription",
+    "Having no community support",
+    "Needing in-house technical skill",
+    "Having no plugins available"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What do custom-developed solutions require in exchange for their complete flexibility?",
+   "options": [
+    "The biggest investment",
+    "A monthly subscription only",
+    "No technical team",
+    "Minimal setup time"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which statement about open-source e-commerce platforms is correct?",
+   "options": [
+    "They have no costs at all",
+    "The provider handles hosting and security",
+    "They cannot be customized",
+    "The code is free, but hosting, development and maintenance still cost money"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "A business expects rapid growth in traffic and wants someone else to handle scaling. Which choice fits best for that factor?",
+   "options": [
+    "Open-source, because the business handles scaling",
+    "SaaS, because the provider handles scalability",
+    "Custom-built, because it needs no team",
+    "None; scalability is not a factor in platform selection"
+   ],
+   "answer": 1,
+   "explanation": ""
+  }
+ ]
+}

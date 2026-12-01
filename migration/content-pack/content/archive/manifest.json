@@ -1,0 +1,39 @@
+{
+ "pages": [
+  {
+   "slug": "networking",
+   "title": "Computer Networks — Full Notes",
+   "layout": "tabs"
+  },
+  {
+   "slug": "information-systems",
+   "title": "Information Systems — Full Notes",
+   "layout": "tabs"
+  },
+  {
+   "slug": "ict1161",
+   "title": "ICT1161 — Information Systems",
+   "layout": "tabs"
+  },
+  {
+   "slug": "architecture-guide",
+   "title": "Computer Architecture — Quiz Study Guide",
+   "layout": "plain"
+  },
+  {
+   "slug": "memory",
+   "title": "Internal & External Memory Notes",
+   "layout": "plain"
+  },
+  {
+   "slug": "packet-tracer",
+   "title": "Cisco Packet Tracer Lab Guide",
+   "layout": "plain"
+  },
+  {
+   "slug": "architecture",
+   "title": "Computer Architecture",
+   "layout": "structured"
+  }
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "id": "wb-transport-protocols-20",
+ "title": "TCP & UDP Protocols",
+ "category": "Computer Networks",
+ "source": "MCQ bank",
+ "storageKey": "quizbank:wb-transport-protocols-20",
+ "questions": [
+  {
+   "prompt": "Which protocol has slower data transportation?",
+   "options": [
+    "UDP",
+    "TCP",
+    "Both are same speed",
+    "Neither"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which protocol has faster data transportation?",
+   "options": [
+    "TCP",
+    "UDP",
+    "Both are same speed",
+    "Neither"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which protocol does HTTP use?",
+   "options": [
+    "UDP",
+    "TCP",
+    "ICMP",
+    "ARP"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which protocol does FTP use?",
+   "options": [
+    "UDP",
+    "TCP",
+    "IGMP",
+    "RARP"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which protocol does DNS use?",
+   "options": [
+    "TCP",
+    "UDP",
+    "ICMP",
+    "SMTP"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which protocol does DHCP use?",
+   "options": [
+    "TCP",
+    "UDP",
+    "FTP",
+    "HTTP"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is multiplexing in Transport Layer?",
+   "options": [
+    "Separating signals",
+    "Combining multiple data signals into one for transmission",
+    "Error checking",
+    "Address resolution"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is de-multiplexing?",
+   "options": [
+    "Combining signals",
+    "Separating combined signal back into original signals",
+    "Signal amplification",
+    "Data compression"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What process does TCP use to establish a connection?",
+   "options": [
+    "Two-way handshake",
+    "Three-way handshake",
+    "Four-way handshake",
+    "No handshake"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What flags does the three-way handshake use?",
+   "options": [
+    "ACK and FIN",
+    "SYN and ACK",
+    "RST and PSH",
+    "URG and FIN"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the three-way handshake initialize?",
+   "options": [
+    "IP addresses",
+    "Sequence and acknowledgement number fields",
+    "MAC addresses",
+    "Port numbers"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many parameters does the UDP header contain?",
+   "options": [
+    "Two",
+    "Three",
+    "Four",
+    "Five"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the size of the UDP header?",
+   "options": [
+    "4 bytes",
+    "8 bytes",
+    "16 bytes",
+    "20 bytes"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which protocol has higher overhead?",
+   "options": [
+    "UDP",
+    "TCP",
+    "Both same",
+    "Neither"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What type of applications prefer UDP?",
+   "options": [
+    "File transfers",
+    "Email",
+    "Voice and video",
+    "Web browsing"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Where do voice and video applications handle reliability?",
+   "options": [
+    "Transport layer",
+    "Network layer",
+    "Application layer",
+    "Physical layer"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Does TCP hold data until acknowledgement is received?",
+   "options": [
+    "No",
+    "Yes",
+    "Sometimes",
+    "Only for large files"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is segmentation in Transport Layer?",
+   "options": [
+    "Network division",
+    "Breaking data into smaller units",
+    "Cable management",
+    "User grouping"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the purpose of sequencing in Transport Layer?",
+   "options": [
+    "Encryption",
+    "Ordering packets correctly",
+    "Compression",
+    "Addressing"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is reassembling in Transport Layer?",
+   "options": [
+    "Breaking packets",
+    "Putting segments back together in correct order",
+    "Routing decisions",
+    "Physical connection"
+   ],
+   "answer": 1,
+   "explanation": ""
+  }
+ ]
+}

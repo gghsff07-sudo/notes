@@ -1,0 +1,561 @@
+{
+ "id": "wb-ict1152-lec01-50",
+ "title": "Computer Architecture ICT1152 - Lecture 01: Introduction & Background",
+ "category": "Computer Architecture",
+ "source": "MCQ bank",
+ "storageKey": "quizbank:wb-ict1152-lec01-50",
+ "questions": [
+  {
+   "prompt": "Which of the following best defines Computer Architecture?",
+   "options": [
+    "The retail price and marketing of a processor line",
+    "The operational units and how they interconnect physically",
+    "The physical layout of cables and slots on a motherboard",
+    "The attributes with a direct impact on the logical execution of a program"
+   ],
+   "answer": 3,
+   "explanation": "Architecture covers attributes visible to the programmer, like the instruction set, data types, and addressing techniques — it describes WHAT the computer does."
+  },
+  {
+   "prompt": "Which of the following best defines Computer Organization?",
+   "options": [
+    "The number of bits used to represent each data type",
+    "The operational units and interconnections that realize the architecture",
+    "The high-level programming model of an application",
+    "The instruction set architecture visible to the programmer"
+   ],
+   "answer": 1,
+   "explanation": "Organization deals with hardware details transparent to the programmer — control signals, interfaces, and memory technology. It describes HOW the computer does it."
+  },
+  {
+   "prompt": "In the instruction ADD R1, R2, what does the architecture specify?",
+   "options": [
+    "The exact control signals used during execution",
+    "The physical wiring layout of the ALU circuit",
+    "That the processor supports an instruction like this one",
+    "The precise clock cycle timing of the operation"
+   ],
+   "answer": 2,
+   "explanation": "The architecture specifies that a particular instruction (like ADD R1, R2) is supported; the organization explains how ALU, registers, and control units execute it."
+  },
+  {
+   "prompt": "According to the lecture, which statement correctly distinguishes architecture and organization?",
+   "options": [
+    "Organization is always decided first, then architecture follows",
+    "Architecture is fixed first, then organization is decided",
+    "They are decided at the same time, independently of each other",
+    "Organization has no real relationship with architecture"
+   ],
+   "answer": 1,
+   "explanation": "For designing a computer, its architecture is fixed first, and then an organization is decided to implement that architecture."
+  },
+  {
+   "prompt": "Computer Architecture defines the _______ aspects of a computer system, while Computer Organization defines the _______ aspects.",
+   "options": [
+    "physical; logical",
+    "financial; technical",
+    "logical; physical",
+    "software; hardware only"
+   ],
+   "answer": 2,
+   "explanation": "Computer architecture defines the logical aspects, while computer organization defines the physical aspects of the computer system."
+  },
+  {
+   "prompt": "Which of these is an example of an 'Architecture category' as listed in the lecture?",
+   "options": [
+    "Organization of a single accumulator",
+    "Von-Neumann Architecture",
+    "Organization of the general registers",
+    "Stack organization of memory access"
+   ],
+   "answer": 1,
+   "explanation": "Von-Neumann Architecture, Harvard Architecture, Instruction Set Architecture (ISA), and Micro-architecture are listed as architecture categories, while single accumulator, general registers, and stack organization are organization types."
+  },
+  {
+   "prompt": "Who proposed the Von Neumann architecture, and in what year?",
+   "options": [
+    "Charles Babbage, in the year 1837",
+    "John von Neumann, in the year 1945",
+    "Grace Hopper, in the year 1952",
+    "John von Neumann, in the year 1970",
+    "Alan Turing, in the year 1936"
+   ],
+   "answer": 1,
+   "explanation": "The Von Neumann architecture was proposed by John von Neumann in 1945 and forms the foundation for most modern computers."
+  },
+  {
+   "prompt": "What is the defining feature of the Von Neumann architecture regarding memory?",
+   "options": [
+    "Instructions and data use separate memory and buses",
+    "Neither instructions nor data are stored in memory",
+    "Only data is stored in memory; instructions are hardwired",
+    "Instructions and data share a single memory address space"
+   ],
+   "answer": 3,
+   "explanation": "The Von Neumann architecture uses a single address space for both instructions and data, stored in the same memory."
+  },
+  {
+   "prompt": "What is the 'Von Neumann Bottleneck'?",
+   "options": [
+    "The complete absence of an arithmetic logic unit",
+    "A recurring software bug in early Von Neumann machines",
+    "The CPU attempting to run too many instructions at once",
+    "The limitation from sharing one memory bus for instructions and data"
+   ],
+   "answer": 3,
+   "explanation": "The shared memory bus for both instructions and data creates a bottleneck, limiting how fast the CPU can access information."
+  },
+  {
+   "prompt": "Which architecture uses separate memories and buses for instructions and data, allowing simultaneous fetches?",
+   "options": [
+    "IBM's System/370 Architecture",
+    "Von Neumann Architecture",
+    "The x86-64 Architecture",
+    "Harvard Architecture"
+   ],
+   "answer": 3,
+   "explanation": "Harvard Architecture uses separate memory and buses for instructions and data, enabling simultaneous instruction and data fetches — used in microcontrollers and DSPs."
+  },
+  {
+   "prompt": "Which of the following is a typical use case for Harvard Architecture, as mentioned in the lecture?",
+   "options": [
+    "General-purpose desktop PCs and laptops",
+    "Mainframe computing systems exclusively",
+    "Microcontrollers like Arduino and PIC, and DSPs",
+    "Large-scale cloud server farms only"
+   ],
+   "answer": 2,
+   "explanation": "Harvard architecture is used in microcontrollers (e.g., Arduino, PIC) and DSPs (Digital Signal Processors) for embedded systems needing faster execution."
+  },
+  {
+   "prompt": "According to the lecture, DSPs enable which real-world application example?",
+   "options": [
+    "Encrypting email messages in transit",
+    "Hosting and serving websites at scale",
+    "Speech recognition for assistants like Siri and Alexa",
+    "Real-time video game graphics rendering"
+   ],
+   "answer": 2,
+   "explanation": "DSPs analyze spoken words to convert them into digital text, enabling voice assistants like Siri, Alexa, and Google Assistant."
+  },
+  {
+   "prompt": "Which architecture is used in most general-purpose computers such as PCs and laptops?",
+   "options": [
+    "An experimental Quantum Architecture",
+    "Harvard Architecture",
+    "Von Neumann Architecture",
+    "A RISC-only style Architecture"
+   ],
+   "answer": 2,
+   "explanation": "Von Neumann architecture, with its single shared memory for code and data, is used in most general-purpose computers like PCs and laptops."
+  },
+  {
+   "prompt": "What does MAR stand for in the CPU register table?",
+   "options": [
+    "Memory Address Register",
+    "Memory Allocation Register",
+    "Memory Access Result register",
+    "Main Arithmetic Register"
+   ],
+   "answer": 0,
+   "explanation": "MAR (Memory Address Register) holds the memory location of data that needs to be accessed."
+  },
+  {
+   "prompt": "What is the function of the MDR (Memory Data Register)?",
+   "options": [
+    "Decodes the currently fetched instruction",
+    "Holds data being transferred to or from memory",
+    "Holds the address of the next instruction",
+    "Stores the intermediate arithmetic result"
+   ],
+   "answer": 1,
+   "explanation": "MDR (Memory Data Register) holds data that is being transferred to or from memory."
+  },
+  {
+   "prompt": "What does the Accumulator (AC) register store?",
+   "options": [
+    "The current instruction being processed",
+    "Intermediate arithmetic and logic results",
+    "Data read only from an I/O device",
+    "The address of the next instruction to run"
+   ],
+   "answer": 1,
+   "explanation": "The Accumulator (AC) is where intermediate arithmetic and logic results are stored."
+  },
+  {
+   "prompt": "Which register contains the address of the next instruction to be executed?",
+   "options": [
+    "AC, the Accumulator register",
+    "PC, the Program Counter",
+    "CIR, the Current Instruction Register",
+    "MDR, the Memory Data Register"
+   ],
+   "answer": 1,
+   "explanation": "The Program Counter (PC) contains the address of the next instruction to be executed."
+  },
+  {
+   "prompt": "What does CIR (Current Instruction Register) contain?",
+   "options": [
+    "The address of an active I/O device",
+    "Data currently being read from memory",
+    "The address of the next instruction",
+    "The current instruction being processed"
+   ],
+   "answer": 3,
+   "explanation": "CIR (Current Instruction Register) contains the current instruction during processing."
+  },
+  {
+   "prompt": "In the top-level view of a single-processor computer's CPU, which component performs the computer's data processing functions?",
+   "options": [
+    "The I/O Module",
+    "The Arithmetic and Logic Unit (ALU)",
+    "The Control Unit",
+    "The System Bus"
+   ],
+   "answer": 1,
+   "explanation": "The Arithmetic and Logic Unit (ALU) performs the computer's data processing functions, while the Control Unit controls the CPU's operation."
+  },
+  {
+   "prompt": "Which CPU component controls the operation of the CPU and hence the computer?",
+   "options": [
+    "The ALU",
+    "The Control Unit",
+    "The Registers",
+    "The Cache Memory"
+   ],
+   "answer": 1,
+   "explanation": "The Control Unit controls the operation of the CPU and hence the computer."
+  },
+  {
+   "prompt": "What is the role of registers within the CPU?",
+   "options": [
+    "They control the system bus exclusively",
+    "They store the entire operating system",
+    "They connect the CPU to external I/O devices",
+    "They provide storage internal to the CPU"
+   ],
+   "answer": 3,
+   "explanation": "Registers provide storage internal to the CPU, used to hold data, addresses, and instructions temporarily during processing."
+  },
+  {
+   "prompt": "What are the four main structural components of a single-processor computer at the top level?",
+   "options": [
+    "Input, Output, Storage, and Processing",
+    "CPU, ALU, Control Unit, and Registers",
+    "Motherboard, CPU, RAM, and Hard Drive",
+    "CPU, Main Memory, I/O, and System Interconnection"
+   ],
+   "answer": 3,
+   "explanation": "The four main components are: CPU (controls operation and processes data), Main memory (stores data), I/O (moves data to/from external environment), and System interconnection (e.g., system bus)."
+  },
+  {
+   "prompt": "What example of 'system interconnection' is given in the lecture?",
+   "options": [
+    "The Control Unit itself",
+    "The Accumulator register",
+    "The cache memory hierarchy",
+    "The System Bus"
+   ],
+   "answer": 3,
+   "explanation": "The System Bus is given as an example of the system interconnection mechanism that provides communication among CPU, main memory, and I/O."
+  },
+  {
+   "prompt": "What is the correct order of steps in how the CPU interconnection works, according to the lecture?",
+   "options": [
+    "Store, then Decode, then Fetch, then Execute",
+    "Execute, then Fetch, then Store, then Decode",
+    "Decode, then Fetch, then Execute, then Store",
+    "Fetch, then Decode, then Execute, then Store"
+   ],
+   "answer": 3,
+   "explanation": "The Control Unit fetches the instruction, it's decoded, operands go to the ALU for execution, and results are stored back — following fetch, decode, execute, store."
+  },
+  {
+   "prompt": "What is a 'core' in the context of a multicore computer?",
+   "options": [
+    "A chip containing one or more processing units",
+    "An individual processing unit on a processor chip",
+    "An external device used for input/output",
+    "The main memory unit of the computer"
+   ],
+   "answer": 1,
+   "explanation": "A core is an individual processing unit on a processor chip, equivalent in functionality to a CPU on a single-CPU system."
+  },
+  {
+   "prompt": "How does the lecture define a 'processor' in the context of multicore systems?",
+   "options": [
+    "Silicon containing one or more cores that executes instructions",
+    "A single processing unit only, containing no cores",
+    "A component that is functionally identical to main memory",
+    "A software layer that manages hardware resources"
+   ],
+   "answer": 0,
+   "explanation": "A processor is a physical piece of silicon containing one or more cores, and is the computer component that interprets and executes instructions."
+  },
+  {
+   "prompt": "What is a Printed Circuit Board (PCB)?",
+   "options": [
+    "A rigid board that holds and interconnects electronic parts",
+    "A specialized type of fast cache memory",
+    "An external input or output peripheral device",
+    "A single piece of silicon with fabricated circuits"
+   ],
+   "answer": 0,
+   "explanation": "A PCB is a rigid, flat board made of layers (typically 2–10) that interconnect components via copper pathways."
+  },
+  {
+   "prompt": "What is the main printed circuit board in a computer called?",
+   "options": [
+    "An expansion board",
+    "A backplane board",
+    "A system board or motherboard",
+    "A daughterboard"
+   ],
+   "answer": 2,
+   "explanation": "The main printed circuit board in a computer is called a system board or motherboard, while smaller boards that plug into it are called expansion boards."
+  },
+  {
+   "prompt": "What is a 'chip', as defined in the lecture?",
+   "options": [
+    "A smaller type of plug-in expansion board",
+    "An empty slot located on the motherboard",
+    "A component used for cooling the processor",
+    "Silicon with fabricated circuits and logic gates"
+   ],
+   "answer": 3,
+   "explanation": "A chip is a single piece of semiconducting material, typically silicon, on which electronic circuits and logic gates are fabricated — the result is called an integrated circuit."
+  },
+  {
+   "prompt": "What is the purpose of cache memory?",
+   "options": [
+    "To fully replace the need for main memory",
+    "To physically connect I/O devices to the CPU",
+    "To speed up access to data likely to be used soon",
+    "To permanently store the whole operating system",
+    "To perform the computer's arithmetic operations"
+   ],
+   "answer": 2,
+   "explanation": "Cache memory is smaller and faster than main memory, and speeds up memory access by placing data likely to be used soon closer to the processor."
+  },
+  {
+   "prompt": "In a multi-level cache hierarchy (L1, L2, L3...), how does size and speed change as the level number increases?",
+   "options": [
+    "All cache levels are equal in size and speed",
+    "Level n is smaller and faster than level n+1",
+    "Level n is larger and faster than level n+1",
+    "Level n is smaller but also slower than n+1"
+   ],
+   "answer": 1,
+   "explanation": "In cache hierarchy, level n is smaller and faster than level n+1 — L1 (closest to the core) is the smallest and fastest, with L2, L3 progressively larger and slower."
+  },
+  {
+   "prompt": "Which cache level is closest to the processor core?",
+   "options": [
+    "Main memory itself",
+    "Level 3 cache (L3)",
+    "Level 1 cache (L1)",
+    "Level 2 cache (L2)"
+   ],
+   "answer": 2,
+   "explanation": "Level 1 (L1) cache is closest to the core, with additional levels (L2, L3, etc.) progressively farther from the core."
+  },
+  {
+   "prompt": "What are the four main functions of a computer, according to the lecture?",
+   "options": [
+    "Input, Output, Storage, and Processing",
+    "Read, Write, Compute, and Display",
+    "Fetch, Decode, Execute, and Store",
+    "Data Processing, Storage, Movement, and Control"
+   ],
+   "answer": 3,
+   "explanation": "In general, there are only four computer functions: Data processing, Data storage, Data movement, and Control."
+  },
+  {
+   "prompt": "What is the term used when data is received from or delivered to a device directly connected to the computer?",
+   "options": [
+    "Input–Output (I/O)",
+    "Data caching operation",
+    "Data compression process",
+    "Data encryption process"
+   ],
+   "answer": 0,
+   "explanation": "When data are received from or delivered to a directly connected device, the process is known as input–output (I/O), and the device is referred to as a peripheral."
+  },
+  {
+   "prompt": "What distinguishes 'short-term' from 'long-term' data storage functions, per the lecture?",
+   "options": [
+    "Short-term holds current work; long-term keeps files for later",
+    "Short-term storage is on disk; long-term is in RAM",
+    "There is no real distinction between the two types",
+    "Short-term is for instructions only; long-term is data only"
+   ],
+   "answer": 0,
+   "explanation": "The computer must temporarily store data being worked on (short-term), while files are stored for subsequent retrieval and update (long-term)."
+  },
+  {
+   "prompt": "What manages the computer's resources and controls the performance of its functional parts in response to instructions?",
+   "options": [
+    "The Main Memory unit",
+    "The Control Unit",
+    "The System Bus itself",
+    "The Arithmetic Logic Unit"
+   ],
+   "answer": 1,
+   "explanation": "A Control Unit manages the computer's resources and controls the performance of its functional parts in response to instructions."
+  },
+  {
+   "prompt": "What is a 'hierarchical system', as described in the lecture?",
+   "options": [
+    "A flat list of components with no internal structure",
+    "Interrelated subsystems, hierarchical down to elementary parts",
+    "A network layout used only in server rooms",
+    "A system that contains only a single level of components"
+   ],
+   "answer": 1,
+   "explanation": "A hierarchical system is a set of interrelated subsystems, each in turn hierarchical in structure, until reaching the lowest level of elementary subsystem."
+  },
+  {
+   "prompt": "At each level of a computer system's hierarchy, what two important things should be considered?",
+   "options": [
+    "Structure and Function",
+    "Cost and overall speed",
+    "Hardware and Software",
+    "Physical size and weight"
+   ],
+   "answer": 0,
+   "explanation": "At each level of the hierarchy: Structure (how components are interrelated) and Function (the operation of each component as part of the structure)."
+  },
+  {
+   "prompt": "Which approach does the lecture say is used to study computer systems, and why?",
+   "options": [
+    "Middle-out, because it offers a balance",
+    "Random, because it allows for more flexibility",
+    "Bottom-up, because it starts from transistors",
+    "Top-down, because it is clearest and most effective"
+   ],
+   "answer": 3,
+   "explanation": "The lecture states that a top-down approach is used to study computer systems as it is the clearest and most effective method."
+  },
+  {
+   "prompt": "According to Von Neumann's three key concepts, how is memory addressed?",
+   "options": [
+    "Randomly, with no consistent addressing scheme",
+    "By data type, so different types use separate areas",
+    "By location, regardless of the type of data stored there",
+    "Only instructions are addressable; data is not"
+   ],
+   "answer": 2,
+   "explanation": "One of Von Neumann's three key concepts is that memory contents are addressable by location, without regard to the type of data contained there."
+  },
+  {
+   "prompt": "How does execution occur in the Von Neumann model, per the three key concepts?",
+   "options": [
+    "In a completely random and unordered sequence",
+    "Only in reverse, from last instruction to first",
+    "Sequentially, from one instruction to the next",
+    "In parallel, across all instructions simultaneously"
+   ],
+   "answer": 2,
+   "explanation": "Execution occurs in a sequential fashion (unless explicitly modified) from one instruction to the next."
+  },
+  {
+   "prompt": "In the 'Computer Components: A Top-Level View' diagram, what does IR stand for?",
+   "options": [
+    "Internal Register",
+    "Input Register",
+    "Instruction Register",
+    "Interrupt Register"
+   ],
+   "answer": 2,
+   "explanation": "IR stands for Instruction Register, one of the CPU registers shown in the top-level computer components diagram."
+  },
+  {
+   "prompt": "What is the purpose of the I/O Address Register (I/OAR)?",
+   "options": [
+    "It stores the result of an ALU operation",
+    "It manages addresses within cache memory",
+    "It specifies a particular I/O device",
+    "It holds the next instruction to execute"
+   ],
+   "answer": 2,
+   "explanation": "The I/O Address Register (I/OAR) specifies a particular I/O device, similar to how MAR specifies a memory location."
+  },
+  {
+   "prompt": "What is the purpose of the I/O Buffer Register (I/OBR)?",
+   "options": [
+    "It exchanges data between an I/O module and the CPU",
+    "It specifies which I/O device is targeted",
+    "It controls the clock speed of the CPU",
+    "It stores the address of the next instruction"
+   ],
+   "answer": 0,
+   "explanation": "The I/O Buffer Register (I/OBR) is used for the exchange of data between an I/O module and the CPU, similar to how MBR works for memory."
+  },
+  {
+   "prompt": "During a memory READ operation using MAR and MBR, what is the correct sequence?",
+   "options": [
+    "Data is fetched first, then loaded into the MAR",
+    "The MBR is loaded first, then the MAR afterward",
+    "Address goes to MAR, a read signal fetches data into MBR",
+    "The CPU reads memory directly, bypassing MAR and MBR"
+   ],
+   "answer": 2,
+   "explanation": "For a read: the address is loaded into MAR, a read signal is sent to memory, data at that address is fetched and placed into MBR, and the CPU reads it from there."
+  },
+  {
+   "prompt": "Which of these is NOT listed in the lecture as a method to assess computer performance?",
+   "options": [
+    "Measuring the Clock Speed",
+    "Running standard Benchmarks",
+    "Applying Moore's Law",
+    "Applying Amdahl's Law"
+   ],
+   "answer": 2,
+   "explanation": "The lecture lists Clock Speed, Instruction Execution Rate, Benchmarks, Amdahl's Law, and Little's Law as performance assessment methods — Moore's Law is not included."
+  },
+  {
+   "prompt": "According to the lecture, what factors make performance 'difficult to assess'?",
+   "options": [
+    "Processor speed, instruction set, language, and compiler",
+    "Only the physical size of the computer case",
+    "Only the color and design of the motherboard",
+    "Only the retail price of the processor chip"
+   ],
+   "answer": 0,
+   "explanation": "Performance is difficult to assess because it depends on processor speed, instruction set, implementation language, compiler efficiency, and programming skill."
+  },
+  {
+   "prompt": "Which of the following correctly lists the five generations of computers, in order, as presented in the lecture?",
+   "options": [
+    "Transistors, Vacuum Tubes, Circuits, Microprocessors, AI",
+    "Vacuum Tubes, Transistors, Circuits, Microprocessors, AI",
+    "Microprocessors, Vacuum Tubes, Transistors, AI, Circuits",
+    "Circuits, Transistors, Vacuum Tubes, AI, Microprocessors"
+   ],
+   "answer": 1,
+   "explanation": "The lecture lists: 1st Gen – Vacuum Tubes, 2nd Gen – Transistors, 3rd Gen – Integrated Circuits, 4th Gen – Microprocessors, 5th Gen – Artificial Intelligence."
+  },
+  {
+   "prompt": "In the Intel Core i3/i5/i7/i9 example, what stays the SAME across the family (representing shared architecture)?",
+   "options": [
+    "The x86-64 instruction set and programming model",
+    "The clock speed and the retail price",
+    "The number of cores and the cache size",
+    "The overall performance level of the chip"
+   ],
+   "answer": 0,
+   "explanation": "All the processors in the family use the x86-64 architecture, support the same instruction set, and can run the same software — this is the shared architecture, while cores, clock speed, and cache size differ (organization)."
+  },
+  {
+   "prompt": "What made the IBM System/370 architecture notable, according to the lecture's example?",
+   "options": [
+    "It was discontinued after only a single model",
+    "It relied exclusively on the Harvard architecture design",
+    "It was never adopted by any real paying customers",
+    "Many models existed, yet the architecture still survives today"
+   ],
+   "answer": 3,
+   "explanation": "System/370 was first introduced in 1970 with many models (different organizations); customers could upgrade to faster models without abandoning existing software, and the architecture, with a few enhancements, survives today in IBM's mainframe product line."
+  }
+ ]
+}

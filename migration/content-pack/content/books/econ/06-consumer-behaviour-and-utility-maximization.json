@@ -1,0 +1,515 @@
+{
+ "book": {
+  "slug": "econ",
+  "code": "TCS2112",
+  "title": "Business economics"
+ },
+ "meta": {
+  "slug": "06-consumer-behaviour-and-utility-maximization",
+  "number": 6,
+  "title": "Consumer behaviour & utility maximization",
+  "subtitle": "Lesson 06 · Chathuranga Adhikari",
+  "kind": "topic",
+  "words": 2093,
+  "minutes": 10
+ },
+ "blocks": [
+  {
+   "type": "heading",
+   "depth": 3,
+   "id": "introduction-rational-consumers",
+   "text": "Introduction: rational consumers"
+  },
+  {
+   "type": "paragraph",
+   "html": "The theory of consumer behaviour explains how <b>rational consumers decide the optimal combination of goods</b> to consume with their <b>limited budget</b> in order to <b>maximise their total utility</b> at any given time. The purpose of utility analysis is to analyse <b>how people behave rather than how they think</b>, each consumer spends income in the way that yields the greatest satisfaction."
+  },
+  {
+   "type": "heading",
+   "depth": 3,
+   "id": "utility",
+   "text": "Utility"
+  },
+  {
+   "type": "callout",
+   "variant": "info",
+   "title": "Definition",
+   "html": "<b>Utility</b> = satisfaction / happiness / pleasure one gets from consuming a good. Measured in personal units called <b>“utils”</b>."
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "<b>Utility ≠ usefulness</b>: a painting may be useless but give huge utility to an art lover.",
+    "<b>Utility is subjective</b>: it differs between people and situations.",
+    "<b>Utility is difficult to quantify</b>: hence the imaginary unit “util”."
+   ]
+  },
+  {
+   "type": "htmlFigure",
+   "html": "<div class=\"grid2\">\n    <div class=\"card\"><h4>Cardinal approach</h4><p>Utility is <b>measurable</b>: numbers (utils) can be assigned to alternatives and <b>added</b>. E.g. “this cup of tea gives 10 utils”.</p></div>\n    <div class=\"card\"><h4>Ordinal approach</h4><p>Utility is <b>not measurable but comparable</b>: alternatives can be <b>ranked</b>: first, second, third…. (Basis of indifference-curve analysis.)</p></div>\n  </div>",
+   "alt": "Diagram from the original notes"
+  },
+  {
+   "type": "heading",
+   "depth": 3,
+   "id": "total-utility-and-marginal-utility",
+   "text": "Total utility and marginal utility"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "<b>Total utility (TU):</b> the total benefit to a consumer from <b>all units</b> of a good purchased.",
+    "<b>Marginal utility (MU):</b> the <b>extra benefit from the last unit</b> purchased; the change in total utility from consuming one more unit. As the number of goods purchased rises, TU rises but MU falls."
+   ]
+  },
+  {
+   "type": "example",
+   "title": "Yogurts per meal (lesson 06): worked example",
+   "bodyHtml": "<div class=\"tbl-wrap\"><table class=\"tbl\">\n      <tbody><tr><th>Yogurts consumed</th><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td></tr>\n      <tr><th>Total utility (TU)</th><td>0</td><td>10</td><td>18</td><td>24</td><td>28</td><td>30</td><td>30</td><td>28</td></tr>\n      <tr><th>Marginal utility (MU)</th><td>. </td><td>10</td><td>8</td><td>6</td><td>4</td><td>2</td><td>0</td><td>−2</td></tr>\n    </tbody></table></div>\n    <p>Read the pattern: the first yogurt gives 10 utils, the second 8 more, the third 6 more… TU peaks at 30 utils with the 5th–6th yogurt (MU = 0) and <b>falls</b> with the 7th (MU = −2 = <b>disutility</b>).</p>",
+   "solutionHtml": null
+  },
+  {
+   "type": "econChart",
+   "spec": {
+    "id": "tu-mu",
+    "title": "Total utility rising to a maximum while marginal utility falls to zero",
+    "desc": "Marginal utility of glasses 1–7 is 10, 8, 6, 4, 2, 0, −2 utils, so total utility is 10, 18, 24, 28, 30, 30, 28. TU reaches its maximum of 30 utils at glass 6, where MU = 0; the 7th glass has negative MU and TU falls to 28.",
+    "x": {
+     "label": "Glasses consumed per meal",
+     "min": 0,
+     "max": 8,
+     "ticks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    "y": {
+     "label": "Utils",
+     "min": -8,
+     "max": 34,
+     "ticks": [
+      -5,
+      0,
+      10,
+      20,
+      30
+     ]
+    },
+    "zeroLine": true,
+    "curves": [
+     {
+      "id": "MU",
+      "label": "MU",
+      "kind": "bars",
+      "bars": [
+       {
+        "x": 1,
+        "h": 10
+       },
+       {
+        "x": 2,
+        "h": 8
+       },
+       {
+        "x": 3,
+        "h": 6
+       },
+       {
+        "x": 4,
+        "h": 4
+       },
+       {
+        "x": 5,
+        "h": 2
+       },
+       {
+        "x": 6,
+        "h": 0
+       },
+       {
+        "x": 7,
+        "h": -2
+       }
+      ],
+      "domain": [
+       1,
+       7
+      ],
+      "color": "accent",
+      "eq": "MU = 10, 8, 6, 4, 2, 0, −2"
+     },
+     {
+      "id": "TU",
+      "label": "TU",
+      "kind": "points",
+      "points": [
+       [
+        1,
+        10
+       ],
+       [
+        2,
+        18
+       ],
+       [
+        3,
+        24
+       ],
+       [
+        4,
+        28
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        6,
+        30
+       ],
+       [
+        7,
+        28
+       ]
+      ],
+      "domain": [
+       1,
+       7
+      ],
+      "color": "primary",
+      "smooth": true,
+      "weight": 1.2,
+      "eq": "TU = 10, 18, 24, 28, 30, 30, 28 (cumulative MU)",
+      "labelAt": 3.6,
+      "labelOffset": 3
+     }
+    ],
+    "points": [
+     {
+      "x": 6,
+      "y": 30,
+      "label": "TU max",
+      "valueLabel": "(6, 30)",
+      "guides": "both",
+      "xAxisLabel": "unit 6",
+      "yAxisLabel": "TU max",
+      "color": "success",
+      "dx": 12,
+      "dy": -12
+     },
+     {
+      "x": 6,
+      "y": 0,
+      "label": "MU = 0",
+      "valueLabel": "(6, 0)",
+      "guides": "none",
+      "color": "danger",
+      "dx": 10,
+      "dy": -12
+     }
+    ],
+    "labels": [
+     {
+      "text": "diminishing MU",
+      "x": 3.5,
+      "y": 14,
+      "anchor": "middle",
+      "color": "muted"
+     },
+     {
+      "text": "negative MU (disutility)",
+      "x": 7,
+      "y": -5.5,
+      "anchor": "middle",
+      "color": "danger"
+     }
+    ],
+    "tableRows": [
+     {
+      "label": "MU (glasses 1–7)",
+      "value": "10, 8, 6, 4, 2, 0, -2"
+     },
+     {
+      "label": "TU (glasses 1–7)",
+      "value": "10, 18, 24, 28, 30, 30, 28"
+     },
+     {
+      "label": "TU maximum",
+      "value": "30 utils at glass 6, exactly where MU = 0"
+     },
+     {
+      "label": "Beyond saturation",
+      "value": "glass 7 has MU = −2 → TU falls from 30 to 28 (disutility)"
+     },
+     {
+      "label": "Law of diminishing MU",
+      "value": "each extra glass adds less satisfaction — why demand curves slope down"
+     }
+    ],
+    "caption": "The water-thirst story with numbers: MU = 10, 8, 6, 4, 2, 0, -2 utils, so TU = 10, 18, 24, 28, 30, 30, 28. Total utility peaks at 30 utils with the 6th glass (MU = 0) and falls to 28 when the 7th glass gives −2 utils (disutility). A rational consumer stops at MU = 0 even for a free good."
+   }
+  },
+  {
+   "type": "callout",
+   "variant": "warn",
+   "title": "Law of diminishing marginal utility",
+   "html": "<b>Added satisfaction declines as a consumer acquires additional units of a product.</b> A first car transforms your life; a second is handy; a third barely matters: additional units are worth less and less in money terms, which is exactly why consumers will only buy more units if the <b>price falls</b>. Classic illustration: a thirsty person values the first glass of water enormously; each later glass less; forced further consumption creates disutility. Even for a <b>free</b> good, a rational consumer stops at the point where MU becomes negative (newspaper vending machines allow taking several papers because the MU of a second paper is effectively zero)."
+  },
+  {
+   "type": "heading",
+   "depth": 3,
+   "id": "consumer-choice-and-the-budget-constraint",
+   "text": "Consumer choice and the budget constraint"
+  },
+  {
+   "type": "paragraph",
+   "html": "Consumers’ incomes are <b>limited</b> because their resources are limited; this is the <b>budget constraint</b>. Goods have prices and are scarce relative to demand, so consumers must choose among alternatives with limited money income. The theory assumes: <b>rational behaviour</b> (maximise total utility), <b>clear-cut preferences</b>, a <b>budget constraint</b>, and <b>every good has a price tag</b>, so consumers must compromise."
+  },
+  {
+   "type": "heading",
+   "depth": 3,
+   "id": "consumer-optimum-for-one-product",
+   "text": "Consumer optimum for one product"
+  },
+  {
+   "type": "paragraph",
+   "html": "At consumer’s equilibrium (one good): &nbsp; <b>MU = P</b> &nbsp;&nbsp;and&nbsp;&nbsp; M = P × Q<small>Condition 1: marginal utility equals price. Condition 2: total spending equals money available (M). If money is insufficient, consume as long as MU &gt; P.</small>"
+  },
+  {
+   "type": "paragraph",
+   "html": "A consumer maximises total satisfaction from one product when the marginal utility of the last unit <b>equals its price</b>. If MU &gt; P, buying more raises net benefit; if MU &lt; P, the last unit cost more than it delivered, cut back. For a <b>free</b> good (P = 0), consume until MU = 0; the point of maximum total utility."
+  },
+  {
+   "type": "example",
+   "title": "Deriving a demand curve from MU (lesson 06): worked example",
+   "bodyHtml": "<p>Glasses of a drink have MU = 8, 6, 4, 2, 0 for glasses 1–5. (i) At price Rs. 4 per glass, how many glasses are bought? (ii) What is the consumer surplus? (iii) Show how this MU schedule generates a downward-sloping demand curve.</p>",
+   "solutionHtml": "<p><b>(i)</b> Buy while MU ≥ P: MU of the 3rd glass = 4 = P → buy <b>3 glasses</b> (the 4th glass gives only 2 utils for Rs. 4: not worth it).</p>\n      <p><b>(ii)</b> Consumer surplus = Σ(MU − P) over units bought = (8−4) + (6−4) + (4−4) = 4 + 2 + 0 = <b>Rs. 6 worth of utility</b>.</p>\n      <p><b>(iii)</b> The demand curve is the MU curve read as “willingness to pay”: at P = 8 → Q = 1; P = 6 → Q = 2; P = 4 → Q = 3; P = 2 → Q = 4; P = 0 → Q = 5. Plotting these (P, Q) pairs gives a <b>downward-sloping demand curve</b>, diminishing marginal utility is the microfoundation of the law of demand.</p>"
+  },
+  {
+   "type": "heading",
+   "depth": 3,
+   "id": "utility-maximization-across-two-or-more-goods",
+   "text": "Utility maximization across two or more goods"
+  },
+  {
+   "type": "callout",
+   "variant": "info",
+   "title": "The utility-maximizing (equi-marginal) rule",
+   "html": "The consumer’s money income should be allocated so that <b>the last dollar (rupee) spent on each product yields the same amount of extra (marginal) utility</b>:\n  <div class=\"eq\" style=\"margin:10px 0 4px\">MU<sub>A</sub> / P<sub>A</sub> = MU<sub>B</sub> / P<sub>B</sub> &nbsp;&nbsp;(= MU of the last rupee, for every good bought)</div>\n  As long as one good provides more utility per rupee than another, the consumer buys more of that good; its MU then diminishes until utility-per-rupee is equalised. When two or more goods are purchased this is called the <b>equi-proportional utility rule</b>."
+  },
+  {
+   "type": "example",
+   "title": "$10 income: the classic allocation walk-through (lesson 06): worked example",
+   "bodyHtml": "<p>Product A costs <b>$1</b>, product B costs <b>$2</b>, income <b>$10</b>. Marginal utilities per dollar:</p>\n    <div class=\"tbl-wrap\"><table class=\"tbl\">\n      <tbody><tr><th>Unit</th><th>MU<sub>A</sub></th><th>MU<sub>A</sub>/P<sub>A</sub></th><th>MU<sub>B</sub></th><th>MU<sub>B</sub>/P<sub>B</sub></th></tr>\n      <tr><td>First</td><td>10</td><td>10</td><td>24</td><td>12</td></tr>\n      <tr><td>Second</td><td>8</td><td>8</td><td>20</td><td>10</td></tr>\n      <tr><td>Third</td><td>7</td><td>7</td><td>18</td><td>9</td></tr>\n      <tr><td>Fourth</td><td>6</td><td>6</td><td>16</td><td>8</td></tr>\n      <tr><td>Fifth</td><td>5</td><td>5</td><td>12</td><td>6</td></tr>\n      <tr><td>Sixth</td><td>4</td><td>4</td><td>6</td><td>3</td></tr>\n      <tr><td>Seventh</td><td>3</td><td>3</td><td>4</td><td>2</td></tr>\n    </tbody></table></div>\n    <p>How should the $10 be allocated?</p>",
+   "solutionHtml": "<p>Always spend the next dollar on whichever good has the <b>highest remaining MU per dollar</b>:</p>\n      <ol>\n        <li><b>B first</b> (12 utils/$, cost $2), $2 spent, $8 left.</li>\n        <li><b>A and B</b> (10 each): buy 1A ($1) + 1B ($2), $5 spent, $5 left.</li>\n        <li><b>B third</b> (9): $7 spent, $3 left.</li>\n        <li><b>Both</b> (8 each): buy the <b>2nd A</b> ($1) + the <b>4th B</b> ($2), $10 spent. Income gone.</li>\n      </ol>\n      <p><b>Final bundle: 2 units of A + 4 units of B</b> ($2 + $8 = $10). The equi-marginal rule holds exactly: <b>MU<sub>A</sub>/P<sub>A</sub> = 8 = MU<sub>B</sub>/P<sub>B</sub></b> (2nd A: 8/1; 4th B: 16/2).</p>\n      <p>Total utility = (10+8) + (24+20+18+16) = 18 + 78 = <b>96 utils</b>.</p>\n      <p><i>Check the alternative 4A + 3B (also $10): TU = (10+8+7+6) + (24+20+18) = 31 + 62 = 93 utils &lt; 96, so it is NOT optimal — the marginal check gives it away (4th A yields only 6 utils/$ while the 3rd B yields 9).</i></p>"
+  },
+  {
+   "type": "example",
+   "title": "Two-good practice (lesson 06 slide 49): worked example",
+   "bodyHtml": "<p>Product A costs <b>Rs. 5</b>, product B costs <b>Rs. 3</b>, budget <b>Rs. 26</b>. TU schedules:</p>\n    <div class=\"tbl-wrap\"><table class=\"tbl\">\n      <tbody><tr><th>Unit</th><th>TU<sub>A</sub></th><th>MU<sub>A</sub></th><th>MU<sub>A</sub>/5</th><th>TU<sub>B</sub></th><th>MU<sub>B</sub></th><th>MU<sub>B</sub>/3</th></tr>\n      <tr><td>1</td><td>22</td><td class=\"hl\">22</td><td class=\"hl\">4.4</td><td>10</td><td class=\"hl\">10</td><td class=\"hl\">3.33</td></tr>\n      <tr><td>2</td><td>32</td><td class=\"hl\">10</td><td class=\"hl\">2.0</td><td>16</td><td class=\"hl\">6</td><td class=\"hl\">2.0</td></tr>\n      <tr><td>3</td><td>40</td><td class=\"hl\">8</td><td class=\"hl\">1.6</td><td>20</td><td class=\"hl\">4</td><td class=\"hl\">1.33</td></tr>\n      <tr><td>4</td><td>46</td><td class=\"hl\">6</td><td class=\"hl\">1.2</td><td>22</td><td class=\"hl\">2</td><td class=\"hl\">0.67</td></tr>\n      <tr><td>5</td><td>48</td><td class=\"hl\">2</td><td class=\"hl\">0.4</td><td>20</td><td class=\"hl\">−2</td><td class=\"hl\">−0.67</td></tr>\n    </tbody></table></div>\n    <p>Find the utility-maximizing combination of A and B.</p>",
+   "solutionHtml": "<p>Rank MU per rupee and buy downward until the Rs. 26 runs out:</p>\n      <ol>\n        <li>A₁ (4.4). Rs. 5 spent, 21 left.</li>\n        <li>B₁ (3.33). Rs. 8, 18 left.</li>\n        <li>A₂ = B₂ (2.0 tie): buy both. Rs. 16, 10 left.</li>\n        <li>A₃ (1.6). Rs. 21, 5 left.</li>\n        <li>B₃ (1.33) beats A₄ (1.2). Rs. 24, 2 left.</li>\n        <li>With Rs. 2 left neither A (Rs. 5) nor B (Rs. 3) is affordable: the ranking path stops at 3A + 3B (Rs. 24, TU = 40 + 20 = 60).</li>\n      </ol>\n      <p>But before accepting a bundle that leaves money unspent, <b>check the bundles that exhaust the budget exactly</b>. Rs. 26 = 4 × 5 + 2 × 3, so try <b>4A + 2B</b>: TU = TU<sub>A</sub>(4) + TU<sub>B</sub>(2) = 46 + 16 = <b>62 utils &gt; 60</b>. The swap works because the 4th A (MU 6) adds more than the 3rd B (MU 4), and A₄'s Rs. 5 price exactly absorbs B₃'s Rs. 3 plus the Rs. 2 left over.</p>\n      <p><b>Final: 4 units of A + 2 units of B</b> (Rs. 20 + Rs. 6 = Rs. 26, the full budget). Total utility = <b>62 utils</b>.</p>\n      <p>Marginal check: last A gives MU/P = 6/5 = 1.2; last B gives 6/3 = 2.0 — not exactly equal, but with indivisible units and a fully-spent budget this bundle beats every alternative (3A + 3B = 60, 2A + 4B = 52, 5A + 0B = 48), which is the definition of the optimum on a discrete grid.</p>"
+  },
+  {
+   "type": "example",
+   "title": "Sunil’s rs. 40 (lesson 06 slide 50): worked example",
+   "bodyHtml": "<p>Sunil has <b>Rs. 40</b> for products A and B, <b>both priced Rs. 5</b>:</p>\n    <div class=\"tbl-wrap\"><table class=\"tbl\">\n      <tbody><tr><th>Quantity</th><th>TU<sub>A</sub></th><th>MU<sub>A</sub></th><th>TU<sub>B</sub></th><th>MU<sub>B</sub></th></tr>\n      <tr><td>1</td><td>140</td><td class=\"hl\">140</td><td>180</td><td class=\"hl\">180</td></tr>\n      <tr><td>2</td><td>260</td><td class=\"hl\">120</td><td>340</td><td class=\"hl\">160</td></tr>\n      <tr><td>3</td><td>360</td><td class=\"hl\">100</td><td>460</td><td class=\"hl\">120</td></tr>\n      <tr><td>4</td><td>440</td><td class=\"hl\">80</td><td>520</td><td class=\"hl\">60</td></tr>\n      <tr><td>5</td><td>500</td><td class=\"hl\">60</td><td>540</td><td class=\"hl\">20</td></tr>\n    </tbody></table></div>\n    <p>What combination maximises utility?</p>",
+   "solutionHtml": "<p>With equal prices, just rank MU values (MU/P = MU/5): 180, 160, 140, 120, 120, 100, 80, 60, 60, 20. Rs. 40 buys 8 units total.</p>\n      <p>Take the eight highest-MU units: B₁(180), B₂(160), A₁(140), A₂/B₃(120, 120), A₃(100), A₄(80), and then one of A₅/B₄(60, 60).</p>\n      <p><b>Option 1: 5A + 3B</b> = Rs. 25 + Rs. 15 = Rs. 40. TU = 500 + 460 = <b>960 utils</b>.</p>\n      <p><b>Option 2: 4A + 4B</b> = Rs. 20 + Rs. 20 = Rs. 40. TU = 440 + 520 = <b>960 utils</b>.</p>\n      <p>Both exhaust the budget and deliver <b>identical total utility of 960 utils</b>; the tie occurs because MU₅<sup>A</sup> = MU₄<sup>B</sup> = 60. Either bundle is optimal; the equi-marginal condition MU<sub>A</sub>/P = MU<sub>B</sub>/P is satisfied at the margin (60/5 = 60/5).</p>"
+  },
+  {
+   "type": "example",
+   "title": "Kamal’s rs. 12 (lesson 06 slide 51): worked example",
+   "bodyHtml": "<p>Kamal has <b>Rs. 12</b>; P<sub>X</sub> = Rs. 2, P<sub>Y</sub> = Rs. 1:</p>\n    <div class=\"tbl-wrap\"><table class=\"tbl\">\n      <tbody><tr><th>Quantity</th><th>TU<sub>X</sub></th><th>MU<sub>X</sub></th><th>MU<sub>X</sub>/2</th><th>TU<sub>Y</sub></th><th>MU<sub>Y</sub></th><th>MU<sub>Y</sub>/1</th></tr>\n      <tr><td>1</td><td>10</td><td class=\"hl\">10</td><td class=\"hl\">5</td><td>8</td><td class=\"hl\">8</td><td class=\"hl\">8</td></tr>\n      <tr><td>2</td><td>18</td><td class=\"hl\">8</td><td class=\"hl\">4</td><td>15</td><td class=\"hl\">7</td><td class=\"hl\">7</td></tr>\n      <tr><td>3</td><td>24</td><td class=\"hl\">6</td><td class=\"hl\">3</td><td>21</td><td class=\"hl\">6</td><td class=\"hl\">6</td></tr>\n      <tr><td>4</td><td>28</td><td class=\"hl\">4</td><td class=\"hl\">2</td><td>26</td><td class=\"hl\">5</td><td class=\"hl\">5</td></tr>\n      <tr><td>5</td><td>31</td><td class=\"hl\">3</td><td class=\"hl\">1.5</td><td>30</td><td class=\"hl\">4</td><td class=\"hl\">4</td></tr>\n    </tbody></table></div>\n    <p>(i) Calculate MUs. (ii) Calculate MU per rupee. (iii) Find the utility-maximizing units of X and Y.</p>",
+   "solutionHtml": "<p>MU and MU/P are shown in the highlighted columns. Buy in order of MU-per-rupee: Y₁(8), Y₂(7), Y₃(6), X₁(5), Y₄(5), X₂(4), Y₅(4), X₃(3)…</p>\n      <p>Track the budget: Y₁(1) + Y₂(1) + Y₃(1) + X₁(2) + Y₄(1) + X₂(2) + Y₅(1) + X₃(2) = Rs. 11 spent, Re. 1 left (no unit costs Re. 1 that adds utility. Y₆ has no data; the next X costs Rs. 2).</p>\n      <p><b>Answer: X = 3 units, Y = 5 units</b> (Rs. 6 + Rs. 5 = Rs. 11). Total utility = TU<sub>X</sub>(3) + TU<sub>Y</sub>(5) = 24 + 30 = <b>54 utils</b>.</p>\n      <p>Check: the alternative full-budget bundle X = 4, Y = 4 (Rs. 8 + Rs. 4 = Rs. 12) also yields TU = 28 + 26 = 54 utils; the same maximum, so either is acceptable; the equi-marginal condition is only approximately satisfied because prices prevent perfect equalisation (in the X = 3, Y = 5 bundle the last X gives 6/2 = 3 utils/Re while the last Y gives 4/1 = 4 utils/Re — indivisibility of units explains the gap).</p>"
+  },
+  {
+   "type": "heading",
+   "depth": 3,
+   "id": "utility-maximization-and-the-demand-curve",
+   "text": "Utility maximization and the demand curve"
+  },
+  {
+   "type": "paragraph",
+   "html": "When the price of product X falls, the quantity demanded of X increases. Before the fall, the consumer has a utility-maximizing combination of X with other goods; this gives the quantity demanded of X at the original price. After the price falls, a <b>new</b> utility-maximizing combination contains <b>more X</b>, a larger quantity demanded at the lower price. Tracing these utility-maximizing bundles at every price traces out a <b>downward-sloping demand curve</b>. Also remember: <b>rising price → lower quantity demanded → higher marginal utility at the margin</b>, restoring the equality between price and marginal utility."
+  },
+  {
+   "type": "heading",
+   "depth": 3,
+   "id": "consumer-surplus-revisited",
+   "text": "Consumer surplus revisited"
+  },
+  {
+   "type": "paragraph",
+   "html": "<b>Consumer surplus</b> is the difference between what a consumer is <b>willing to pay</b> for an additional unit of a good and the <b>market price actually paid</b>. The area between the demand curve and the price line measures total consumer surplus, willingness to pay comes straight from marginal utility."
+  },
+  {
+   "type": "heading",
+   "depth": 3,
+   "id": "income-and-substitution-effects",
+   "text": "Income and substitution effects"
+  },
+  {
+   "type": "htmlFigure",
+   "html": "<div class=\"grid2\">\n    <div class=\"card\"><h4>Income effect</h4><p>The impact a price change has on a consumer’s <b>real income / purchasing power</b>. A price fall makes you effectively richer, so you buy more (for normal goods).</p></div>\n    <div class=\"card\"><h4>Substitution effect</h4><p>The impact a price change has on a product’s <b>relative expensiveness</b>. A good that becomes relatively cheaper pulls purchases away from its alternatives.</p></div>\n  </div>",
+   "alt": "Diagram from the original notes"
+  },
+  {
+   "type": "paragraph",
+   "html": "When price falls, both effects normally push quantity demanded <b>up</b>; the second reason (after diminishing MU) that demand curves slope downward."
+  },
+  {
+   "type": "quiz",
+   "title": "Topic 6 Quiz",
+   "count": 8,
+   "quizSlug": "06-consumer-behaviour-and-utility-maximization"
+  }
+ ],
+ "headings": [
+  {
+   "id": "introduction-rational-consumers",
+   "text": "Introduction: rational consumers",
+   "depth": 3
+  },
+  {
+   "id": "utility",
+   "text": "Utility",
+   "depth": 3
+  },
+  {
+   "id": "total-utility-and-marginal-utility",
+   "text": "Total utility and marginal utility",
+   "depth": 3
+  },
+  {
+   "id": "consumer-choice-and-the-budget-constraint",
+   "text": "Consumer choice and the budget constraint",
+   "depth": 3
+  },
+  {
+   "id": "consumer-optimum-for-one-product",
+   "text": "Consumer optimum for one product",
+   "depth": 3
+  },
+  {
+   "id": "utility-maximization-across-two-or-more-goods",
+   "text": "Utility maximization across two or more goods",
+   "depth": 3
+  },
+  {
+   "id": "utility-maximization-and-the-demand-curve",
+   "text": "Utility maximization and the demand curve",
+   "depth": 3
+  },
+  {
+   "id": "consumer-surplus-revisited",
+   "text": "Consumer surplus revisited",
+   "depth": 3
+  },
+  {
+   "id": "income-and-substitution-effects",
+   "text": "Income and substitution effects",
+   "depth": 3
+  }
+ ],
+ "hasQuiz": true,
+ "quiz": {
+  "title": "Topic 6 Quiz",
+  "storageKey": "notequiz:econ:06-consumer-behaviour-and-utility-maximization",
+  "questions": [
+   {
+    "prompt": "1. Utility differs from usefulness because utility is:",
+    "options": [
+     "Objective and measurable",
+     "Subjective satisfaction",
+     "Always equal to price",
+     "The same for everyone"
+    ],
+    "answer": 1,
+    "explanation": "Utility = satisfaction, which is subjective and differs between people, a useless item can give great utility."
+   },
+   {
+    "prompt": "2. The ordinal approach to utility holds that utility:",
+    "options": [
+     "Can be measured in utils",
+     "Can be added across people",
+     "Cannot be measured but can be ranked",
+     "Is always constant"
+    ],
+    "answer": 2,
+    "explanation": "Ordinal = ranking alternatives 1st, 2nd, 3rd; cardinal = assigning numbers."
+   },
+   {
+    "prompt": "3. When MU is negative:",
+    "options": [
+     "Total utility is falling",
+     "Total utility is rising",
+     "Total utility is at zero",
+     "Price must be negative"
+    ],
+    "answer": 0,
+    "explanation": "Beyond the saturation point extra units cause disutility. TU declines (7th yogurt: TU 30→28)."
+   },
+   {
+    "prompt": "4. For a single product, the consumer’s optimum is where:",
+    "options": [
+     "MU = 0 always",
+     "TU = P × Q",
+     "MU is maximised",
+     "MU = P (and M = P×Q)"
+    ],
+    "answer": 3,
+    "explanation": "Two equilibrium conditions: MU = P for the last unit, and total spending equals available money."
+   },
+   {
+    "prompt": "5. The equi-marginal rule for two goods A and B is:",
+    "options": [
+     "MU<sub>A</sub> = MU<sub>B</sub>",
+     "MU<sub>A</sub>/P<sub>A</sub> = MU<sub>B</sub>/P<sub>B</sub>",
+     "TU<sub>A</sub> = TU<sub>B</sub>",
+     "P<sub>A</sub> = P<sub>B</sub>"
+    ],
+    "answer": 1,
+    "explanation": "The last rupee spent on each good must yield equal marginal utility."
+   },
+   {
+    "prompt": "6. With income Rs. 26, P<sub>A</sub> = 5, P<sub>B</sub> = 3 (slide 49 data), the utility-maximizing bundle is:",
+    "options": [
+     "5A + 0B",
+     "2A + 5B",
+     "3A + 3B (Rs. 24 spent, TU 60)",
+     "4A + 2B (Rs. 26 spent, TU 62)"
+    ],
+    "answer": 3,
+    "explanation": "The MU-per-rupee ranking path stops at 3A + 3B (TU 60, Rs. 2 unspent), but 4A + 2B spends the full Rs. 26 and yields TU = 46 + 16 = 62 > 60 — the 4th A (MU 6) adds more than the 3rd B (MU 4). Always check bundles that exhaust the budget."
+   },
+   {
+    "prompt": "7. A consumer stops buying a free good when:",
+    "options": [
+     "MU becomes negative (or zero at the margin)",
+     "TU becomes negative",
+     "Price equals MU",
+     "Income is exhausted"
+    ],
+    "answer": 0,
+    "explanation": "Even free goods are consumed only while MU &gt; 0: beyond that they reduce total utility."
+   },
+   {
+    "prompt": "8. The income effect of a price fall works through:",
+    "options": [
+     "Relative prices of other goods",
+     "Diminishing marginal utility",
+     "Changing tastes",
+     "Increased real income / purchasing power"
+    ],
+    "answer": 3,
+    "explanation": "A lower price makes the given money income buy more; the purchasing-power (income) effect."
+   }
+  ]
+ }
+}

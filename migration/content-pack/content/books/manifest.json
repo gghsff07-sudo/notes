@@ -1,0 +1,750 @@
+{
+ "books": [
+  {
+   "slug": "dsa",
+   "code": "ICT2113",
+   "title": "Data structures & algorithms",
+   "subject": "Computer Science",
+   "department": "DICT",
+   "tagline": "Every lecture, lab and diagram from the course, stacks to hashing, with live visualizers.",
+   "description": "Every lecture, lab and diagram from the course folder, rebuilt as one self-contained, interactive, exam-ready study note. Flip flashcards, run visualizers, answer quizzes, track your progress. Works fully offline.",
+   "tags": [
+    "data structures",
+    "algorithms",
+    "complexity",
+    "trees",
+    "sorting",
+    "hashing"
+   ],
+   "questionCount": 135,
+   "flashcardCount": 52,
+   "chapters": [
+    {
+     "slug": "01-introduction",
+     "number": 1,
+     "title": "Introduction",
+     "kind": "topic",
+     "minutes": 1
+    },
+    {
+     "slug": "02-introduction-to-dsa",
+     "number": 2,
+     "title": "Introduction to DSA",
+     "kind": "topic",
+     "minutes": 4
+    },
+    {
+     "slug": "03-algorithms-and-complexity",
+     "number": 3,
+     "title": "Algorithms & complexity",
+     "kind": "topic",
+     "minutes": 3
+    },
+    {
+     "slug": "04-stacks",
+     "number": 4,
+     "title": "Stacks",
+     "kind": "topic",
+     "minutes": 5
+    },
+    {
+     "slug": "05-queues",
+     "number": 5,
+     "title": "Queues",
+     "kind": "topic",
+     "minutes": 7
+    },
+    {
+     "slug": "06-linked-lists",
+     "number": 6,
+     "title": "Linked lists",
+     "kind": "topic",
+     "minutes": 6
+    },
+    {
+     "slug": "07-trees-and-binary-trees",
+     "number": 7,
+     "title": "Trees & binary trees",
+     "kind": "topic",
+     "minutes": 11
+    },
+    {
+     "slug": "08-tree-traversals",
+     "number": 8,
+     "title": "Tree traversals",
+     "kind": "topic",
+     "minutes": 14
+    },
+    {
+     "slug": "09-binary-search-trees",
+     "number": 9,
+     "title": "Binary search trees",
+     "kind": "topic",
+     "minutes": 11
+    },
+    {
+     "slug": "10-avl-trees-and-balanced-trees",
+     "number": 10,
+     "title": "AVL trees & balanced trees",
+     "kind": "topic",
+     "minutes": 8
+    },
+    {
+     "slug": "11-heaps-and-heap-sort",
+     "number": 11,
+     "title": "Heaps & heap sort",
+     "kind": "topic",
+     "minutes": 4
+    },
+    {
+     "slug": "12-sorting-algorithms",
+     "number": 12,
+     "title": "Sorting algorithms",
+     "kind": "topic",
+     "minutes": 5
+    },
+    {
+     "slug": "13-hashing",
+     "number": 13,
+     "title": "Hashing",
+     "kind": "topic",
+     "minutes": 3
+    },
+    {
+     "slug": "14-master-cheat-sheet",
+     "number": 14,
+     "title": "Master cheat sheet",
+     "kind": "cheatsheet",
+     "minutes": 3
+    },
+    {
+     "slug": "15-final-practice-exam",
+     "number": 15,
+     "title": "Final practice exam",
+     "kind": "exam",
+     "minutes": 1
+    }
+   ]
+  },
+  {
+   "slug": "oop",
+   "code": "ICT2122",
+   "title": "Object oriented programming",
+   "subject": "Computer Science",
+   "department": "DICT",
+   "tagline": "Classes to JDBC: the full OOP course with worked Java examples and flashcards.",
+   "description": "Classes to JDBC: the full OOP course with worked Java examples and flashcards.",
+   "tags": [
+    "java",
+    "classes",
+    "inheritance",
+    "polymorphism",
+    "interfaces",
+    "exceptions"
+   ],
+   "questionCount": 98,
+   "flashcardCount": 24,
+   "chapters": [
+    {
+     "slug": "01-introduction-to-oop",
+     "number": 1,
+     "title": "Introduction to OOP",
+     "kind": "topic",
+     "minutes": 5
+    },
+    {
+     "slug": "02-classes-and-objects",
+     "number": 2,
+     "title": "Classes & objects",
+     "kind": "topic",
+     "minutes": 7
+    },
+    {
+     "slug": "03-this-static-and-memory",
+     "number": 3,
+     "title": "this, static & memory",
+     "kind": "topic",
+     "minutes": 7
+    },
+    {
+     "slug": "04-inheritance",
+     "number": 4,
+     "title": "Inheritance",
+     "kind": "topic",
+     "minutes": 8
+    },
+    {
+     "slug": "05-polymorphism",
+     "number": 5,
+     "title": "Polymorphism",
+     "kind": "topic",
+     "minutes": 5
+    },
+    {
+     "slug": "06-abstraction",
+     "number": 6,
+     "title": "Abstraction",
+     "kind": "topic",
+     "minutes": 4
+    },
+    {
+     "slug": "07-encapsulation",
+     "number": 7,
+     "title": "Encapsulation",
+     "kind": "topic",
+     "minutes": 4
+    },
+    {
+     "slug": "08-interfaces",
+     "number": 8,
+     "title": "Interfaces",
+     "kind": "topic",
+     "minutes": 8
+    },
+    {
+     "slug": "09-exception-handling",
+     "number": 9,
+     "title": "Exception handling",
+     "kind": "topic",
+     "minutes": 7
+    },
+    {
+     "slug": "10-file-handling",
+     "number": 10,
+     "title": "File handling",
+     "kind": "topic",
+     "minutes": 5
+    },
+    {
+     "slug": "11-database-connectivity-jdbc",
+     "number": 11,
+     "title": "Database connectivity (JDBC)",
+     "kind": "topic",
+     "minutes": 7
+    },
+    {
+     "slug": "12-master-cheat-sheet",
+     "number": 12,
+     "title": "Master cheat sheet",
+     "kind": "cheatsheet",
+     "minutes": 4
+    },
+    {
+     "slug": "13-final-practice-exam",
+     "number": 13,
+     "title": "Final practice exam",
+     "kind": "exam",
+     "minutes": 1
+    }
+   ]
+  },
+  {
+   "slug": "ood",
+   "code": "ICT2152",
+   "title": "Object oriented analysis & design",
+   "subject": "Computer Science",
+   "department": "DICT",
+   "tagline": "UML modelling from basic concepts to interaction diagrams, with diagram galleries.",
+   "description": "UML modelling from basic concepts to interaction diagrams, with diagram galleries.",
+   "tags": [
+    "uml",
+    "use cases",
+    "class diagrams",
+    "sequence diagrams",
+    "modelling"
+   ],
+   "questionCount": 78,
+   "flashcardCount": 24,
+   "chapters": [
+    {
+     "slug": "01-ooad-basic-concepts",
+     "number": 1,
+     "title": "OOAD basic concepts",
+     "kind": "topic",
+     "minutes": 13
+    },
+    {
+     "slug": "02-object-oriented-languages",
+     "number": 2,
+     "title": "Object-Oriented languages",
+     "kind": "topic",
+     "minutes": 4
+    },
+    {
+     "slug": "03-modelling-concepts-and-uml",
+     "number": 3,
+     "title": "Modelling concepts & UML",
+     "kind": "topic",
+     "minutes": 5
+    },
+    {
+     "slug": "04-use-case-modeling",
+     "number": 4,
+     "title": "Use case modeling",
+     "kind": "topic",
+     "minutes": 11
+    },
+    {
+     "slug": "05-use-case-diagrams",
+     "number": 5,
+     "title": "Use case diagrams",
+     "kind": "topic",
+     "minutes": 6
+    },
+    {
+     "slug": "06-activity-diagrams",
+     "number": 6,
+     "title": "Activity diagrams",
+     "kind": "topic",
+     "minutes": 7
+    },
+    {
+     "slug": "07-class-diagrams",
+     "number": 7,
+     "title": "Class diagrams",
+     "kind": "topic",
+     "minutes": 10
+    },
+    {
+     "slug": "08-interaction-diagrams-sequence-and-communication",
+     "number": 8,
+     "title": "Interaction diagrams: sequence & communication",
+     "kind": "topic",
+     "minutes": 7
+    },
+    {
+     "slug": "09-master-cheat-sheet",
+     "number": 9,
+     "title": "Master cheat sheet",
+     "kind": "cheatsheet",
+     "minutes": 4
+    },
+    {
+     "slug": "10-final-practice-exam",
+     "number": 10,
+     "title": "Final practice exam",
+     "kind": "exam",
+     "minutes": 1
+    }
+   ]
+  },
+  {
+   "slug": "mis",
+   "code": "ICT2162",
+   "title": "Management information systems",
+   "subject": "Computer Science",
+   "department": "DICT",
+   "tagline": "Laudon & Laudon in nine lectures, e-business, ERP, CRM, AI and IS security.",
+   "description": "Laudon & Laudon in nine lectures, e-business, ERP, CRM, AI and IS security.",
+   "tags": [
+    "information systems",
+    "e-business",
+    "erp",
+    "crm",
+    "decision making",
+    "security"
+   ],
+   "questionCount": 106,
+   "flashcardCount": 24,
+   "chapters": [
+    {
+     "slug": "01-information-systems-in-global-business-today",
+     "number": 1,
+     "title": "Information systems in global business today",
+     "kind": "topic",
+     "minutes": 7
+    },
+    {
+     "slug": "02-global-e-business-types-of-information-systems",
+     "number": 2,
+     "title": "Global e-business: types of information systems",
+     "kind": "topic",
+     "minutes": 8
+    },
+    {
+     "slug": "03-using-is-to-achieve-competitive-advantage",
+     "number": 3,
+     "title": "Using IS to achieve competitive advantage",
+     "kind": "topic",
+     "minutes": 9
+    },
+    {
+     "slug": "04-ethical-and-social-issues-in-information-systems",
+     "number": 4,
+     "title": "Ethical and social issues in information systems",
+     "kind": "topic",
+     "minutes": 6
+    },
+    {
+     "slug": "05-operational-excellence-i-enterprise-systems-and-supply-chain-management",
+     "number": 5,
+     "title": "Operational excellence I: enterprise systems & supply chain management",
+     "kind": "topic",
+     "minutes": 6
+    },
+    {
+     "slug": "06-operational-excellence-ii-crm-and-next-generation-enterprise-applications",
+     "number": 6,
+     "title": "Operational excellence II: CRM & next-generation enterprise applications",
+     "kind": "topic",
+     "minutes": 5
+    },
+    {
+     "slug": "07-managing-knowledge-and-artificial-intelligence",
+     "number": 7,
+     "title": "Managing knowledge and artificial intelligence",
+     "kind": "topic",
+     "minutes": 11
+    },
+    {
+     "slug": "08-enhancing-decision-making",
+     "number": 8,
+     "title": "Enhancing decision making",
+     "kind": "topic",
+     "minutes": 6
+    },
+    {
+     "slug": "09-securing-information-systems",
+     "number": 9,
+     "title": "Securing information systems",
+     "kind": "topic",
+     "minutes": 13
+    },
+    {
+     "slug": "10-key-term-flashcards",
+     "number": 10,
+     "title": "Key-Term flashcards",
+     "kind": "topic",
+     "minutes": 4
+    },
+    {
+     "slug": "11-master-revision-sheet",
+     "number": 11,
+     "title": "Master revision sheet",
+     "kind": "cheatsheet",
+     "minutes": 6
+    },
+    {
+     "slug": "12-final-practice-exam",
+     "number": 12,
+     "title": "Final practice exam",
+     "kind": "exam",
+     "minutes": 1
+    }
+   ]
+  },
+  {
+   "slug": "econ",
+   "code": "TCS2112",
+   "title": "Business economics",
+   "subject": "Economics",
+   "department": "DMS",
+   "tagline": "Scarcity to international trade: worked tutorials and formula sheets throughout.",
+   "description": "Scarcity to international trade: worked tutorials and formula sheets throughout.",
+   "tags": [
+    "microeconomics",
+    "supply & demand",
+    "production cost",
+    "macroeconomics",
+    "trade"
+   ],
+   "questionCount": 76,
+   "flashcardCount": 24,
+   "chapters": [
+    {
+     "slug": "01-introduction-to-business-economics",
+     "number": 1,
+     "title": "Introduction to business economics",
+     "kind": "topic",
+     "minutes": 7
+    },
+    {
+     "slug": "02-production-possibility-curve-ppc",
+     "number": 2,
+     "title": "Production possibility curve (PPC)",
+     "kind": "topic",
+     "minutes": 7
+    },
+    {
+     "slug": "03-demand-supply-and-market-equilibrium",
+     "number": 3,
+     "title": "Demand, supply & market equilibrium",
+     "kind": "topic",
+     "minutes": 9
+    },
+    {
+     "slug": "04-government-intervention-in-markets",
+     "number": 4,
+     "title": "Government intervention in markets",
+     "kind": "topic",
+     "minutes": 9
+    },
+    {
+     "slug": "05-theory-of-production-and-cost",
+     "number": 5,
+     "title": "Theory of production & cost",
+     "kind": "topic",
+     "minutes": 8
+    },
+    {
+     "slug": "06-consumer-behaviour-and-utility-maximization",
+     "number": 6,
+     "title": "Consumer behaviour & utility maximization",
+     "kind": "topic",
+     "minutes": 10
+    },
+    {
+     "slug": "07-basics-of-macroeconomics",
+     "number": 7,
+     "title": "Basics of macroeconomics",
+     "kind": "topic",
+     "minutes": 8
+    },
+    {
+     "slug": "08-international-trade",
+     "number": 8,
+     "title": "International trade",
+     "kind": "topic",
+     "minutes": 3
+    },
+    {
+     "slug": "09-master-formula-and-key-facts-sheet",
+     "number": 9,
+     "title": "Master formula & key-facts sheet",
+     "kind": "cheatsheet",
+     "minutes": 2
+    },
+    {
+     "slug": "10-final-practice-exam",
+     "number": 10,
+     "title": "Final practice exam",
+     "kind": "exam",
+     "minutes": 1
+    }
+   ]
+  },
+  {
+   "slug": "maths",
+   "code": "TMS1113",
+   "title": "Foundation of mathematics",
+   "subject": "Mathematics",
+   "department": "",
+   "tagline": "Numbers to vectors: every foundation topic with worked examples and formula cards.",
+   "description": "Numbers to vectors: every foundation topic with worked examples and formula cards.",
+   "tags": [
+    "algebra",
+    "functions",
+    "matrices",
+    "trigonometry",
+    "vectors",
+    "set theory"
+   ],
+   "questionCount": 105,
+   "flashcardCount": 25,
+   "chapters": [
+    {
+     "slug": "01-numbers",
+     "number": 1,
+     "title": "Numbers",
+     "kind": "topic",
+     "minutes": 4
+    },
+    {
+     "slug": "02-algebra-calculations-and-equations",
+     "number": 2,
+     "title": "Algebra: calculations & equations",
+     "kind": "topic",
+     "minutes": 7
+    },
+    {
+     "slug": "03-set-theory",
+     "number": 3,
+     "title": "Set theory",
+     "kind": "topic",
+     "minutes": 7
+    },
+    {
+     "slug": "04-indices-and-logarithms",
+     "number": 4,
+     "title": "Indices & logarithms",
+     "kind": "topic",
+     "minutes": 5
+    },
+    {
+     "slug": "05-introduction-to-functions",
+     "number": 5,
+     "title": "Introduction to functions",
+     "kind": "topic",
+     "minutes": 3
+    },
+    {
+     "slug": "06-graphs-of-straight-lines",
+     "number": 6,
+     "title": "Graphs of straight lines",
+     "kind": "topic",
+     "minutes": 3
+    },
+    {
+     "slug": "07-quadratic-expressions-and-equations",
+     "number": 7,
+     "title": "Quadratic expressions & equations",
+     "kind": "topic",
+     "minutes": 5
+    },
+    {
+     "slug": "08-quadratic-graphs",
+     "number": 8,
+     "title": "Quadratic graphs",
+     "kind": "topic",
+     "minutes": 3
+    },
+    {
+     "slug": "09-systems-of-linear-equations",
+     "number": 9,
+     "title": "Systems of linear equations",
+     "kind": "topic",
+     "minutes": 4
+    },
+    {
+     "slug": "10-introduction-to-matrix-algebra",
+     "number": 10,
+     "title": "Introduction to matrix algebra",
+     "kind": "topic",
+     "minutes": 5
+    },
+    {
+     "slug": "11-inverse-of-a-matrix",
+     "number": 11,
+     "title": "Inverse of a matrix",
+     "kind": "topic",
+     "minutes": 4
+    },
+    {
+     "slug": "12-trigonometry",
+     "number": 12,
+     "title": "Trigonometry",
+     "kind": "topic",
+     "minutes": 4
+    },
+    {
+     "slug": "13-vectors",
+     "number": 13,
+     "title": "Vectors",
+     "kind": "topic",
+     "minutes": 3
+    },
+    {
+     "slug": "14-master-formula-sheet",
+     "number": 14,
+     "title": "Master formula sheet",
+     "kind": "cheatsheet",
+     "minutes": 3
+    },
+    {
+     "slug": "15-final-practice-exam",
+     "number": 15,
+     "title": "Final practice exam",
+     "kind": "exam",
+     "minutes": 1
+    }
+   ]
+  },
+  {
+   "slug": "ebiz",
+   "code": "ICT2142",
+   "title": "E-Business Systems",
+   "subject": "Computer Science",
+   "department": "DICT",
+   "tagline": "E-business models, infrastructure, platforms, marketing, logistics, security and emerging trends, with comparison tables and worked examples.",
+   "description": "E-business models, infrastructure, platforms, marketing, logistics, security and emerging trends, with comparison tables and worked examples.",
+   "tags": [
+    "e-commerce",
+    "business models",
+    "digital marketing",
+    "security",
+    "logistics"
+   ],
+   "questionCount": 92,
+   "flashcardCount": 25,
+   "chapters": [
+    {
+     "slug": "01-introduction-to-e-business",
+     "number": 1,
+     "title": "Introduction to e-business & e-commerce",
+     "kind": "topic",
+     "minutes": 8
+    },
+    {
+     "slug": "02-ebusiness-models-and-digital-value",
+     "number": 2,
+     "title": "E-business models & digital value creation",
+     "kind": "topic",
+     "minutes": 10
+    },
+    {
+     "slug": "03-ecommerce-infrastructure-and-technologies",
+     "number": 3,
+     "title": "E-commerce infrastructure & technologies",
+     "kind": "topic",
+     "minutes": 12
+    },
+    {
+     "slug": "04-designing-and-developing-ecommerce-websites",
+     "number": 4,
+     "title": "Designing & developing e-commerce websites",
+     "kind": "topic",
+     "minutes": 11
+    },
+    {
+     "slug": "05-ecommerce-platforms-and-tools",
+     "number": 5,
+     "title": "E-commerce platforms & tools",
+     "kind": "topic",
+     "minutes": 8
+    },
+    {
+     "slug": "06-digital-marketing-for-ebusiness",
+     "number": 6,
+     "title": "Digital marketing for e-business",
+     "kind": "topic",
+     "minutes": 12
+    },
+    {
+     "slug": "07-logistics-fulfilment-and-supply-chain",
+     "number": 7,
+     "title": "Logistics, fulfilment & supply chain",
+     "kind": "topic",
+     "minutes": 11
+    },
+    {
+     "slug": "08-ebusiness-security-and-legal-aspects",
+     "number": 8,
+     "title": "E-business security & legal aspects",
+     "kind": "topic",
+     "minutes": 13
+    },
+    {
+     "slug": "09-emerging-trends-in-ebusiness",
+     "number": 9,
+     "title": "Emerging trends in e-business",
+     "kind": "topic",
+     "minutes": 10
+    },
+    {
+     "slug": "10-master-cheat-sheet",
+     "number": 10,
+     "title": "Master cheat sheet",
+     "kind": "cheatsheet",
+     "minutes": 4
+    },
+    {
+     "slug": "11-final-practice-exam",
+     "number": 11,
+     "title": "Final practice exam",
+     "kind": "exam",
+     "minutes": 1
+    }
+   ]
+  }
+ ]
+}

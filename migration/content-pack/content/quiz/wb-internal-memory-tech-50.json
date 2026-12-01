@@ -1,0 +1,559 @@
+{
+ "id": "wb-internal-memory-tech-50",
+ "title": "Internal Memory Technologies",
+ "category": "Computer Architecture",
+ "source": "MCQ bank",
+ "storageKey": "quizbank:wb-internal-memory-tech-50",
+ "questions": [
+  {
+   "prompt": "What was used for main memory before semiconductor chips became universal?",
+   "options": [
+    "Magnetic tape arrays",
+    "Doughnut-shaped ferromagnetic cores",
+    "Glass substrate disks",
+    "Optical memory cells"
+   ],
+   "answer": 1,
+   "explanation": "Earlier main memory employed an array of doughnut-shaped ferromagnetic loops referred to as cores."
+  },
+  {
+   "prompt": "What is the basic element of a semiconductor memory?",
+   "options": [
+    "Memory core",
+    "Memory cell",
+    "Memory gate",
+    "Memory loop"
+   ],
+   "answer": 1,
+   "explanation": "The basic element of a semiconductor memory is the memory cell."
+  },
+  {
+   "prompt": "What happens to data in volatile memory when power is interrupted?",
+   "options": [
+    "Data is compressed",
+    "Data remains intact",
+    "Data is lost",
+    "Data is transferred to ROM"
+   ],
+   "answer": 2,
+   "explanation": "Volatile memory loses data if power is interrupted."
+  },
+  {
+   "prompt": "How do DRAM cells store data?",
+   "options": [
+    "As magnetic fields",
+    "As charge on capacitors",
+    "Using flip-flop configurations",
+    "Through optical signals"
+   ],
+   "answer": 1,
+   "explanation": "DRAM cells store data as charge on capacitors."
+  },
+  {
+   "prompt": "Why is DRAM called 'dynamic'?",
+   "options": [
+    "It operates at variable speeds",
+    "Charge can leak away even with power applied",
+    "It dynamically allocates memory",
+    "It changes capacity automatically"
+   ],
+   "answer": 1,
+   "explanation": "DRAM is called dynamic because charge can leak away, even with power continuously applied."
+  },
+  {
+   "prompt": "What type of device is DRAM essentially?",
+   "options": [
+    "A digital device",
+    "An analog device",
+    "A hybrid device",
+    "An optical device"
+   ],
+   "answer": 1,
+   "explanation": "DRAM is essentially an analog device as the capacitor can store any charge value within a range."
+  },
+  {
+   "prompt": "What is the primary use of DRAM in computer systems?",
+   "options": [
+    "Cache memory",
+    "Main memory",
+    "ROM storage",
+    "External storage"
+   ],
+   "answer": 1,
+   "explanation": "DRAM is used for main memory."
+  },
+  {
+   "prompt": "How does SRAM store binary values?",
+   "options": [
+    "Using capacitor charges",
+    "Using magnetic fields",
+    "Using flip-flop logic-gate configurations",
+    "Using optical switches"
+   ],
+   "answer": 2,
+   "explanation": "SRAM stores binary values using flip-flop logic-gate configurations."
+  },
+  {
+   "prompt": "What type of device is SRAM?",
+   "options": [
+    "An analog device",
+    "A hybrid device",
+    "A digital device",
+    "A magnetic device"
+   ],
+   "answer": 2,
+   "explanation": "SRAM is a digital device."
+  },
+  {
+   "prompt": "How long will SRAM hold its data?",
+   "options": [
+    "For a few seconds only",
+    "Until manually cleared",
+    "As long as power is supplied",
+    "Until refreshed periodically"
+   ],
+   "answer": 2,
+   "explanation": "A static RAM will hold its data as long as power is supplied to it."
+  },
+  {
+   "prompt": "Where is SRAM typically used in computer systems?",
+   "options": [
+    "Main memory",
+    "External storage",
+    "Cache memory",
+    "ROM chips"
+   ],
+   "answer": 2,
+   "explanation": "SRAM is used in cache memory."
+  },
+  {
+   "prompt": "Which memory type has higher density?",
+   "options": [
+    "SRAM",
+    "DRAM",
+    "ROM",
+    "PROM"
+   ],
+   "answer": 1,
+   "explanation": "DRAM has higher density because the DRAM cell is simpler and smaller than SRAM."
+  },
+  {
+   "prompt": "Which characteristic makes DRAM more expensive than SRAM?",
+   "options": [
+    "DRAM is actually less expensive",
+    "DRAM requires more power",
+    "DRAM needs special cooling",
+    "DRAM has faster access times"
+   ],
+   "answer": 0,
+   "explanation": "DRAM is less expensive than SRAM, not more expensive."
+  },
+  {
+   "prompt": "Why is DRAM favored for large memory requirements?",
+   "options": [
+    "It's faster than SRAM",
+    "It's less expensive than SRAM",
+    "It requires no power",
+    "It's more reliable"
+   ],
+   "answer": 1,
+   "explanation": "DRAM is less expensive, making it favored for large memory requirements."
+  },
+  {
+   "prompt": "What type of pattern does ROM contain?",
+   "options": [
+    "A temporary pattern of data",
+    "A permanent pattern of data",
+    "A user-modifiable pattern",
+    "A volatile pattern"
+   ],
+   "answer": 1,
+   "explanation": "ROM contains a permanent pattern of data that cannot be changed."
+  },
+  {
+   "prompt": "Is ROM volatile or non-volatile?",
+   "options": [
+    "Volatile",
+    "Non-volatile",
+    "Semi-volatile",
+    "Conditionally volatile"
+   ],
+   "answer": 1,
+   "explanation": "ROM is non-volatile - no power source is required to maintain the bit values in memory."
+  },
+  {
+   "prompt": "Which is NOT a typical application of ROM?",
+   "options": [
+    "Microprogramming",
+    "System programs",
+    "Function tables",
+    "Temporary data storage"
+   ],
+   "answer": 3,
+   "explanation": "ROM is used for microprogramming, system programs, and function tables, not temporary data storage."
+  },
+  {
+   "prompt": "What is the main disadvantage of ROM?",
+   "options": [
+    "High power consumption",
+    "Slow access speed",
+    "Data insertion has large fixed cost with no room for error",
+    "Requires constant refreshing"
+   ],
+   "answer": 2,
+   "explanation": "ROM's data insertion has a relatively large fixed cost, and if one bit is wrong, the whole batch must be thrown out."
+  },
+  {
+   "prompt": "When is PROM written?",
+   "options": [
+    "During manufacturing only",
+    "Only by the manufacturer",
+    "Electrically after chip fabrication",
+    "Using ultraviolet light"
+   ],
+   "answer": 2,
+   "explanation": "PROM writing is performed electrically and may be done by a supplier or customer at a time later than chip fabrication."
+  },
+  {
+   "prompt": "How many times can PROM be written?",
+   "options": [
+    "Multiple times",
+    "Only once",
+    "Unlimited times",
+    "Twice only"
+   ],
+   "answer": 1,
+   "explanation": "PROM is written only once."
+  },
+  {
+   "prompt": "What are EPROM, EEPROM, and Flash memory types of?",
+   "options": [
+    "Volatile memory",
+    "Cache memory",
+    "Read-mostly memory",
+    "Dynamic memory"
+   ],
+   "answer": 2,
+   "explanation": "EPROM, EEPROM, and Flash memory are forms of read-mostly memory."
+  },
+  {
+   "prompt": "How is EPROM erased?",
+   "options": [
+    "Electrically",
+    "Using ultraviolet rays",
+    "Using magnetic fields",
+    "Using heat"
+   ],
+   "answer": 1,
+   "explanation": "EPROM is erased using ultraviolet (UV) rays."
+  },
+  {
+   "prompt": "What must be done to EPROM before a write operation?",
+   "options": [
+    "Cool it down",
+    "All storage cells must be erased to the same initial state",
+    "Charge the capacitors",
+    "Apply magnetic field"
+   ],
+   "answer": 1,
+   "explanation": "Before a write operation, all EPROM storage cells must be erased to the same initial state."
+  },
+  {
+   "prompt": "What advantage does EPROM have over PROM?",
+   "options": [
+    "Lower cost",
+    "Faster access",
+    "Multiple update capability",
+    "Higher density"
+   ],
+   "answer": 2,
+   "explanation": "EPROM has the advantage of multiple update capability."
+  },
+  {
+   "prompt": "Can EEPROM be written into at any time?",
+   "options": [
+    "No, it must be erased first",
+    "Yes, without erasing prior contents",
+    "Only once per power cycle",
+    "Only during manufacturing"
+   ],
+   "answer": 1,
+   "explanation": "EEPROM can be written into at any time without erasing prior contents."
+  },
+  {
+   "prompt": "How does EEPROM compare to EPROM in terms of density and cost?",
+   "options": [
+    "More dense and cheaper",
+    "Less dense and more expensive",
+    "More dense but more expensive",
+    "Less dense but cheaper"
+   ],
+   "answer": 1,
+   "explanation": "EEPROM is less dense and more expensive than EPROM."
+  },
+  {
+   "prompt": "Where does Flash memory fall in terms of cost and functionality?",
+   "options": [
+    "Below EPROM",
+    "Above EEPROM",
+    "Intermediate between EPROM and EEPROM",
+    "Equal to PROM"
+   ],
+   "answer": 2,
+   "explanation": "Flash memory is intermediate between EPROM and EEPROM in both cost and functionality."
+  },
+  {
+   "prompt": "How long does it take to erase an entire flash memory?",
+   "options": [
+    "Several minutes",
+    "Several hours",
+    "A few seconds",
+    "A few milliseconds"
+   ],
+   "answer": 2,
+   "explanation": "Entire flash memory can be erased in few seconds."
+  },
+  {
+   "prompt": "Does Flash memory provide byte-level erasure?",
+   "options": [
+    "Yes, for all operations",
+    "No, only entire memory or blocks",
+    "Only for small files",
+    "Yes, but only with special hardware"
+   ],
+   "answer": 1,
+   "explanation": "Flash memory can delete entire flash memory or blocks of it, not providing byte-level erasure."
+  },
+  {
+   "prompt": "What are hard failures in semiconductor memory?",
+   "options": [
+    "Temporary glitches",
+    "Permanent physical defects",
+    "Software errors",
+    "Power fluctuations"
+   ],
+   "answer": 1,
+   "explanation": "Hard failures are permanent physical defects."
+  },
+  {
+   "prompt": "What characterizes soft errors in memory?",
+   "options": [
+    "Permanent damage",
+    "Manufacturing defects",
+    "Random, nondestructive events that alter contents",
+    "Physical defects"
+   ],
+   "answer": 2,
+   "explanation": "Soft errors are random, nondestructive events that alter the contents without damaging the memory."
+  },
+  {
+   "prompt": "What can cause soft errors?",
+   "options": [
+    "Manufacturing defects only",
+    "Power supply problems or alpha particles",
+    "Physical damage only",
+    "Excessive heat only"
+   ],
+   "answer": 1,
+   "explanation": "Soft errors are caused by power supply problems or alpha particles."
+  },
+  {
+   "prompt": "What code is used to detect errors in memory systems?",
+   "options": [
+    "Binary code",
+    "Hamming error correcting code",
+    "ASCII code",
+    "Unicode"
+   ],
+   "answer": 1,
+   "explanation": "Errors are detected using Hamming error correcting code."
+  },
+  {
+   "prompt": "How many bit errors can a Hamming code detect and correct in 4-bit codes?",
+   "options": [
+    "2-bit errors",
+    "3-bit errors",
+    "1-bit errors",
+    "4-bit errors"
+   ],
+   "answer": 2,
+   "explanation": "Hamming code is able to detect and correct 1-bit errors in 4-bit codes."
+  },
+  {
+   "prompt": "In the error correction function, what does M represent?",
+   "options": [
+    "Memory size",
+    "M-bit word of data",
+    "Maximum errors",
+    "Module count"
+   ],
+   "answer": 1,
+   "explanation": "M represents the M-bit word of data."
+  },
+  {
+   "prompt": "What does K represent in error correction code?",
+   "options": [
+    "Kilobyte size",
+    "Code length",
+    "Kernel bits",
+    "Key value"
+   ],
+   "answer": 1,
+   "explanation": "K represents the code length."
+  },
+  {
+   "prompt": "How many bits are stored in total with error correction?",
+   "options": [
+    "M bits",
+    "K bits",
+    "(M+K) bits",
+    "(M-K) bits"
+   ],
+   "answer": 2,
+   "explanation": "Both the code and the data are stored as (M+K) bits."
+  },
+  {
+   "prompt": "What is a parity bit used for?",
+   "options": [
+    "Data encryption",
+    "Error checking",
+    "Data compression",
+    "Address calculation"
+   ],
+   "answer": 1,
+   "explanation": "A parity bit is a bit which can be used for error checking."
+  },
+  {
+   "prompt": "How is each parity bit chosen in Hamming code?",
+   "options": [
+    "Randomly selected",
+    "So that the total number of 1s in its circle is even",
+    "Always set to 1",
+    "Based on data size"
+   ],
+   "answer": 1,
+   "explanation": "Each parity bit is chosen so that the total number of 1s in its circle is even."
+  },
+  {
+   "prompt": "What is the syndrome word?",
+   "options": [
+    "The original data word",
+    "The result of XOR comparison of ECC codes",
+    "The parity bit pattern",
+    "The error location"
+   ],
+   "answer": 1,
+   "explanation": "The syndrome word is the result of the XOR comparison of the two ECC codes."
+  },
+  {
+   "prompt": "What does a syndrome word of all zeros indicate?",
+   "options": [
+    "Multiple errors detected",
+    "One error detected",
+    "No error detected",
+    "Uncorrectable error"
+   ],
+   "answer": 2,
+   "explanation": "If the syndrome word is all zeros, no error was detected."
+  },
+  {
+   "prompt": "What relationship must hold between M and K for single-bit error correction?",
+   "options": [
+    "2^K - 1 ≥ M + K",
+    "2^M - 1 ≥ M + K",
+    "M + K ≥ 2^K",
+    "M = K"
+   ],
+   "answer": 0,
+   "explanation": "For single-bit error correction, 2^K - 1 ≥ M + K must hold."
+  },
+  {
+   "prompt": "How many check bits are required for 8 data bits?",
+   "options": [
+    "3 check bits",
+    "4 check bits",
+    "5 check bits",
+    "2 check bits"
+   ],
+   "answer": 1,
+   "explanation": "For M=8, K=4 satisfies 2^4-1 > 8+4, so eight data bits require four check bits."
+  },
+  {
+   "prompt": "What is the percentage increase in memory for error correction with 8 data bits?",
+   "options": [
+    "75%",
+    "50%",
+    "31.25%",
+    "25%"
+   ],
+   "answer": 1,
+   "explanation": "With 8 data bits requiring 4 check bits, the increase is (4/8)×100% = 50%."
+  },
+  {
+   "prompt": "Which bit positions are designated as check bits?",
+   "options": [
+    "All even positions",
+    "All odd positions",
+    "Positions whose numbers are powers of 2",
+    "First K positions"
+   ],
+   "answer": 2,
+   "explanation": "Bit positions whose position numbers are powers of 2 are designated as check bits."
+  },
+  {
+   "prompt": "What does SDRAM stand for?",
+   "options": [
+    "Static DRAM",
+    "Synchronous DRAM",
+    "Sequential DRAM",
+    "Standard DRAM"
+   ],
+   "answer": 1,
+   "explanation": "SDRAM stands for Synchronous DRAM."
+  },
+  {
+   "prompt": "How does SDRAM exchange data with the processor?",
+   "options": [
+    "Asynchronously",
+    "Synchronized with an external clock signal",
+    "Through parallel buses",
+    "Using optical signals"
+   ],
+   "answer": 1,
+   "explanation": "SDRAM exchanges data synchronized with an external clock signal."
+  },
+  {
+   "prompt": "How many times per clock cycle can SDRAM send data?",
+   "options": [
+    "Twice",
+    "Four times",
+    "Once",
+    "Three times"
+   ],
+   "answer": 2,
+   "explanation": "SDRAM can send data to the processor only once per clock cycle."
+  },
+  {
+   "prompt": "What does DDR stand for in DDR SDRAM?",
+   "options": [
+    "Dynamic Data Rate",
+    "Double-data-rate",
+    "Direct Data Read",
+    "Dual Data Register"
+   ],
+   "answer": 1,
+   "explanation": "DDR stands for Double-data-rate."
+  },
+  {
+   "prompt": "How many times per clock cycle can DDR SDRAM send data?",
+   "options": [
+    "Once",
+    "Twice",
+    "Four times",
+    "Three times"
+   ],
+   "answer": 1,
+   "explanation": "DDR SDRAM can send data twice per clock cycle."
+  }
+ ]
+}

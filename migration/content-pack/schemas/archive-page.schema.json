@@ -1,0 +1,24 @@
+{
+ "$id": "archive-page",
+ "type": "object",
+ "required": [
+  "slug",
+  "title",
+  "layout"
+ ],
+ "properties": {
+  "slug": {
+   "type": "string"
+  },
+  "title": {
+   "type": "string"
+  },
+  "layout": {
+   "enum": [
+    "tabs",
+    "plain",
+    "structured"
+   ]
+  }
+ }
+}

@@ -1,0 +1,515 @@
+{
+ "id": "wb-oop2-46",
+ "title": "Classes and Objects - Lesson 02",
+ "category": "Object Oriented Programming",
+ "source": "MCQ bank",
+ "storageKey": "quizbank:wb-oop2-46",
+ "questions": [
+  {
+   "prompt": "Which of the following is NOT one of the concepts listed under 'Object Oriented Programming - Concepts'?",
+   "options": [
+    "Inheritance",
+    "Polymorphism",
+    "Recursion",
+    "Encapsulation"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "According to the lecture, what does Object Oriented Programming simplify by providing its concepts?",
+   "options": [
+    "Hardware design and manufacturing",
+    "Software development and maintenance",
+    "Database normalization",
+    "Network configuration"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is an Object?",
+   "options": [
+    "A blueprint of a class",
+    "An instance of a class",
+    "A type of access modifier",
+    "A reserved Java keyword"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the Characteristics of an Object, what does 'State' represent?",
+   "options": [
+    "The data of an object",
+    "The methods of an object",
+    "The memory address of an object",
+    "The package of an object"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the Characteristics of an Object, what does 'Identity' do?",
+   "options": [
+    "It stores all the field values",
+    "It is used internally by the JVM to identify each object uniquely",
+    "It defines the return type of methods",
+    "It controls access to the class"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Under 'Understanding Objects', which four properties do objects have?",
+   "options": [
+    "State, Behavior, Identity, Type",
+    "Name, Size, Colour, Weight",
+    "Fields, Methods, Classes, Packages",
+    "Public, Private, Protected, Default"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the life cycle of an object, what must happen before an object can be created from a class?",
+   "options": [
+    "The class must be compiled twice",
+    "The class must be loaded",
+    "The object must be garbage collected",
+    "The constructor must be deleted"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which keyword is used to create an object from a class?",
+   "options": [
+    "create",
+    "object",
+    "new",
+    "instance"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What happens at the end of an object's life cycle?",
+   "options": [
+    "The object is copied into the class file",
+    "The object is removed from memory and Java drops its internal reference to it",
+    "The object is converted into a class",
+    "The object is saved permanently to disk"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is a Class?",
+   "options": [
+    "A blueprint of an object",
+    "A running instance in memory",
+    "A type of method",
+    "A reserved variable name"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the basic form of a class declaration?",
+   "options": [
+    "declare ClassName { class body }",
+    "class ClassName { class body }",
+    "new ClassName { class body }",
+    "public ClassName ( class body )"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the extended form of a class declaration, which keywords are used for inheritance and interfaces respectively?",
+   "options": [
+    "inherits and uses",
+    "extends and implements",
+    "imports and includes",
+    "derives and applies"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the body of a class, what defines the fields of a class?",
+   "options": [
+    "Method declarations",
+    "Variable declarations",
+    "Constructor declarations",
+    "Import statements"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What are Initializers in the body of a class?",
+   "options": [
+    "Blocks of code run every time a method is called",
+    "Stand-alone blocks of code that are run only once, when the class is initialized",
+    "Statements that import external packages",
+    "Variables that store default values"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which two kinds of initializers are mentioned in the lecture?",
+   "options": [
+    "Static initializers and instance initializers",
+    "Public initializers and private initializers",
+    "Default initializers and parameterized initializers",
+    "Inner initializers and outer initializers"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is a class that is included inside another class called?",
+   "options": [
+    "A sibling class",
+    "An inner class or a nested class",
+    "A parent class",
+    "An abstract class"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "According to the 'Ordering Elements in a Class' table, where does the package declaration go?",
+   "options": [
+    "Anywhere inside the class",
+    "The first line in the file",
+    "Immediately after the class declaration",
+    "At the end of the file"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "According to the 'Ordering Elements in a Class' table, where do import statements go?",
+   "options": [
+    "Before the package declaration",
+    "Immediately after the package",
+    "Inside the class body",
+    "After the method declarations"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "According to the 'Ordering Elements in a Class' table, which element is the only REQUIRED one?",
+   "options": [
+    "Package declaration",
+    "Import statements",
+    "Class declaration",
+    "Field declarations"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following follows the class naming convention given in the lecture?",
+   "options": [
+    "student",
+    "Student",
+    "STUDENT_CLASS",
+    "class1"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What type of word should be used for class names as much as possible?",
+   "options": [
+    "Verbs",
+    "Nouns",
+    "Adjectives",
+    "Adverbs"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How must a public class named Student be saved?",
+   "options": [
+    "student.java",
+    "Student.java",
+    "Student.class",
+    "Any file name with a .java extension"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many public classes can be placed in the same source file?",
+   "options": [
+    "Only one",
+    "Two",
+    "Unlimited",
+    "At least three"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is a Field in Java?",
+   "options": [
+    "A variable defined in the body of a class, outside any of the class's methods",
+    "A variable defined inside a method",
+    "A parameter passed into a constructor",
+    "A block of executable statements"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Fields are also known by which other name, and what is their scope?",
+   "options": [
+    "Local variables, available only within one method",
+    "Class variables, available to all the methods of a class",
+    "Static blocks, available only at compile time",
+    "Temporary variables, cleared after each call"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is a Java method?",
+   "options": [
+    "A collection of statements grouped together to perform an operation, which only runs when it is called",
+    "A variable that stores object data",
+    "A file containing Java source code",
+    "A reserved keyword used to create objects"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the 'Parts of Method declaration' table, which elements are REQUIRED?",
+   "options": [
+    "Access modifier and optional specifier",
+    "Return type, method name, and parameter list (which can be empty parentheses)",
+    "Optional exception list and access modifier",
+    "Only the method body"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "According to the 'Parts of Method declaration' table, is the access modifier required?",
+   "options": [
+    "Yes, always required",
+    "No, it is not required",
+    "Only for private methods",
+    "Only when a return type is present"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which access modifier allows a method to be called from any class?",
+   "options": [
+    "private",
+    "protected",
+    "public",
+    "default"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which access modifier allows a method to be called only from within the same class?",
+   "options": [
+    "public",
+    "private",
+    "protected",
+    "default"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which access modifier allows a method to be called from classes in the same package or from subclasses?",
+   "options": [
+    "public",
+    "private",
+    "protected",
+    "default"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is special about the 'default' (package private) access in Java?",
+   "options": [
+    "It uses the keyword 'default'",
+    "There is no keyword for it — you simply omit the access modifier",
+    "It is the same as public",
+    "It can only be applied to constructors"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What are the three steps involved in creating an object?",
+   "options": [
+    "Declaration, Instantiation, Initialization",
+    "Compilation, Linking, Execution",
+    "Import, Extend, Implement",
+    "Allocation, Deallocation, Garbage collection"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the statement `Employee e = new Employee();`, what does the 'new' operator do?",
+   "options": [
+    "It deletes the previous object",
+    "It allocates memory for the object and returns a reference to the newly created object",
+    "It renames the class",
+    "It converts the object into a class"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What are the three ways to initialize an object in Java, according to the lecture?",
+   "options": [
+    "By reference variable, by method, by constructor",
+    "By loop, by condition, by array",
+    "By import, by extend, by implement",
+    "By compiler, by JVM, by JRE"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the Employee example, `emp.id=101;` is an example of which initialization technique?",
+   "options": [
+    "Initialization through a constructor",
+    "Initialization through a reference variable",
+    "Initialization through a method",
+    "Initialization through an initializer block"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the Student example, the `insertRecord(String s, int i)` method is used to demonstrate which initialization technique?",
+   "options": [
+    "Initialization through a reference variable",
+    "Initialization through a method",
+    "Initialization through a constructor",
+    "Initialization through a static block"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "When is a constructor called?",
+   "options": [
+    "Every time a method of the object is invoked",
+    "When a new instance of an object is created (it's the 'new' keyword that calls it)",
+    "Only when the program terminates",
+    "Whenever a field is accessed"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Can you call a constructor again after the object has been created?",
+   "options": [
+    "Yes, at any time",
+    "No, after creating the object you can't call the constructor again",
+    "Yes, but only from a subclass",
+    "Yes, but only once more"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Why is a constructor called a 'constructor'?",
+   "options": [
+    "Because it constructs the class file at compile time",
+    "Because it constructs the values at the time of object creation",
+    "Because it builds the package structure",
+    "Because it constructs the method signatures"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What happens if a class doesn't have any constructor written for it?",
+   "options": [
+    "The program fails to compile",
+    "The Java compiler creates a default constructor",
+    "The object cannot be created",
+    "All fields become inaccessible"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following are the rules for creating a Java constructor?",
+   "options": [
+    "Constructor name must be same as its class name, and it must have no explicit return type",
+    "Constructor name must be lowercase, and it must return void",
+    "Constructor name must be different from the class name, and it must return an int",
+    "Constructor must always be private and static"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What are the two types of Java constructors listed in the lecture?",
+   "options": [
+    "Static constructor and dynamic constructor",
+    "Default constructor (no-arg constructor) and parameterized constructor",
+    "Public constructor and private constructor",
+    "Inner constructor and outer constructor"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Why do constructors have no return type?",
+   "options": [
+    "Because they can never return anything",
+    "Because they implicitly return an object of their class",
+    "Because the JVM ignores their return value",
+    "Because return types are only allowed in static methods"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does a default constructor do to the instance variables?",
+   "options": [
+    "It leaves them undefined",
+    "It initializes all instance variables to zero or null",
+    "It initializes them to random values",
+    "It deletes them from memory"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which book by Kathy Sierra and Bert Bates appears in the references for this lesson?",
+   "options": [
+    "How To Program (Early Objects)",
+    "Headfirst Java",
+    "Effective Java",
+    "Java: The Complete Reference"
+   ],
+   "answer": 1,
+   "explanation": ""
+  }
+ ]
+}

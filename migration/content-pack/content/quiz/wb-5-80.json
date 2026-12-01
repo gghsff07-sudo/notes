@@ -1,0 +1,889 @@
+{
+ "id": "wb-5-80",
+ "title": "Network Layer & Transport Layer",
+ "category": "Computer Networks",
+ "source": "MCQ bank",
+ "storageKey": "quizbank:wb-5-80",
+ "questions": [
+  {
+   "prompt": "What is the Network Layer responsible for?",
+   "options": [
+    "Error detection only",
+    "Routing packets from source to destination",
+    "Physical transmission",
+    "Application data formatting"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is a routing algorithm?",
+   "options": [
+    "Hardware that connects networks",
+    "Software that decides where a packet goes next",
+    "A protocol for encryption",
+    "A physical connection method"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In connectionless networks, when is the routing decision made?",
+   "options": [
+    "Once at circuit setup time",
+    "For each datagram",
+    "Only at the destination",
+    "Never, it's predetermined"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In connection-oriented networks, when is the routing decision made?",
+   "options": [
+    "For each packet",
+    "Once, at circuit setup time",
+    "At random intervals",
+    "Only when errors occur"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which is NOT a common requirement for routing algorithms?",
+   "options": [
+    "Correctness",
+    "Simplicity",
+    "Complexity",
+    "Robustness"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does robustness mean in routing algorithms?",
+   "options": [
+    "Using minimal resources",
+    "Dealing with failures and topology changes",
+    "Being simple to implement",
+    "Having maximum speed"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Routing algorithms should be optimal in terms of:",
+   "options": [
+    "Cost only",
+    "Speed only",
+    "Throughput and minimizing mean packet delays",
+    "Hardware usage only"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many types of routing algorithms are there?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "Four"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What are the two types of routing algorithms?",
+   "options": [
+    "Fast and Slow",
+    "Simple and Complex",
+    "Dynamic and Static",
+    "Wired and Wireless"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What do dynamic routing algorithms use?",
+   "options": [
+    "Non-adaptive algorithms",
+    "Adaptive algorithms",
+    "Fixed algorithms",
+    "Manual algorithms"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What do dynamic routing algorithms base their decisions on?",
+   "options": [
+    "Only hardware configuration",
+    "Topology and network traffic",
+    "User preferences",
+    "Time of day only"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What are the main optimization parameters in dynamic routing?",
+   "options": [
+    "Cost, power, speed",
+    "Hops, distance, estimated transit time",
+    "Bandwidth, latency, jitter",
+    "Users, devices, connections"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "When does static routing download routing information to routers?",
+   "options": [
+    "Every hour",
+    "When traffic is high",
+    "When booting up the network",
+    "Never, it's manual"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Do static routing algorithms take decisions based on network topology or traffic?",
+   "options": [
+    "Yes, always",
+    "Only on topology",
+    "Only on traffic",
+    "No, they do not"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which is a static routing algorithm?",
+   "options": [
+    "Link state routing",
+    "Shortest path routing",
+    "Distance vector routing",
+    "OSPF"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which is a dynamic routing algorithm?",
+   "options": [
+    "Shortest path routing",
+    "Link state routing",
+    "Fixed routing",
+    "Manual routing"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What algorithm is used for Shortest Path routing?",
+   "options": [
+    "Bellman-Ford",
+    "Dijkstra's Algorithm",
+    "Prim's Algorithm",
+    "Kruskal's Algorithm"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In Link State Routing, what must each router discover first?",
+   "options": [
+    "All network devices",
+    "Its neighbors and their network addresses",
+    "The internet gateway",
+    "All possible routes"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What must routers measure in Link State Routing?",
+   "options": [
+    "Total network bandwidth",
+    "Number of users",
+    "Delay or cost to each neighbor",
+    "Physical distance only"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "In Link State Routing, where does each router send its packet of learned information?",
+   "options": [
+    "Only to adjacent routers",
+    "To the gateway router",
+    "All other routers",
+    "To the network administrator"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does each router compute in Link State Routing?",
+   "options": [
+    "Average network speed",
+    "Total network cost",
+    "Shortest path to every other router",
+    "Maximum bandwidth available"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "In hierarchical routing, how are routers classified?",
+   "options": [
+    "By speed",
+    "In groups known as regions",
+    "By cost",
+    "By manufacturer"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In hierarchical routing, what information does each router have?",
+   "options": [
+    "Information about all routers in the network",
+    "Only about routers in its own region",
+    "Only about the gateway",
+    "No routing information"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What do routers contain in their table in hierarchical routing?",
+   "options": [
+    "All possible routes",
+    "Only their immediate neighbors",
+    "All internet routes",
+    "Historical data"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is broadcasting?",
+   "options": [
+    "Sending to one destination",
+    "Sending to selected destinations",
+    "Sending a packet to all destinations simultaneously",
+    "Storing packets for later delivery"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which is an example of broadcast routing application?",
+   "options": [
+    "Email transmission",
+    "Weather reports distribution",
+    "File downloads",
+    "One-to-one messaging"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is multicast routing?",
+   "options": [
+    "Sending to all hosts",
+    "Sending to one host",
+    "Sending to a group of hosts without broadcasting to all",
+    "Blocking all transmissions"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is a spanning tree?",
+   "options": [
+    "A tree with cycles",
+    "A tree containing all vertices without cycles",
+    "Only the edges of a graph",
+    "A partial network topology"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "When does congestion occur?",
+   "options": [
+    "When network is idle",
+    "When one part of the subnet becomes overloaded",
+    "During normal operation",
+    "When routers are off"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What happens when routers receive packets faster than they can forward them?",
+   "options": [
+    "Packets are stored indefinitely",
+    "Network shuts down",
+    "Subnet must prevent additional packets or discard queued packets",
+    "Speed automatically increases"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which is a factor that causes congestion?",
+   "options": [
+    "Too few users",
+    "Packet arrival rate exceeds outgoing link capacity",
+    "Too much memory",
+    "Fast processors"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which can cause congestion?",
+   "options": [
+    "Sufficient memory",
+    "Insufficient memory to store arriving packets",
+    "Slow network growth",
+    "Low traffic"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What type of traffic can cause congestion?",
+   "options": [
+    "Steady traffic",
+    "Burst traffic",
+    "No traffic",
+    "Minimal traffic"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many broad categories of congestion control mechanisms are there?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "Four"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What are the two categories of congestion control?",
+   "options": [
+    "Fast and Slow",
+    "Open-loop and Closed-loop",
+    "Active and Passive",
+    "Manual and Automatic"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is open-loop congestion control?",
+   "options": [
+    "Removing congestion after it happens",
+    "Prevention before congestion happens",
+    "Ignoring congestion",
+    "Manual intervention"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "When are open-loop policies applied?",
+   "options": [
+    "After congestion occurs",
+    "Before congestion happens",
+    "During network shutdown",
+    "Only at night"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Who handles open-loop congestion control?",
+   "options": [
+    "Only routers",
+    "Either source or destination",
+    "Only switches",
+    "Network administrator only"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What must be designed carefully in retransmission policy?",
+   "options": [
+    "Hardware specifications",
+    "Retransmission timers",
+    "Cable types",
+    "User interfaces"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which protocol uses a retransmission policy?",
+   "options": [
+    "UDP",
+    "TCP",
+    "ICMP",
+    "ARP"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What type of window can affect congestion in window policy?",
+   "options": [
+    "Application window",
+    "Browser window",
+    "Go-back-n window at sender side",
+    "Display window"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What can a good discarding policy do?",
+   "options": [
+    "Delete all packets",
+    "Prevent congestion while maintaining message quality",
+    "Block all traffic",
+    "Increase congestion"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In audio file transmission, what can routers discard to prevent congestion?",
+   "options": [
+    "All packets",
+    "The entire file",
+    "Less sensitive packets",
+    "Header information"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "How does acknowledgement policy help prevent congestion?",
+   "options": [
+    "By acknowledging every packet",
+    "By not acknowledging packets frequently, reducing network load",
+    "By increasing acknowledgements",
+    "By eliminating acknowledgements completely"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What should switches check before transmitting in admission policy?",
+   "options": [
+    "User identity",
+    "Resource requirements of network flow",
+    "Time of day",
+    "Physical location"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What should a router do if there's a chance of congestion in admission policy?",
+   "options": [
+    "Speed up transmission",
+    "Deny establishing virtual network connection",
+    "Increase bandwidth",
+    "Add more routers"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is backpressure?",
+   "options": [
+    "Increasing network pressure",
+    "A technique where congested node stops receiving packets from upstream",
+    "Physical pressure on cables",
+    "User authentication method"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In which direction does backpressure propagate?",
+   "options": [
+    "Same direction as data flow",
+    "Opposite direction of data flow",
+    "In all directions",
+    "No direction"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is a choke packet?",
+   "options": [
+    "A corrupted packet",
+    "A packet sent by node to source to inform of congestion",
+    "A normal data packet",
+    "An encrypted packet"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does a router monitor to decide when to send choke packets?",
+   "options": [
+    "User activity",
+    "Resources and output line utilization",
+    "Physical temperature",
+    "Cable length"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Are intermediate nodes warned in choke packet method?",
+   "options": [
+    "Yes, all nodes are warned",
+    "No, they are not warned",
+    "Only some nodes",
+    "Only gateway nodes"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is implicit signaling?",
+   "options": [
+    "Direct communication about congestion",
+    "No communication; source guesses congestion",
+    "Encrypted messages",
+    "Broadcasting congestion information"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How might a source guess congestion in implicit signaling?",
+   "options": [
+    "By network administrator notification",
+    "When acknowledgments don't arrive for a while",
+    "By checking physical connections",
+    "Random assumption"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is explicit signaling?",
+   "options": [
+    "Guessing congestion",
+    "Node explicitly sends information about congestion",
+    "Ignoring congestion",
+    "Manual notification"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How does explicit signaling differ from choke packets?",
+   "options": [
+    "No difference",
+    "Signal is included in data packets rather than separate packets",
+    "Uses different protocols",
+    "Faster transmission"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is traffic shaping?",
+   "options": [
+    "Changing network topology",
+    "Controlling rate at which packets are sent",
+    "Physical cable management",
+    "User management"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Where is traffic shaping used?",
+   "options": [
+    "Only in Ethernet",
+    "ATM and Integrated Services networks",
+    "Only wireless networks",
+    "Only in LANs"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What do sender and carrier negotiate at connection setup in traffic shaping?",
+   "options": [
+    "Price",
+    "Traffic pattern (shape)",
+    "Hardware specifications",
+    "User credentials"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What are the two traffic shaping algorithms?",
+   "options": [
+    "Fast and Slow Bucket",
+    "Leaky Bucket and Token Bucket",
+    "Open and Closed Bucket",
+    "Static and Dynamic Bucket"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the Leaky Bucket Algorithm control?",
+   "options": [
+    "Network topology",
+    "Rate in a network",
+    "User access",
+    "Physical connections"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How is the Leaky Bucket Algorithm implemented?",
+   "options": [
+    "Multiple-server queue",
+    "Single-server queue with constant service time",
+    "Random access system",
+    "Priority queue"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What happens if the bucket overflows in Leaky Bucket Algorithm?",
+   "options": [
+    "Packets are stored",
+    "Packets are discarded",
+    "Speed increases",
+    "Network restarts"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "At what rate does the Leaky Bucket leak?",
+   "options": [
+    "Variable rate",
+    "Constant rate",
+    "Random rate",
+    "No rate"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does Leaky Bucket convert burst traffic into?",
+   "options": [
+    "Faster traffic",
+    "Uniform traffic",
+    "Encrypted traffic",
+    "No traffic"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the Leaky Bucket enforce?",
+   "options": [
+    "Variable output rate",
+    "Constant output rate regardless of burstiness",
+    "Maximum speed",
+    "No output"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How does Token Bucket differ from Leaky Bucket?",
+   "options": [
+    "No difference",
+    "Allows output rate to vary depending on burst size",
+    "Slower processing",
+    "More complex hardware"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the bucket hold in Token Bucket Algorithm?",
+   "options": [
+    "Packets",
+    "Tokens",
+    "Addresses",
+    "Data"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What must a host do to transmit a packet in Token Bucket?",
+   "options": [
+    "Wait for permission",
+    "Capture and destroy one token",
+    "Check with router",
+    "Request bandwidth"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How are tokens generated in Token Bucket Algorithm?",
+   "options": [
+    "Randomly",
+    "By a clock at rate of one token every t seconds",
+    "By user request",
+    "Continuously"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What can idle hosts do with tokens?",
+   "options": [
+    "Nothing",
+    "Discard them",
+    "Capture and save them to send larger bursts later",
+    "Trade them"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the Transport Layer responsible for?",
+   "options": [
+    "Physical transmission",
+    "End-to-end transportation of data between applications",
+    "Network addressing",
+    "Cable management"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which is NOT a major function of the Transport Layer?",
+   "options": [
+    "Multiplexing",
+    "Segmentation",
+    "Routing",
+    "Flow Control"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "How are services identified at the Transport Layer?",
+   "options": [
+    "MAC addresses",
+    "IP addresses",
+    "Port numbers",
+    "Device names"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What are the two major protocols at the Transport Layer?",
+   "options": [
+    "HTTP and FTP",
+    "TCP and UDP",
+    "IP and ICMP",
+    "ARP and RARP"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does TCP stand for?",
+   "options": [
+    "Transport Connection Protocol",
+    "Transmission Control Protocol",
+    "Transfer Control Process",
+    "Technical Communication Protocol"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does UDP stand for?",
+   "options": [
+    "Universal Data Protocol",
+    "User Datagram Protocol",
+    "Uniform Delivery Protocol",
+    "United Data Process"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Is TCP connection-oriented or connectionless?",
+   "options": [
+    "Connectionless",
+    "Connection-oriented",
+    "Both",
+    "Neither"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Is UDP connection-oriented or connectionless?",
+   "options": [
+    "Connection-oriented",
+    "Connectionless",
+    "Both",
+    "Neither"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Does TCP provide reliable communication?",
+   "options": [
+    "No",
+    "Yes, with acknowledgments",
+    "Sometimes",
+    "Only for large files"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Does UDP provide reliable communication?",
+   "options": [
+    "Yes, always",
+    "No, unreliable with no acknowledgments",
+    "Sometimes",
+    "Only for small packets"
+   ],
+   "answer": 1,
+   "explanation": ""
+  }
+ ]
+}

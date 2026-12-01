@@ -1,0 +1,229 @@
+{
+ "id": "wb-network-devices-20",
+ "title": "Network Devices & WLAN",
+ "category": "Computer Networks",
+ "source": "MCQ bank",
+ "storageKey": "quizbank:wb-network-devices-20",
+ "questions": [
+  {
+   "prompt": "What is a hub?",
+   "options": [
+    "A multiport switch",
+    "A multiport repeater",
+    "A multiport router",
+    "A multiport bridge"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Can hubs filter data?",
+   "options": [
+    "Yes, always",
+    "No, they cannot",
+    "Only with special configuration",
+    "Only in managed hubs"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "At which layer does a bridge operate?",
+   "options": [
+    "Physical layer",
+    "Data link layer",
+    "Network layer",
+    "Transport layer"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many ports does a bridge have?",
+   "options": [
+    "One input, one output (2 ports)",
+    "Multiple inputs, one output",
+    "One input, multiple outputs",
+    "Multiple inputs, multiple outputs"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does a bridge read to filter content?",
+   "options": [
+    "IP addresses",
+    "MAC addresses",
+    "Port numbers",
+    "Protocol types"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "At which layer does a switch operate?",
+   "options": [
+    "Physical layer",
+    "Data link layer",
+    "Network layer",
+    "Transport layer"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is a switch essentially?",
+   "options": [
+    "A simple repeater",
+    "A multi-port bridge with a buffer",
+    "A network layer device",
+    "A wireless access point"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What can a switch do before forwarding data?",
+   "options": [
+    "Compress data",
+    "Error checking",
+    "Data encryption",
+    "Protocol conversion"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does a switch divide?",
+   "options": [
+    "Broadcast domain",
+    "Collision domain",
+    "Network addresses",
+    "IP subnets"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "At which layer does a router mainly operate?",
+   "options": [
+    "Physical layer",
+    "Data link layer",
+    "Network layer",
+    "Application layer"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does a router use to route data packets?",
+   "options": [
+    "MAC addresses",
+    "IP addresses",
+    "Port numbers",
+    "Physical addresses"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What do routers divide?",
+   "options": [
+    "Collision domains only",
+    "Broadcast domains",
+    "Network segments",
+    "Data packets"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What type of networks do routers typically connect?",
+   "options": [
+    "Only LANs",
+    "Only WANs",
+    "LANs and WANs",
+    "Only wireless networks"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which is an advantage of Wireless LAN?",
+   "options": [
+    "Higher security than wired",
+    "Mobility",
+    "Lower cost than all alternatives",
+    "No interference"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Why was Wireless LAN not popular in the past?",
+   "options": [
+    "High cost",
+    "Low data rate",
+    "Licensing requirements",
+    "All of the above"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is a Piconet?",
+   "options": [
+    "A large network of 100 stations",
+    "A small ad hoc network of 8 stations",
+    "A wired network topology",
+    "A type of router"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In Bluetooth topology, how many stations are in a Piconet?",
+   "options": [
+    "4 stations",
+    "8 stations",
+    "16 stations",
+    "32 stations"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What are the two types of stations in a Piconet?",
+   "options": [
+    "Primary and Secondary",
+    "Master and Slave",
+    "Host and Client",
+    "Server and Workstation"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Who do all slave stations synchronize their clocks with?",
+   "options": [
+    "Each other",
+    "The master",
+    "An external server",
+    "The router"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which is an application of WLAN?",
+   "options": [
+    "LAN extensions",
+    "Building with large open floors",
+    "Rescue operation sites",
+    "All of the above"
+   ],
+   "answer": 3,
+   "explanation": ""
+  }
+ ]
+}

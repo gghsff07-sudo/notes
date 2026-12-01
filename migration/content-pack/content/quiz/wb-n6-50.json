@@ -1,0 +1,559 @@
+{
+ "id": "wb-n6-50",
+ "title": "Application, Session & Presentation Layers - Part 1",
+ "category": "Computer Networks",
+ "source": "MCQ bank",
+ "storageKey": "quizbank:wb-n6-50",
+ "questions": [
+  {
+   "prompt": "What does the Session Layer create and maintain?",
+   "options": [
+    "Physical connections",
+    "Dialogs between source and destination applications",
+    "Data encryption",
+    "Network addresses"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the Session Layer handle?",
+   "options": [
+    "Only data transmission",
+    "Exchange of information to initiate, keep active, and restart sessions",
+    "Physical layer encoding",
+    "MAC addressing"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many primary functions does the Presentation Layer have?",
+   "options": [
+    "Two",
+    "Three",
+    "Four",
+    "Five"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which is NOT a primary function of the Presentation Layer?",
+   "options": [
+    "Translation data",
+    "Compression data",
+    "Encrypt data",
+    "Routing data"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "What are the three primary functions of the Presentation Layer?",
+   "options": [
+    "Send, Receive, Store",
+    "Translation, Compression, Encryption",
+    "Routing, Switching, Forwarding",
+    "Encoding, Decoding, Processing"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which layer is closest to the end user?",
+   "options": [
+    "Physical Layer",
+    "Transport Layer",
+    "Application Layer",
+    "Data Link Layer"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What do network applications enable users to do?",
+   "options": [
+    "Only receive data",
+    "Send and receive data with ease",
+    "Only send data",
+    "Configure hardware"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the Application Layer act as?",
+   "options": [
+    "A router",
+    "Interface between applications and underlying network",
+    "A switch",
+    "A cable"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What do Application Layer protocols help with?",
+   "options": [
+    "Physical connections",
+    "Exchange data between programs on source and destination hosts",
+    "Cable management",
+    "Power distribution"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many OSI layers does the TCP/IP Application Layer perform functions of?",
+   "options": [
+    "One",
+    "Two",
+    "Upper three layers",
+    "All seven layers"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which is a common Application Layer protocol?",
+   "options": [
+    "TCP",
+    "IP",
+    "HTTP",
+    "Ethernet"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which is NOT mentioned as a common Application Layer protocol?",
+   "options": [
+    "HTTP",
+    "FTP",
+    "DNS",
+    "ARP"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does DNS stand for?",
+   "options": [
+    "Data Network System",
+    "Domain Name System",
+    "Digital Network Service",
+    "Domain Network Server"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What service does DNS provide?",
+   "options": [
+    "Email delivery",
+    "Host name to IP address translation",
+    "File transfer",
+    "Video streaming"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How is DNS implemented?",
+   "options": [
+    "Single central server",
+    "Distributed database in hierarchy of name servers",
+    "Peer-to-peer network",
+    "Client-only system"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does DNS automatically convert on the Internet?",
+   "options": [
+    "IP to MAC addresses",
+    "Names in browser address bar to IP addresses",
+    "Files to packets",
+    "Analog to digital signals"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Who uses DNS to manage their own company internet?",
+   "options": [
+    "Only ISPs",
+    "Larger corporations",
+    "Home users only",
+    "Government only"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Do home networks use DNS when accessing the Internet?",
+   "options": [
+    "No, never",
+    "Yes",
+    "Only for email",
+    "Only for gaming"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Do home networks use DNS for managing names of home computers?",
+   "options": [
+    "Yes, always",
+    "No, they do not",
+    "Sometimes",
+    "Only with special software"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is a domain namespace also referred to as?",
+   "options": [
+    "IP space",
+    "Namespace",
+    "Address space",
+    "Network space"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What type of networks does domain namespace provide services for?",
+   "options": [
+    "Only LANs",
+    "TCP/IP networks",
+    "Only wireless networks",
+    "Only fiber optic networks"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is DNS broken up into?",
+   "options": [
+    "Segments",
+    "Domains",
+    "Packets",
+    "Frames"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is a domain?",
+   "options": [
+    "A physical network",
+    "A logical organization of computers in a larger network",
+    "A type of cable",
+    "A network protocol"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What type of protocol is HTTP?",
+   "options": [
+    "Connection-oriented protocol",
+    "Request/response protocol",
+    "Streaming protocol",
+    "Broadcast protocol"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many common HTTP message types are mentioned?",
+   "options": [
+    "Two",
+    "Three",
+    "Four",
+    "Five"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which are the three common HTTP message types?",
+   "options": [
+    "SEND, RECEIVE, DELETE",
+    "GET, POST, PUT",
+    "READ, WRITE, EXECUTE",
+    "OPEN, CLOSE, SAVE"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Is HTTP secure?",
+   "options": [
+    "Yes, always",
+    "No, messages can be intercepted",
+    "Only with special configuration",
+    "Only for small files"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does HTTPS use to secure data?",
+   "options": [
+    "Compression only",
+    "Authentication and encryption",
+    "Firewall only",
+    "Antivirus software"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many parts does an Internet email address consist of?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "Four"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What are the two parts of an email address?",
+   "options": [
+    "User and password",
+    "Local part and domain name",
+    "Name and number",
+    "Protocol and port"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What separates the two parts of an email address?",
+   "options": [
+    "Colon (:)",
+    "At sign (@)",
+    "Slash (/)",
+    "Dash (-)"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the local part of an email address define?",
+   "options": [
+    "The server type",
+    "Name of the user mailbox file",
+    "The protocol used",
+    "The network location"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Where is mail received for a user stored?",
+   "options": [
+    "In RAM",
+    "In the user mailbox",
+    "On the router",
+    "In cache memory"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the second part of an email address called?",
+   "options": [
+    "Protocol name",
+    "Domain name",
+    "Server name",
+    "Network name"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What are hosts that receive and send email sometimes called?",
+   "options": [
+    "Email routers",
+    "Mail servers",
+    "Message switches",
+    "Data centers"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Where does the domain name for mail exchangers come from?",
+   "options": [
+    "Only from DHCP",
+    "DNS database or logical name of organization",
+    "Only from user input",
+    "Randomly generated"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does SMTP stand for?",
+   "options": [
+    "Simple Message Transfer Protocol",
+    "Simple Mail Transfer Protocol",
+    "Secure Mail Transfer Protocol",
+    "Standard Mail Transport Protocol"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What type of protocol is SMTP?",
+   "options": [
+    "Connectionless protocol",
+    "Connection-oriented application layer protocol",
+    "Physical layer protocol",
+    "Data link protocol"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is SMTP used for?",
+   "options": [
+    "Only receiving emails",
+    "Send and receive email messages",
+    "Only sending emails",
+    "File transfers only"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "When was SMTP introduced?",
+   "options": [
+    "1972",
+    "1982",
+    "1992",
+    "2002"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which RFC introduced SMTP?",
+   "options": [
+    "RFC 791",
+    "RFC 821",
+    "RFC 1034",
+    "RFC 2616"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "When was SMTP last updated?",
+   "options": [
+    "1998",
+    "2008",
+    "2018",
+    "2020"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which RFC updated SMTP in 2008?",
+   "options": [
+    "RFC 5321",
+    "RFC 5322",
+    "RFC 5323",
+    "RFC 5324"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What do mail servers use SMTP for?",
+   "options": [
+    "Only sending messages",
+    "Both send and receive messages",
+    "Only receiving messages",
+    "Storage only"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What do user level applications use SMTP for?",
+   "options": [
+    "Both sending and receiving",
+    "Only for sending messages",
+    "Only for receiving messages",
+    "For storage"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does POP3 stand for?",
+   "options": [
+    "Protocol Office Protocol 3",
+    "Post Office Protocol Version 3",
+    "Public Office Protocol 3",
+    "Postal Office Protocol 3"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What type of protocol is POP3?",
+   "options": [
+    "Network layer protocol",
+    "Application layer protocol",
+    "Transport layer protocol",
+    "Physical layer protocol"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is POP3 used for?",
+   "options": [
+    "Sending emails only",
+    "Retrieving email messages from mail servers",
+    "Creating email accounts",
+    "Deleting email servers"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Over what type of network does POP3 operate?",
+   "options": [
+    "UDP only",
+    "TCP/IP network",
+    "IPX network",
+    "AppleTalk network"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Is POP3 simple or complex to implement?",
+   "options": [
+    "Very complex",
+    "Very simple",
+    "Moderately complex",
+    "Impossible to implement"
+   ],
+   "answer": 1,
+   "explanation": ""
+  }
+ ]
+}

@@ -1,0 +1,559 @@
+{
+ "id": "wb-advanced-animation-image-processing-50",
+ "title": "Advanced Animation and Image Processing",
+ "category": "Multimedia",
+ "source": "MCQ bank",
+ "storageKey": "quizbank:wb-advanced-animation-image-processing-50",
+ "questions": [
+  {
+   "prompt": "What is another name for computer-generated animation?",
+   "options": [
+    "2D animation",
+    "3D animation",
+    "Cel animation",
+    "Path animation"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What are the two types of 2D animation?",
+   "options": [
+    "Vector and raster",
+    "Cel and path animation",
+    "Bitmap and JPEG",
+    "RGB and CMYK"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Who made cel animation famous?",
+   "options": [
+    "Pixar",
+    "DreamWorks",
+    "Disney",
+    "Warner Bros"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many frames per second are used in cel animation?",
+   "options": [
+    "12 frames",
+    "18 frames",
+    "24 frames",
+    "30 frames"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many frames might a minute of cel animation require?",
+   "options": [
+    "720 frames",
+    "1,440 frames",
+    "2,880 frames",
+    "600 frames"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is cel animation based on?",
+   "options": [
+    "Vector calculations",
+    "Changes from one frame to next",
+    "3D modeling",
+    "Audio synchronization"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does cel stand for in cel animation?",
+   "options": [
+    "Computer Enhanced Layer",
+    "Celluloid",
+    "Central Element",
+    "Creative Electronic Line"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is celluloid in animation?",
+   "options": [
+    "A 3D model",
+    "A clear sheet with images",
+    "A rendering technique",
+    "An audio format"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What typically remains fixed in cel animation?",
+   "options": [
+    "The characters",
+    "The foreground",
+    "The background",
+    "The camera angle"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does path animation move along the screen?",
+   "options": [
+    "Random objects",
+    "An object along predetermined path",
+    "Background scenery",
+    "Camera position"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What type of path can path animation follow?",
+   "options": [
+    "Only straight lines",
+    "Only circular paths",
+    "Straight lines or curves",
+    "Only diagonal lines"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does path animation start with?",
+   "options": [
+    "Final frame",
+    "Keyframes",
+    "Audio track",
+    "Background image"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What are keyframes in animation?",
+   "options": [
+    "All frames",
+    "First and last frame of action",
+    "Random frames",
+    "Background frames"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does tweening require calculating?",
+   "options": [
+    "Audio levels",
+    "Frames between keyframes and path",
+    "Color values only",
+    "File compression"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many frames does TV video build per second?",
+   "options": [
+    "24 frames",
+    "25 frames",
+    "30 frames",
+    "48 frames"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "At what rate are movies shot?",
+   "options": [
+    "18 frames per second",
+    "24 frames per second",
+    "30 frames per second",
+    "48 frames per second"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many flickers per second do some projectors create?",
+   "options": [
+    "24 flickers",
+    "48 flickers",
+    "72 flickers",
+    "96 flickers"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Why do projectors increase flicker rate?",
+   "options": [
+    "To save energy",
+    "To eliminate flicker effect",
+    "To speed up playback",
+    "To reduce noise"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What are the three steps in 3D animation?",
+   "options": [
+    "Drawing, coloring, saving",
+    "Modeling, animation, rendering",
+    "Planning, executing, exporting",
+    "Sketching, refining, publishing"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is modeling in 3D animation?",
+   "options": [
+    "Defining motion",
+    "Creating objects and scenes",
+    "Final image creation",
+    "Audio addition"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the animation step in 3D animation?",
+   "options": [
+    "Creating objects",
+    "Defining object's motion",
+    "Final rendering",
+    "Color correction"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the final step in creating 3D animation?",
+   "options": [
+    "Modeling",
+    "Animation",
+    "Rendering",
+    "Planning"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is morphing?",
+   "options": [
+    "Creating 3D models",
+    "Blending two images into series",
+    "Compressing files",
+    "Adding audio"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does virtual reality create?",
+   "options": [
+    "2D images",
+    "An environment surrounding the user",
+    "Audio files",
+    "Text documents"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the entire animation piece called?",
+   "options": [
+    "The shot",
+    "The scene",
+    "The presentation",
+    "The frame"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What are the major parts of a presentation called?",
+   "options": [
+    "Scenes",
+    "Acts",
+    "Shots",
+    "Frames"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is an act in animation?",
+   "options": [
+    "Single frame",
+    "Major episode within animation",
+    "Camera movement",
+    "Color palette"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many acts does a presentation usually consist of?",
+   "options": [
+    "Always exactly one",
+    "One to a dozen",
+    "Exactly twelve",
+    "Hundreds"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does a scene identify in animation?",
+   "options": [
+    "Single pixel",
+    "One venue of continuous action",
+    "Audio track",
+    "Color scheme"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is a shot in animation?",
+   "options": [
+    "Final render",
+    "Continuous camera recording",
+    "Color adjustment",
+    "Audio clip"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is a shot broken down into?",
+   "options": [
+    "Acts",
+    "Scenes",
+    "Individual frames",
+    "Presentations"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which film is an example of 3D computer-generated animation?",
+   "options": [
+    "Beauty and the Beast",
+    "Toy Story",
+    "Antz",
+    "All of the above"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What can computers calculate in computer animation?",
+   "options": [
+    "Only keyframes",
+    "In-between frames",
+    "Only final frames",
+    "Audio tracks"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What determines the amount of time an action takes?",
+   "options": [
+    "File size",
+    "Spacing of key poses",
+    "Color depth",
+    "Audio length"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the key difference between 2D and 3D animation?",
+   "options": [
+    "Frame rate",
+    "Use of X, Y, and Z axes",
+    "Color depth",
+    "File format"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How are drawings created in computer-assisted animation?",
+   "options": [
+    "Only by computer",
+    "Hand drawn or interactively drawn",
+    "Using photographs only",
+    "Automatically generated"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What do creators place drawings into in computer-assisted animation?",
+   "options": [
+    "Random positions",
+    "Key frames",
+    "Audio tracks",
+    "Color palettes"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What creates an outline of important movements in animation?",
+   "options": [
+    "Background images",
+    "Key frames",
+    "Audio cues",
+    "Color schemes"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What advantage does computer-generated animation have?",
+   "options": [
+    "Lower quality",
+    "Enhanced time scale and quality",
+    "Simpler process only",
+    "Cheaper production only"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What do surprised characters typically do in animation?",
+   "options": [
+    "Stand still",
+    "Throw up their hands",
+    "Close their eyes",
+    "Turn around"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "When should each character have an appropriate pose?",
+   "options": [
+    "Only in key scenes",
+    "In every scene",
+    "Only at beginning",
+    "Only at end"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What should set dressing convey before characters arrive?",
+   "options": [
+    "File format",
+    "The mood",
+    "Technical details",
+    "Production credits"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the most important visual clue in staging?",
+   "options": [
+    "Background color",
+    "Centering shot on subject",
+    "Audio volume",
+    "Frame rate"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Do actors squash or stretch when they move in reality?",
+   "options": [
+    "Yes, significantly",
+    "No, but it's used in animation",
+    "Only when jumping",
+    "Yes, but minimally"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Why has squash and stretch become a staple in traditional animation?",
+   "options": [
+    "It saves time",
+    "It exaggerates weight",
+    "It simplifies drawing",
+    "It reduces cost"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What happens to balls as they hit the ground in animation?",
+   "options": [
+    "They stretch",
+    "They squash",
+    "They change color",
+    "They disappear"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What happens to balls as they rebound in animation?",
+   "options": [
+    "They squash",
+    "They stretch",
+    "They shrink",
+    "They expand"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What can you tell about a ball from its animated bounce?",
+   "options": [
+    "Its color",
+    "Whether it's rubber or cannonball",
+    "Its age",
+    "Its temperature"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the quality of movement determine in animation?",
+   "options": [
+    "File size",
+    "The life of the animation",
+    "Rendering speed",
+    "Color accuracy"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does an animator place into material to animate it?",
+   "options": [
+    "Color and texture",
+    "Life and meaning through movement",
+    "Audio tracks",
+    "Special effects only"
+   ],
+   "answer": 1,
+   "explanation": ""
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "pdfs": [
+  {
+   "title": "Information Systems Questions",
+   "description": "A collection of questions for Information Systems.",
+   "category": "IS",
+   "filename": "Information System Questions.pdf",
+   "bytes": 141307
+  },
+  {
+   "title": "Computer Networks_ Application, Presentation, and Session Layers",
+   "description": "",
+   "category": "Networking",
+   "filename": "dasindu01/Computer Networks_ Application, Presentation, and Session Layers.pdf",
+   "bytes": 769152
+  },
+  {
+   "title": "Computer Networks_ Data Link Layer Study Note",
+   "description": "Networking Data Link Layer Notes",
+   "category": "Networking",
+   "filename": "dasindu01/Computer Networks_ Data Link Layer Study Note.pdf",
+   "bytes": 439959
+  },
+  {
+   "title": "Computer Networks_ Physical Layer Study Note",
+   "description": "",
+   "category": "Networking",
+   "filename": "dasindu01/Computer Networks_ Physical Layer Study Note.pdf",
+   "bytes": 1220322
+  },
+  {
+   "title": "DHCP Pool - Packet Tracer",
+   "description": "",
+   "category": "Networking",
+   "filename": "dasindu01/DHCP Pool - Packet Tracer.pdf",
+   "bytes": 219008
+  },
+  {
+   "title": "Network Layer Study Note",
+   "description": "",
+   "category": "Networking",
+   "filename": "dasindu01/Network Layer Study Note.pdf",
+   "bytes": 506981
+  },
+  {
+   "title": "Transport Layer Study Note",
+   "description": "",
+   "category": "Networking",
+   "filename": "dasindu01/Transport Layer Study Note.pdf",
+   "bytes": 209141
+  }
+ ]
+}

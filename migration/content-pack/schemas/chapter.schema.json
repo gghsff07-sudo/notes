@@ -1,0 +1,49 @@
+{
+ "$id": "chapter",
+ "type": "object",
+ "required": [
+  "book",
+  "meta",
+  "blocks"
+ ],
+ "properties": {
+  "book": {
+   "type": "object",
+   "required": [
+    "slug",
+    "code",
+    "title"
+   ]
+  },
+  "meta": {
+   "type": "object",
+   "required": [
+    "slug",
+    "title",
+    "number",
+    "kind",
+    "minutes"
+   ]
+  },
+  "blocks": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "type"
+    ],
+    "properties": {
+     "type": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "quiz": {
+   "type": [
+    "object",
+    "null"
+   ]
+  }
+ }
+}

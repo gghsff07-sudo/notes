@@ -1,0 +1,394 @@
+{
+ "id": "wb-6-35",
+ "title": "E-Commerce Infrastructure and Technologies (Lecture 03)",
+ "category": "E-Business",
+ "source": "MCQ bank",
+ "storageKey": "quizbank:wb-6-35",
+ "questions": [
+  {
+   "prompt": "What does the Internet provide for e-commerce according to the lecture?",
+   "options": [
+    "Only a way to store data",
+    "The communication infrastructure through which customers, businesses, banks, payment providers, and logistics providers interact",
+    "A legal framework for online contracts",
+    "A marketing channel only"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following is listed as a core Internet technology enabling e-commerce?",
+   "options": [
+    "DNS",
+    "SWOT",
+    "CRM",
+    "EDI"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the e-commerce transaction layer example, what does DNS do first?",
+   "options": [
+    "Protects communication",
+    "Finds the destination server",
+    "Processes business logic",
+    "Completes the payment"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the transaction layers, what role does HTTPS play?",
+   "options": [
+    "Finds the destination server",
+    "Protects communication",
+    "Stores data",
+    "Delivers the product"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What must e-commerce systems provide according to the lecture?",
+   "options": [
+    "Only low prices",
+    "Security, availability, acceptable response time, scalability, and reliable data exchange",
+    "Only fast delivery",
+    "Only a mobile app"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does DNS translate?",
+   "options": [
+    "IP addresses into domain names only",
+    "Human-readable domain names into IP addresses used by network devices",
+    "HTML into CSS",
+    "Currency values for payments"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Why is DNS important to e-commerce?",
+   "options": [
+    "It processes payments directly",
+    "Customers normally access stores using domain names rather than numeric IP addresses",
+    "It stores customer credit card data",
+    "It replaces the need for web servers"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which security risks are mentioned as DNS-related concerns?",
+   "options": [
+    "Domain hijacking and DNS spoofing",
+    "SQL injection only",
+    "Phishing emails only",
+    "Physical theft of servers"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is TCP/IP described as?",
+   "options": [
+    "A payment gateway",
+    "The fundamental communication system that allows data to travel from one device to another across the Internet",
+    "A web design language",
+    "A type of database"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is TCP (Transmission Control Protocol) responsible for?",
+   "options": [
+    "Reliable delivery of data, dividing it into segments that arrive correctly and in order",
+    "Assigning domain names",
+    "Rendering web pages",
+    "Encrypting passwords only"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is IP (Internet Protocol) responsible for?",
+   "options": [
+    "Reliable delivery of data in order",
+    "Addressing and routing data using device IP addresses",
+    "Styling web pages",
+    "Managing shopping carts"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the main difference between HTTP and HTTPS?",
+   "options": [
+    "HTTP is encrypted, HTTPS is not",
+    "HTTPS uses TLS encryption while HTTP does not",
+    "They are identical protocols",
+    "HTTP is only for mobile devices"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "According to the lecture, is HTTP suitable for sensitive e-commerce transactions?",
+   "options": [
+    "Yes, always",
+    "No, HTTPS is essential for e-commerce",
+    "Only for small purchases",
+    "Only on desktop devices"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Where does client-side processing mainly run?",
+   "options": [
+    "On the web/application server",
+    "In the customer's browser/device",
+    "In the database layer",
+    "In the payment gateway"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of these is an example of client-side processing?",
+   "options": [
+    "Order processing",
+    "Inventory updates",
+    "UI rendering and form validation",
+    "Authentication logic"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is a key limitation of client-side processing?",
+   "options": [
+    "It cannot render UI",
+    "It cannot be trusted for security-sensitive business decisions",
+    "It always slows down the server",
+    "It cannot validate forms"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following is an example of server-side processing?",
+   "options": [
+    "UI rendering",
+    "Interactive product filters",
+    "Authentication, order processing, pricing rules, inventory updates",
+    "Form validation only"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the security principle for server-side processing mentioned in the lecture?",
+   "options": [
+    "Trust all client input without validation",
+    "Validate important inputs and business rules on the server",
+    "Perform all validation only in the browser",
+    "Avoid using servers for sensitive logic"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does HTML define in web technologies?",
+   "options": [
+    "Presentation and layout",
+    "Interaction and dynamic behavior",
+    "The structure of a web page",
+    "Database queries"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does CSS control?",
+   "options": [
+    "Structure of a web page",
+    "Presentation and layout",
+    "Server-side logic",
+    "Database storage"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does JavaScript add to a web page?",
+   "options": [
+    "Only static structure",
+    "Interaction and dynamic behavior, such as client-side validation and cart updates",
+    "Only visual styling",
+    "Only DNS resolution"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the web application architecture, what does the presentation layer do?",
+   "options": [
+    "Stores transaction-related data",
+    "Displays products, carts, forms, accounts, and order information",
+    "Handles payment gateway integration only",
+    "Manages DNS records"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the web application architecture, what does the application layer implement?",
+   "options": [
+    "Only static images",
+    "Authentication, shopping cart logic, pricing, promotions, inventory, and order management",
+    "Only CSS styling",
+    "Only DNS lookups"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the data layer store in a web application architecture?",
+   "options": [
+    "Only CSS files",
+    "Customer, product, inventory, order, and transaction-related data",
+    "Only marketing content",
+    "Only server logs"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of these is given as an example of external services in web application architecture?",
+   "options": [
+    "Payment gateways, shipping/logistics, email/SMS, identity providers, analytics",
+    "Only social media links",
+    "Only company branding",
+    "Only static text content"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is caching used for?",
+   "options": [
+    "Permanently deleting old data",
+    "Storing frequently requested data temporarily so it can be served faster",
+    "Encrypting payment data",
+    "Managing DNS records"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does a CDN (Content Delivery Network) do?",
+   "options": [
+    "Processes payments securely",
+    "Distributes static content through geographically distributed edge locations",
+    "Manages database backups",
+    "Authenticates users"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is a static web page?",
+   "options": [
+    "A page generated based on user session data",
+    "The same stored resource delivered to many users, e.g. HTML pages and images",
+    "A page that always requires a database",
+    "A page unique to each customer"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is a dynamic web page?",
+   "options": [
+    "A page that never changes",
+    "A page generated or customized based on data, user, session, or request",
+    "A page that only contains images",
+    "A page cached permanently on a CDN"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of these is an example of dynamic web content?",
+   "options": [
+    "A static HTML page",
+    "A shopping cart or account page",
+    "A CSS file",
+    "A JavaScript library file"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following is a web hosting option mentioned in the lecture?",
+   "options": [
+    "Shared Hosting",
+    "Physical Retail Hosting",
+    "Manual Hosting",
+    "Paper-based Hosting"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "In cloud hosting, what do load balancers do?",
+   "options": [
+    "Encrypt customer data",
+    "Distribute requests across multiple application servers",
+    "Generate DNS records",
+    "Write HTML pages"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is horizontal scaling?",
+   "options": [
+    "Increasing the resources of a single server",
+    "Adding more servers/instances",
+    "Reducing server capacity",
+    "Removing a database"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does availability refer to in e-commerce infrastructure?",
+   "options": [
+    "How fast a page loads",
+    "The ability to remain accessible and operational",
+    "The number of products in stock",
+    "The number of registered users"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is an API (Application Programming Interface)?",
+   "options": [
+    "A type of web hosting plan",
+    "Something that defines how software components communicate and exchange data",
+    "A DNS record type",
+    "A CSS framework"
+   ],
+   "answer": 1,
+   "explanation": ""
+  }
+ ]
+}

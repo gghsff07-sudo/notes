@@ -1,0 +1,57 @@
+{
+ "$id": "book",
+ "type": "object",
+ "required": [
+  "slug",
+  "code",
+  "title",
+  "subject",
+  "tagline",
+  "chapters"
+ ],
+ "properties": {
+  "slug": {
+   "type": "string"
+  },
+  "code": {
+   "type": "string"
+  },
+  "title": {
+   "type": "string"
+  },
+  "chapters": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "slug",
+     "number",
+     "title",
+     "kind",
+     "minutes"
+    ],
+    "properties": {
+     "slug": {
+      "type": "string"
+     },
+     "number": {
+      "type": [
+       "string",
+       "integer"
+      ]
+     },
+     "title": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string"
+     },
+     "minutes": {
+      "type": "number"
+     }
+    }
+   }
+  }
+ }
+}

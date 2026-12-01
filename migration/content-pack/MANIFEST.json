@@ -1,0 +1,1331 @@
+{
+ "name": "study-hub-content-pack",
+ "version": "1.0.0",
+ "generated": "2026-12-01",
+ "purpose": "Phase P2 content pipeline of the Next.js recreation plan (nextjs-recreation-plan.docx / nextjs-task-list.xlsx)",
+ "provenance": {
+  "staticProduction": "gghsff07-sudo/new-web-lib @ 62adc50 (245 pages, parity bar)",
+  "originalNextRepo": "gghsff07-sudo/notes (Next.js 16 + TS + Tailwind 4 + shadcn/ui scaffold)",
+  "contentSources": "reference/extracted: library.json, web_quizzes.json, net_quiz.json, ca_data.json, pdfs.json, webrender/*.html",
+  "assemblyLogic": "scripts/site/build.py + pages2.py (imported and reused verbatim for this extraction)"
+ },
+ "counts": {
+  "books": 7,
+  "chapters": 86,
+  "quizBanks": 115,
+  "flashDecks": 18,
+  "flashCards": 198,
+  "players": 21,
+  "archivePages": 7,
+  "pdfs": 7
+ },
+ "chapterBlockCensus": {
+  "heading": 738,
+  "paragraph": 640,
+  "callout": 210,
+  "table": 159,
+  "example": 141,
+  "htmlFigure": 107,
+  "code": 92,
+  "list": 88,
+  "quiz": 77,
+  "figure": 38,
+  "accordion": 33,
+  "viz": 22,
+  "flashcards": 18,
+  "econChart": 17,
+  "ascii": 8,
+  "treeDiagram": 4
+ },
+ "quizTotals": {
+  "bankQuestions": 2440,
+  "networkingOpenQuestions": 115
+ },
+ "bookCounts": [
+  {
+   "slug": "dsa",
+   "code": "ICT2113",
+   "chapters": 15,
+   "quizBanks": 0
+  },
+  {
+   "slug": "oop",
+   "code": "ICT2122",
+   "chapters": 13,
+   "quizBanks": 0
+  },
+  {
+   "slug": "ood",
+   "code": "ICT2152",
+   "chapters": 10,
+   "quizBanks": 0
+  },
+  {
+   "slug": "mis",
+   "code": "ICT2162",
+   "chapters": 12,
+   "quizBanks": 0
+  },
+  {
+   "slug": "econ",
+   "code": "TCS2112",
+   "chapters": 10,
+   "quizBanks": 0
+  },
+  {
+   "slug": "maths",
+   "code": "TMS1113",
+   "chapters": 15,
+   "quizBanks": 0
+  },
+  {
+   "slug": "ebiz",
+   "code": "ICT2142",
+   "chapters": 11,
+   "quizBanks": 0
+  }
+ ],
+ "validation": [
+  {
+   "check": "books",
+   "expected": 7,
+   "actual": 7,
+   "pass": true
+  },
+  {
+   "check": "chapters",
+   "expected": 86,
+   "actual": 86,
+   "pass": true
+  },
+  {
+   "check": "quizBanks",
+   "expected": 115,
+   "actual": 115,
+   "pass": true
+  },
+  {
+   "check": "flashDecks",
+   "expected": 18,
+   "actual": 18,
+   "pass": true
+  },
+  {
+   "check": "flashCards",
+   "expected": 198,
+   "actual": 198,
+   "pass": true
+  },
+  {
+   "check": "players",
+   "expected": 21,
+   "actual": 21,
+   "pass": true
+  },
+  {
+   "check": "archivePages",
+   "expected": 7,
+   "actual": 7,
+   "pass": true
+  },
+  {
+   "check": "pdfs",
+   "expected": 7,
+   "actual": 7,
+   "pass": true
+  }
+ ],
+ "censusRecheckPass": true,
+ "howToUse": [
+  "Copy content/ into the Next.js repo as src/content/ (plan tasks P2-01..P2-09).",
+  "Turn schemas/*.json into TypeScript types + zod validators (P2-01/P2-02).",
+  "design/tokens.json feeds the Tailwind 4 @theme port (P1-01).",
+  "assets/fonts + assets/favicon* are the self-hosted brand assets (P0-04/P0-07).",
+  "Player algorithms are NOT in this pack: port new-web-lib/assets/js/{viz,steps,tree,econ}.js as React components (phase P9)."
+ ],
+ "fileCount": 236,
+ "totalBytes": 7099992,
+ "files": [
+  {
+   "path": "README.md",
+   "bytes": 2300,
+   "md5": "b5a3894c6ba38c0d7e8975bb0fcf352e"
+  },
+  {
+   "path": "design/tokens.json",
+   "bytes": 9418,
+   "md5": "72a4cdf4759f0573b7a558a6ced92df1"
+  },
+  {
+   "path": "assets/fonts/JetBrainsMono.woff2",
+   "bytes": 43992,
+   "md5": "5fee43e15eabaec106fffc07a3ff8b5d"
+  },
+  {
+   "path": "assets/fonts/Poppins-Bold.woff2",
+   "bytes": 8668,
+   "md5": "da67c389b41b5a5ad35b93aed36f8273"
+  },
+  {
+   "path": "assets/fonts/Poppins-Italic.woff2",
+   "bytes": 9648,
+   "md5": "c4e4c719ac86231af0ef009c39bbb9e6"
+  },
+  {
+   "path": "assets/fonts/Poppins-Medium.woff2",
+   "bytes": 8620,
+   "md5": "7bfcd2ad5d70b41d505e179cbeac899a"
+  },
+  {
+   "path": "assets/fonts/Poppins-Regular.woff2",
+   "bytes": 8796,
+   "md5": "105e37ae00bc4b3b525468f6bf2a2417"
+  },
+  {
+   "path": "assets/fonts/Poppins-SemiBold.woff2",
+   "bytes": 8916,
+   "md5": "e5cdeee4c853c03d31c95d6f93032dc9"
+  },
+  {
+   "path": "schemas/archive-page.schema.json",
+   "bytes": 270,
+   "md5": "9c7aa4115af1e6e6ad08dd77fc8a55c2"
+  },
+  {
+   "path": "schemas/book.schema.json",
+   "bytes": 749,
+   "md5": "9859d973e9fab852ba8aa474d790242b"
+  },
+  {
+   "path": "schemas/chapter.schema.json",
+   "bytes": 579,
+   "md5": "6215189e531270b80f8debbb4c5f2cac"
+  },
+  {
+   "path": "schemas/flashcards.schema.json",
+   "bytes": 454,
+   "md5": "3d5513cd44bea656d4688943f32afe37"
+  },
+  {
+   "path": "schemas/players.schema.json",
+   "bytes": 253,
+   "md5": "e08d8afe2fe6b04480e4ddd65d609203"
+  },
+  {
+   "path": "schemas/quiz-bank.schema.json",
+   "bytes": 798,
+   "md5": "581a13fec3c8b603d0913a658ecf2fa9"
+  },
+  {
+   "path": "content/archive/architecture-guide.json",
+   "bytes": 4044,
+   "md5": "aa4a6f93e54c8180840496dc050f5819"
+  },
+  {
+   "path": "content/archive/architecture.json",
+   "bytes": 71338,
+   "md5": "ed635ed03eab69b3a1e762dc297d0341"
+  },
+  {
+   "path": "content/archive/ict1161.json",
+   "bytes": 106878,
+   "md5": "da849d6f30c73778307c460bf7f766bc"
+  },
+  {
+   "path": "content/archive/information-systems.json",
+   "bytes": 106393,
+   "md5": "53b36180962a1d91019526e55a2a30a3"
+  },
+  {
+   "path": "content/archive/manifest.json",
+   "bytes": 752,
+   "md5": "2c746b57ac48b37e2d43bcea779100c9"
+  },
+  {
+   "path": "content/archive/memory.json",
+   "bytes": 17725,
+   "md5": "31b7d933357612cc7c193123fb22e610"
+  },
+  {
+   "path": "content/archive/networking.json",
+   "bytes": 151499,
+   "md5": "35662367c8c5f54c015e5db48db1c358"
+  },
+  {
+   "path": "content/archive/packet-tracer.json",
+   "bytes": 31294,
+   "md5": "976a749c94cbf169a866d405df0fb9e8"
+  },
+  {
+   "path": "content/quiz/manifest.json",
+   "bytes": 19573,
+   "md5": "6f8488d2e10edd4349ffcc56b532f70d"
+  },
+  {
+   "path": "content/quiz/nb-dsa-02-introduction-to-dsa.json",
+   "bytes": 2750,
+   "md5": "902e5cab2b12db14140dff7655b38079"
+  },
+  {
+   "path": "content/quiz/nb-dsa-03-algorithms-and-complexity.json",
+   "bytes": 2802,
+   "md5": "b6455fb9870358152bc8a40382db240e"
+  },
+  {
+   "path": "content/quiz/nb-dsa-04-stacks.json",
+   "bytes": 3026,
+   "md5": "48c42192c75ebf88140afc848ee1e6ff"
+  },
+  {
+   "path": "content/quiz/nb-dsa-05-queues.json",
+   "bytes": 4505,
+   "md5": "06c235a168af37a8c451f7ed06d96ab6"
+  },
+  {
+   "path": "content/quiz/nb-dsa-06-linked-lists.json",
+   "bytes": 3102,
+   "md5": "bd42b3840107430e4b9907cb454cbc30"
+  },
+  {
+   "path": "content/quiz/nb-dsa-07-trees-and-binary-trees.json",
+   "bytes": 2425,
+   "md5": "6db133622e14c813b3a76476579382fa"
+  },
+  {
+   "path": "content/quiz/nb-dsa-08-tree-traversals.json",
+   "bytes": 2788,
+   "md5": "93928277daf029cb3eb5962ddad849d4"
+  },
+  {
+   "path": "content/quiz/nb-dsa-09-binary-search-trees.json",
+   "bytes": 4585,
+   "md5": "492961c11b5f1b214d9f2dfef05968b6"
+  },
+  {
+   "path": "content/quiz/nb-dsa-10-avl-trees-and-balanced-trees.json",
+   "bytes": 7578,
+   "md5": "2ee546f22d91c753e18ac0721ecc13d9"
+  },
+  {
+   "path": "content/quiz/nb-dsa-11-heaps-and-heap-sort.json",
+   "bytes": 2948,
+   "md5": "82dd3448cc86bfe767363d037dcf61a8"
+  },
+  {
+   "path": "content/quiz/nb-dsa-12-sorting-algorithms.json",
+   "bytes": 3048,
+   "md5": "957517224847c91a0f5cbb364152ec65"
+  },
+  {
+   "path": "content/quiz/nb-dsa-13-hashing.json",
+   "bytes": 2967,
+   "md5": "ac439c6e9803025851ca21e20a4b98a2"
+  },
+  {
+   "path": "content/quiz/nb-dsa-15-final-practice-exam.json",
+   "bytes": 7054,
+   "md5": "15c70a15768f055c2030ac7d4424ac17"
+  },
+  {
+   "path": "content/quiz/nb-ebiz-01-introduction-to-e-business.json",
+   "bytes": 4239,
+   "md5": "0c98f428c2ebd9f193088b3ec8c9a20d"
+  },
+  {
+   "path": "content/quiz/nb-ebiz-02-ebusiness-models-and-digital-value.json",
+   "bytes": 4881,
+   "md5": "99221a53cfa1214c24b7a74834025549"
+  },
+  {
+   "path": "content/quiz/nb-ebiz-03-ecommerce-infrastructure-and-technologies.json",
+   "bytes": 4743,
+   "md5": "ec9858b6745ba9fd31c72003b1914cfe"
+  },
+  {
+   "path": "content/quiz/nb-ebiz-04-designing-and-developing-ecommerce-websites.json",
+   "bytes": 4517,
+   "md5": "00e80d5fe4cf88793a20efeb22f9ea86"
+  },
+  {
+   "path": "content/quiz/nb-ebiz-05-ecommerce-platforms-and-tools.json",
+   "bytes": 4563,
+   "md5": "e6be7e3925951e51700449fcb4a5bc8c"
+  },
+  {
+   "path": "content/quiz/nb-ebiz-06-digital-marketing-for-ebusiness.json",
+   "bytes": 4741,
+   "md5": "17f8ea634659352ef812c6d2d6444545"
+  },
+  {
+   "path": "content/quiz/nb-ebiz-07-logistics-fulfilment-and-supply-chain.json",
+   "bytes": 4479,
+   "md5": "5633ef9eae6af54a143ee533e1d7c011"
+  },
+  {
+   "path": "content/quiz/nb-ebiz-08-ebusiness-security-and-legal-aspects.json",
+   "bytes": 4778,
+   "md5": "c64d74b8c477150cb9ee6e857de7912c"
+  },
+  {
+   "path": "content/quiz/nb-ebiz-09-emerging-trends-in-ebusiness.json",
+   "bytes": 4778,
+   "md5": "2a3bce945c2451c93a4b9eda2f56a784"
+  },
+  {
+   "path": "content/quiz/nb-ebiz-11-final-practice-exam.json",
+   "bytes": 9408,
+   "md5": "a74c12d0cc4c6594cb618da13f028794"
+  },
+  {
+   "path": "content/quiz/nb-econ-01-introduction-to-business-economics.json",
+   "bytes": 3296,
+   "md5": "deb394098a0c1a722813231c4ec270f4"
+  },
+  {
+   "path": "content/quiz/nb-econ-02-production-possibility-curve-ppc.json",
+   "bytes": 2777,
+   "md5": "b2d4147813f8efd972f054a2e7c21543"
+  },
+  {
+   "path": "content/quiz/nb-econ-03-demand-supply-and-market-equilibrium.json",
+   "bytes": 3091,
+   "md5": "f0ba85ac6ab8d4baa783d7e25d4853ca"
+  },
+  {
+   "path": "content/quiz/nb-econ-04-government-intervention-in-markets.json",
+   "bytes": 2893,
+   "md5": "aed5a144b5c782c25140d14f01314478"
+  },
+  {
+   "path": "content/quiz/nb-econ-05-theory-of-production-and-cost.json",
+   "bytes": 2868,
+   "md5": "d92b78820154481c928658a92d41b20b"
+  },
+  {
+   "path": "content/quiz/nb-econ-06-consumer-behaviour-and-utility-maximization.json",
+   "bytes": 3337,
+   "md5": "8408ac7753c2bf2674f26946a81ffdcd"
+  },
+  {
+   "path": "content/quiz/nb-econ-07-basics-of-macroeconomics.json",
+   "bytes": 2993,
+   "md5": "f92fecf319c0e72bc6df2308386cdec3"
+  },
+  {
+   "path": "content/quiz/nb-econ-08-international-trade.json",
+   "bytes": 2448,
+   "md5": "65afb339832d7eeae18bbf01f799c8af"
+  },
+  {
+   "path": "content/quiz/nb-econ-10-final-practice-exam.json",
+   "bytes": 5177,
+   "md5": "8251b495ffb04ff6b43259cf10fec569"
+  },
+  {
+   "path": "content/quiz/nb-maths-01-numbers.json",
+   "bytes": 2056,
+   "md5": "fa772b051e2cdc3e3ea88e720b6004ab"
+  },
+  {
+   "path": "content/quiz/nb-maths-02-algebra-calculations-and-equations.json",
+   "bytes": 2145,
+   "md5": "a5fe591989abc7256926b0e1cc52c916"
+  },
+  {
+   "path": "content/quiz/nb-maths-03-set-theory.json",
+   "bytes": 2538,
+   "md5": "c0dab650f453f458cfed687b84696652"
+  },
+  {
+   "path": "content/quiz/nb-maths-04-indices-and-logarithms.json",
+   "bytes": 2201,
+   "md5": "88027f1526aba6ea2b1613430c829b30"
+  },
+  {
+   "path": "content/quiz/nb-maths-05-introduction-to-functions.json",
+   "bytes": 2647,
+   "md5": "66e58aa174c78803e6759855562c8f0f"
+  },
+  {
+   "path": "content/quiz/nb-maths-06-graphs-of-straight-lines.json",
+   "bytes": 2344,
+   "md5": "98e330b7d7b0570b26da4b77278a9ac8"
+  },
+  {
+   "path": "content/quiz/nb-maths-07-quadratic-expressions-and-equations.json",
+   "bytes": 2288,
+   "md5": "919f95896e615837cdd851702c5c77b6"
+  },
+  {
+   "path": "content/quiz/nb-maths-08-quadratic-graphs.json",
+   "bytes": 2167,
+   "md5": "de3024b1a4d54c2fb7aedcf46f82673a"
+  },
+  {
+   "path": "content/quiz/nb-maths-09-systems-of-linear-equations.json",
+   "bytes": 2225,
+   "md5": "71751cc04535da5c386ca37f39b1a915"
+  },
+  {
+   "path": "content/quiz/nb-maths-10-introduction-to-matrix-algebra.json",
+   "bytes": 2707,
+   "md5": "09539b72631d5c0a6e29a49776d9d46b"
+  },
+  {
+   "path": "content/quiz/nb-maths-11-inverse-of-a-matrix.json",
+   "bytes": 2019,
+   "md5": "860465f3b05b12b9c38b15b83341f1dd"
+  },
+  {
+   "path": "content/quiz/nb-maths-12-trigonometry.json",
+   "bytes": 2216,
+   "md5": "9b4aeadf3446e1e38df7e858373b2d5b"
+  },
+  {
+   "path": "content/quiz/nb-maths-13-vectors.json",
+   "bytes": 1818,
+   "md5": "d971e5c6a762f508a07e664be57fbbfa"
+  },
+  {
+   "path": "content/quiz/nb-maths-15-final-practice-exam.json",
+   "bytes": 4893,
+   "md5": "577476b0907f69ac819aac9a5f29d381"
+  },
+  {
+   "path": "content/quiz/nb-mis-01-information-systems-in-global-business-today.json",
+   "bytes": 4613,
+   "md5": "38037012dc900741034c233a994fea6f"
+  },
+  {
+   "path": "content/quiz/nb-mis-02-global-e-business-types-of-information-systems.json",
+   "bytes": 5598,
+   "md5": "e6afe6dd009bc2d6ae0fa76598233a08"
+  },
+  {
+   "path": "content/quiz/nb-mis-03-using-is-to-achieve-competitive-advantage.json",
+   "bytes": 5571,
+   "md5": "5c2464b974d3e51ee0823c10591d7cdf"
+  },
+  {
+   "path": "content/quiz/nb-mis-04-ethical-and-social-issues-in-information-systems.json",
+   "bytes": 4457,
+   "md5": "91baab1795d17028860d7f8f4c523019"
+  },
+  {
+   "path": "content/quiz/nb-mis-05-operational-excellence-i-enterprise-systems-and-supply-chain-management.json",
+   "bytes": 4831,
+   "md5": "a937ffc51c8d3e086b7117e324c77e6b"
+  },
+  {
+   "path": "content/quiz/nb-mis-06-operational-excellence-ii-crm-and-next-generation-enterprise-applications.json",
+   "bytes": 5159,
+   "md5": "2d459a6f83ff2024a59b20e246f78a70"
+  },
+  {
+   "path": "content/quiz/nb-mis-07-managing-knowledge-and-artificial-intelligence.json",
+   "bytes": 5058,
+   "md5": "f661959aea69d7fff17d719c326034bc"
+  },
+  {
+   "path": "content/quiz/nb-mis-08-enhancing-decision-making.json",
+   "bytes": 5027,
+   "md5": "e8888ad7a4731e654d2f23439ae70b0f"
+  },
+  {
+   "path": "content/quiz/nb-mis-09-securing-information-systems.json",
+   "bytes": 6676,
+   "md5": "40906377763f6239497c89960aa0e37a"
+  },
+  {
+   "path": "content/quiz/nb-mis-12-final-practice-exam.json",
+   "bytes": 8931,
+   "md5": "b0e7f62015a99cb460edb09eabceb76a"
+  },
+  {
+   "path": "content/quiz/nb-ood-01-ooad-basic-concepts.json",
+   "bytes": 4514,
+   "md5": "b476f1c503bf7830f517d289235097a2"
+  },
+  {
+   "path": "content/quiz/nb-ood-02-object-oriented-languages.json",
+   "bytes": 3278,
+   "md5": "b15237cbe8062170da930abdf724ad14"
+  },
+  {
+   "path": "content/quiz/nb-ood-03-modelling-concepts-and-uml.json",
+   "bytes": 3034,
+   "md5": "28d0e8e932f9d97bdca71fb4975a4346"
+  },
+  {
+   "path": "content/quiz/nb-ood-04-use-case-modeling.json",
+   "bytes": 3851,
+   "md5": "9a2287690470f4dc9300bb1acf04de6b"
+  },
+  {
+   "path": "content/quiz/nb-ood-05-use-case-diagrams.json",
+   "bytes": 3848,
+   "md5": "a31404a3676b3c6d962ef0133a9f4b17"
+  },
+  {
+   "path": "content/quiz/nb-ood-06-activity-diagrams.json",
+   "bytes": 3496,
+   "md5": "938d4e088bbd7d3bd3771041489aebfc"
+  },
+  {
+   "path": "content/quiz/nb-ood-07-class-diagrams.json",
+   "bytes": 4061,
+   "md5": "b252d417ad2a02736131b811bf2f9006"
+  },
+  {
+   "path": "content/quiz/nb-ood-08-interaction-diagrams-sequence-and-communication.json",
+   "bytes": 3904,
+   "md5": "bd2e63b07798db87160bffefb5940d6e"
+  },
+  {
+   "path": "content/quiz/nb-ood-10-final-practice-exam.json",
+   "bytes": 8774,
+   "md5": "e16bf71040d805d30c114ff8c925972d"
+  },
+  {
+   "path": "content/quiz/nb-oop-01-introduction-to-oop.json",
+   "bytes": 4361,
+   "md5": "3010d5dc4c925f6dae77a0176ad803d4"
+  },
+  {
+   "path": "content/quiz/nb-oop-02-classes-and-objects.json",
+   "bytes": 4662,
+   "md5": "aee15678d9328cdd53c0c9a06b6340ff"
+  },
+  {
+   "path": "content/quiz/nb-oop-03-this-static-and-memory.json",
+   "bytes": 4933,
+   "md5": "f30eae2c54629dd74691bb28af12e05a"
+  },
+  {
+   "path": "content/quiz/nb-oop-04-inheritance.json",
+   "bytes": 4474,
+   "md5": "37e64c21a90548199e1341ec1f99e399"
+  },
+  {
+   "path": "content/quiz/nb-oop-05-polymorphism.json",
+   "bytes": 4096,
+   "md5": "7f0b73cc8c281c0553b08daa1f951b8e"
+  },
+  {
+   "path": "content/quiz/nb-oop-06-abstraction.json",
+   "bytes": 3548,
+   "md5": "619c4f98f14548aa66a916508c8e990f"
+  },
+  {
+   "path": "content/quiz/nb-oop-07-encapsulation.json",
+   "bytes": 3975,
+   "md5": "2bffa19d8ddbcbb7b71e37f20ed76460"
+  },
+  {
+   "path": "content/quiz/nb-oop-08-interfaces.json",
+   "bytes": 4527,
+   "md5": "d40c019ec2ec1bf2839bac1e1fbd342e"
+  },
+  {
+   "path": "content/quiz/nb-oop-09-exception-handling.json",
+   "bytes": 4554,
+   "md5": "a05065404ac434cab16d55d153053c32"
+  },
+  {
+   "path": "content/quiz/nb-oop-10-file-handling.json",
+   "bytes": 4072,
+   "md5": "ef52f6766df1293c7690c6370ada8317"
+  },
+  {
+   "path": "content/quiz/nb-oop-11-database-connectivity-jdbc.json",
+   "bytes": 5054,
+   "md5": "f8f964d6e1a1c896ad9ca33cc5fe2630"
+  },
+  {
+   "path": "content/quiz/nb-oop-13-final-practice-exam.json",
+   "bytes": 10092,
+   "md5": "b77e5af409a9ea5aaf2e11128cefde89"
+  },
+  {
+   "path": "content/quiz/networking-qbank.json",
+   "bytes": 344898,
+   "md5": "551910803b31bad33d00775fefdf3cc0"
+  },
+  {
+   "path": "content/quiz/wb-2-50.json",
+   "bytes": 14078,
+   "md5": "5d5f7e834d1e364b7c5a284b3b230e28"
+  },
+  {
+   "path": "content/quiz/wb-3-50.json",
+   "bytes": 10591,
+   "md5": "ea863463de812de93817313adc419851"
+  },
+  {
+   "path": "content/quiz/wb-4-35.json",
+   "bytes": 8653,
+   "md5": "96c582fe5f8f2f6b5a295d92085972b0"
+  },
+  {
+   "path": "content/quiz/wb-4-50.json",
+   "bytes": 22284,
+   "md5": "fec72b97767e09b5e7a50f77e00d894f"
+  },
+  {
+   "path": "content/quiz/wb-5-35.json",
+   "bytes": 10682,
+   "md5": "e008dce8df4df5164e8db074beb39f69"
+  },
+  {
+   "path": "content/quiz/wb-5-80.json",
+   "bytes": 20064,
+   "md5": "016506ee804be89eb31426685aa64ffd"
+  },
+  {
+   "path": "content/quiz/wb-6-35.json",
+   "bytes": 10545,
+   "md5": "5e550336993e80fce2d0990964266cae"
+  },
+  {
+   "path": "content/quiz/wb-advanced-animation-image-processing-50.json",
+   "bytes": 11451,
+   "md5": "2a0585e07a5e054ba1eb293a00c82ce4"
+  },
+  {
+   "path": "content/quiz/wb-advanced-memory-systems-40.json",
+   "bytes": 22243,
+   "md5": "3112396c5b7f225c0101766d64238f38"
+  },
+  {
+   "path": "content/quiz/wb-animation-basics-50.json",
+   "bytes": 11650,
+   "md5": "ef1787ae3bd22c1511372be1bc64dc80"
+  },
+  {
+   "path": "content/quiz/wb-c-programming-comprehensive-50.json",
+   "bytes": 12473,
+   "md5": "e8d1bea005ce7593624a9c2007b498dd"
+  },
+  {
+   "path": "content/quiz/wb-computer-architecture-50.json",
+   "bytes": 11117,
+   "md5": "b625d30440db737ec037904705d6e224"
+  },
+  {
+   "path": "content/quiz/wb-computer-architecture-advanced-50.json",
+   "bytes": 11290,
+   "md5": "252bc649b1b18f0f880a895249081f49"
+  },
+  {
+   "path": "content/quiz/wb-computer-networks-physical-40.json",
+   "bytes": 9885,
+   "md5": "c560d73d97d3015571c5252f1dc47621"
+  },
+  {
+   "path": "content/quiz/wb-digital-images-fundamentals-50.json",
+   "bytes": 11533,
+   "md5": "75273bd26801bddb47efdb5954505177"
+  },
+  {
+   "path": "content/quiz/wb-dsa-q1-50.json",
+   "bytes": 24020,
+   "md5": "14e7d2bb8bf047ce51c526a0f2f8335a"
+  },
+  {
+   "path": "content/quiz/wb-ebs4-50.json",
+   "bytes": 16693,
+   "md5": "de6daf49ce592a656ef61f43df3f1b73"
+  },
+  {
+   "path": "content/quiz/wb-ebs6-50.json",
+   "bytes": 15721,
+   "md5": "f4a0c87958ecd4d8bce6f1aaadbcc21e"
+  },
+  {
+   "path": "content/quiz/wb-ebs7-30.json",
+   "bytes": 12363,
+   "md5": "cd7d9404f1de421ea34fcf11a24fb4d7"
+  },
+  {
+   "path": "content/quiz/wb-ebs8-30.json",
+   "bytes": 11456,
+   "md5": "66b689d47f2e2c6e1a8b49c779d4274a"
+  },
+  {
+   "path": "content/quiz/wb-ebs9-30.json",
+   "bytes": 10642,
+   "md5": "88862ea1ce7e7c332896ae22ee096b99"
+  },
+  {
+   "path": "content/quiz/wb-external-memory-tech-64.json",
+   "bytes": 19878,
+   "md5": "226fd26f881ca60b684689d52b6caa26"
+  },
+  {
+   "path": "content/quiz/wb-ict1152-lec01-50.json",
+   "bytes": 24765,
+   "md5": "414d01e614e6f95ba63ce7fdf59fbe2b"
+  },
+  {
+   "path": "content/quiz/wb-ict1152-lec02-51.json",
+   "bytes": 24769,
+   "md5": "581ba04ccaeaa56e01cccd1d8a7448ad"
+  },
+  {
+   "path": "content/quiz/wb-internal-memory-tech-50.json",
+   "bytes": 15237,
+   "md5": "cbecd82f4ed75bb96db9dc3d761d8585"
+  },
+  {
+   "path": "content/quiz/wb-mcommerce-enterprise-50.json",
+   "bytes": 13055,
+   "md5": "ab64b5443240538af753359167a67539"
+  },
+  {
+   "path": "content/quiz/wb-mis1-51.json",
+   "bytes": 16012,
+   "md5": "4a83cb3736574e7d3ebe6d7e7203a3f2"
+  },
+  {
+   "path": "content/quiz/wb-mis2-40.json",
+   "bytes": 11664,
+   "md5": "1f806900893ba3959d67a8f16cfebc51"
+  },
+  {
+   "path": "content/quiz/wb-mis3-40.json",
+   "bytes": 12954,
+   "md5": "3ba4b921d71273925d21594212fe7438"
+  },
+  {
+   "path": "content/quiz/wb-n3-40.json",
+   "bytes": 9817,
+   "md5": "bba2046699facd8bf2d61e82156b09c9"
+  },
+  {
+   "path": "content/quiz/wb-n4-82.json",
+   "bytes": 18952,
+   "md5": "033454743c5c5517f6e802b30b996c5e"
+  },
+  {
+   "path": "content/quiz/wb-n6-50.json",
+   "bytes": 11491,
+   "md5": "bef77a5aae43c0d1e86594a88f0c91a9"
+  },
+  {
+   "path": "content/quiz/wb-n7-50.json",
+   "bytes": 11375,
+   "md5": "406189a1f779e7e8f2d6e13173994571"
+  },
+  {
+   "path": "content/quiz/wb-network-devices-20.json",
+   "bytes": 4635,
+   "md5": "100f81cab1c22fe33ce042596d719bac"
+  },
+  {
+   "path": "content/quiz/wb-oop1-51.json",
+   "bytes": 16561,
+   "md5": "bae550a6ded623a28ca07e05ccee7aec"
+  },
+  {
+   "path": "content/quiz/wb-oop2-46.json",
+   "bytes": 14283,
+   "md5": "738f1a0a5b0235354ab9bc763586a637"
+  },
+  {
+   "path": "content/quiz/wb-oop2b-40.json",
+   "bytes": 13348,
+   "md5": "4dd56e103be6bbe2c8137f54355a5869"
+  },
+  {
+   "path": "content/quiz/wb-transport-protocols-20.json",
+   "bytes": 4289,
+   "md5": "b7f5b6e3c15c6f5483f3f979408eee5c"
+  },
+  {
+   "path": "content/players/registry.json",
+   "bytes": 2160,
+   "md5": "8499a1852748be6401ebbb7977d526c7"
+  },
+  {
+   "path": "content/books/manifest.json",
+   "bytes": 17687,
+   "md5": "cfb0a798203ae021a3537afa6021af3e"
+  },
+  {
+   "path": "content/books/ebiz/01-introduction-to-e-business.json",
+   "bytes": 20259,
+   "md5": "18ea780584637ed439f39bd22fa98d65"
+  },
+  {
+   "path": "content/books/ebiz/02-ebusiness-models-and-digital-value.json",
+   "bytes": 20119,
+   "md5": "0b053eda868c321c4e7ae5e6c085a8d7"
+  },
+  {
+   "path": "content/books/ebiz/03-ecommerce-infrastructure-and-technologies.json",
+   "bytes": 27656,
+   "md5": "f470a3a54143520ebd0c39bc885177cd"
+  },
+  {
+   "path": "content/books/ebiz/04-designing-and-developing-ecommerce-websites.json",
+   "bytes": 21784,
+   "md5": "adf7f5ca647ce2a7b7068dc02378abcd"
+  },
+  {
+   "path": "content/books/ebiz/05-ecommerce-platforms-and-tools.json",
+   "bytes": 17070,
+   "md5": "34f589620d07623c171cfd491222ccba"
+  },
+  {
+   "path": "content/books/ebiz/06-digital-marketing-for-ebusiness.json",
+   "bytes": 22968,
+   "md5": "958e2b973cabc1ab35c985a4433bcbda"
+  },
+  {
+   "path": "content/books/ebiz/07-logistics-fulfilment-and-supply-chain.json",
+   "bytes": 23812,
+   "md5": "8cc52b6feae5c85541cd9310b37cce48"
+  },
+  {
+   "path": "content/books/ebiz/08-ebusiness-security-and-legal-aspects.json",
+   "bytes": 25593,
+   "md5": "ee5d1d8f002448dd791f89ad6c8935a6"
+  },
+  {
+   "path": "content/books/ebiz/09-emerging-trends-in-ebusiness.json",
+   "bytes": 20270,
+   "md5": "e4dc2461b744abbcbb431320224b94f3"
+  },
+  {
+   "path": "content/books/ebiz/10-master-cheat-sheet.json",
+   "bytes": 10509,
+   "md5": "5cb3f3fb9041022baf56db8814f304d7"
+  },
+  {
+   "path": "content/books/ebiz/11-final-practice-exam.json",
+   "bytes": 10669,
+   "md5": "93c9cbc4fe2ad7fc2f063bc48b7a2661"
+  },
+  {
+   "path": "content/books/dsa/01-introduction.json",
+   "bytes": 4449,
+   "md5": "99697611ca6fdb8c00cdbefa5e0bf2c9"
+  },
+  {
+   "path": "content/books/dsa/02-introduction-to-dsa.json",
+   "bytes": 12647,
+   "md5": "7102220ee0fd14f4220c08ba10ddc92b"
+  },
+  {
+   "path": "content/books/dsa/03-algorithms-and-complexity.json",
+   "bytes": 11183,
+   "md5": "7493aed956f8a08887a6ce1eac6fcd6d"
+  },
+  {
+   "path": "content/books/dsa/04-stacks.json",
+   "bytes": 14439,
+   "md5": "e4aaf4985f0078d4cfc0186cd88c1cfc"
+  },
+  {
+   "path": "content/books/dsa/05-queues.json",
+   "bytes": 23712,
+   "md5": "cdd5ff013e7e2ed268303f58e246ba37"
+  },
+  {
+   "path": "content/books/dsa/06-linked-lists.json",
+   "bytes": 20177,
+   "md5": "0d98f8e557784d49e4fbcf991d4ae083"
+  },
+  {
+   "path": "content/books/dsa/07-trees-and-binary-trees.json",
+   "bytes": 28795,
+   "md5": "2051df71c5281c7d2d23ea08be4a4136"
+  },
+  {
+   "path": "content/books/dsa/08-tree-traversals.json",
+   "bytes": 44099,
+   "md5": "7e277cb23099ba2686a61ce8ca9d3eb2"
+  },
+  {
+   "path": "content/books/dsa/09-binary-search-trees.json",
+   "bytes": 30135,
+   "md5": "4306dc239ea05210b464b05f2a48807c"
+  },
+  {
+   "path": "content/books/dsa/10-avl-trees-and-balanced-trees.json",
+   "bytes": 48051,
+   "md5": "5f0dc900db478e8796d621855e4af5eb"
+  },
+  {
+   "path": "content/books/dsa/11-heaps-and-heap-sort.json",
+   "bytes": 14843,
+   "md5": "bb09daf68be7a0e7696de2a0afa7c532"
+  },
+  {
+   "path": "content/books/dsa/12-sorting-algorithms.json",
+   "bytes": 13872,
+   "md5": "8b69c1d459873c99bafbffb6c6803d00"
+  },
+  {
+   "path": "content/books/dsa/13-hashing.json",
+   "bytes": 10119,
+   "md5": "e19132a77549b2f255dc9b927caf38fc"
+  },
+  {
+   "path": "content/books/dsa/14-master-cheat-sheet.json",
+   "bytes": 7495,
+   "md5": "ec7e814c66ae7300133f5931268bded7"
+  },
+  {
+   "path": "content/books/dsa/15-final-practice-exam.json",
+   "bytes": 8266,
+   "md5": "d62d58f87665e4b49eb5d9ec292a18a0"
+  },
+  {
+   "path": "content/books/econ/01-introduction-to-business-economics.json",
+   "bytes": 20994,
+   "md5": "a8256e49460867571a0b313aa8f65bcb"
+  },
+  {
+   "path": "content/books/econ/02-production-possibility-curve-ppc.json",
+   "bytes": 26256,
+   "md5": "f4c9980a365c08892d280e1d3f367a73"
+  },
+  {
+   "path": "content/books/econ/03-demand-supply-and-market-equilibrium.json",
+   "bytes": 29419,
+   "md5": "58d8c92b2480a4944012eb9dd889f7f2"
+  },
+  {
+   "path": "content/books/econ/04-government-intervention-in-markets.json",
+   "bytes": 55261,
+   "md5": "b90dbc8ce46d0af89492bb8af009fed1"
+  },
+  {
+   "path": "content/books/econ/05-theory-of-production-and-cost.json",
+   "bytes": 76244,
+   "md5": "28b4f4269c124835a0af5bb654b8ccb5"
+  },
+  {
+   "path": "content/books/econ/06-consumer-behaviour-and-utility-maximization.json",
+   "bytes": 26627,
+   "md5": "a9c39c562455dcf23f6e1359c337df9a"
+  },
+  {
+   "path": "content/books/econ/07-basics-of-macroeconomics.json",
+   "bytes": 27114,
+   "md5": "6d1b556d7411ee9acc65dfff9c10863f"
+  },
+  {
+   "path": "content/books/econ/08-international-trade.json",
+   "bytes": 8603,
+   "md5": "e91a7cc5ed27cfdf7cbcb5f7686f3851"
+  },
+  {
+   "path": "content/books/econ/09-master-formula-and-key-facts-sheet.json",
+   "bytes": 5781,
+   "md5": "0c7ba003d91df3d4cd937a113243e349"
+  },
+  {
+   "path": "content/books/econ/10-final-practice-exam.json",
+   "bytes": 5967,
+   "md5": "2791c7a0a4958e716d4cfaaa365db165"
+  },
+  {
+   "path": "content/books/ood/01-ooad-basic-concepts.json",
+   "bytes": 39610,
+   "md5": "e9e78ab38bb535fd493ba29ef5fe0fb3"
+  },
+  {
+   "path": "content/books/ood/02-object-oriented-languages.json",
+   "bytes": 12384,
+   "md5": "903b83de00689804833f89772a6e5a1e"
+  },
+  {
+   "path": "content/books/ood/03-modelling-concepts-and-uml.json",
+   "bytes": 18467,
+   "md5": "2773b2f85cfee3a5244d080b85943394"
+  },
+  {
+   "path": "content/books/ood/04-use-case-modeling.json",
+   "bytes": 29627,
+   "md5": "f92ad1ccd2c0b575e78582fc08b00b5d"
+  },
+  {
+   "path": "content/books/ood/05-use-case-diagrams.json",
+   "bytes": 24651,
+   "md5": "6a1a1c3de141cff0c1db4bf8c0c2f1d2"
+  },
+  {
+   "path": "content/books/ood/06-activity-diagrams.json",
+   "bytes": 30084,
+   "md5": "e84d2b7bf23c4699e9d93ca3dec779ba"
+  },
+  {
+   "path": "content/books/ood/07-class-diagrams.json",
+   "bytes": 30681,
+   "md5": "090263a57482b76b6814e5686d6ce09e"
+  },
+  {
+   "path": "content/books/ood/08-interaction-diagrams-sequence-and-communication.json",
+   "bytes": 28914,
+   "md5": "3198dd2d18d5fd1da5384a65c46e19d7"
+  },
+  {
+   "path": "content/books/ood/09-master-cheat-sheet.json",
+   "bytes": 8406,
+   "md5": "080a4dc89ae0263d997919203d313de6"
+  },
+  {
+   "path": "content/books/ood/10-final-practice-exam.json",
+   "bytes": 10040,
+   "md5": "baff5c89b85677d505c1b29cca34d0e4"
+  },
+  {
+   "path": "content/books/maths/01-numbers.json",
+   "bytes": 13106,
+   "md5": "d5271377316afb3996c7c17d4d8c5232"
+  },
+  {
+   "path": "content/books/maths/02-algebra-calculations-and-equations.json",
+   "bytes": 14367,
+   "md5": "62821e39c7ceef07e7ab3f4edb0041f3"
+  },
+  {
+   "path": "content/books/maths/03-set-theory.json",
+   "bytes": 18757,
+   "md5": "8101958299e21aa803dd30e809793879"
+  },
+  {
+   "path": "content/books/maths/04-indices-and-logarithms.json",
+   "bytes": 15101,
+   "md5": "0d5c1acf866d717fee68e413f24b95c3"
+  },
+  {
+   "path": "content/books/maths/05-introduction-to-functions.json",
+   "bytes": 17275,
+   "md5": "62b385a3dee009b08ae6822898574f1d"
+  },
+  {
+   "path": "content/books/maths/06-graphs-of-straight-lines.json",
+   "bytes": 13982,
+   "md5": "2352b5d0ed3b0f6e68db1cfde04caaac"
+  },
+  {
+   "path": "content/books/maths/07-quadratic-expressions-and-equations.json",
+   "bytes": 11736,
+   "md5": "07a26b3572320ab0022a0d7eb62c492c"
+  },
+  {
+   "path": "content/books/maths/08-quadratic-graphs.json",
+   "bytes": 15735,
+   "md5": "502f6c2358854666f350669bb6e22d3e"
+  },
+  {
+   "path": "content/books/maths/09-systems-of-linear-equations.json",
+   "bytes": 10519,
+   "md5": "b89d9090473efc44a43d467682ed91bf"
+  },
+  {
+   "path": "content/books/maths/10-introduction-to-matrix-algebra.json",
+   "bytes": 15119,
+   "md5": "fa47c6b0539e252bbb6bf7c9419f18cf"
+  },
+  {
+   "path": "content/books/maths/11-inverse-of-a-matrix.json",
+   "bytes": 14102,
+   "md5": "b796d6673449eabacf43481c322f2c6c"
+  },
+  {
+   "path": "content/books/maths/12-trigonometry.json",
+   "bytes": 20422,
+   "md5": "24d350545f1d77bfbfa54740b752918e"
+  },
+  {
+   "path": "content/books/maths/13-vectors.json",
+   "bytes": 12609,
+   "md5": "a6ce4838430e6d0a2c6c9f3edea65049"
+  },
+  {
+   "path": "content/books/maths/14-master-formula-sheet.json",
+   "bytes": 5728,
+   "md5": "13b8ebba34a84af4d7249bfb2495e212"
+  },
+  {
+   "path": "content/books/maths/15-final-practice-exam.json",
+   "bytes": 5998,
+   "md5": "24d83d963fdf210a33c76042fba61676"
+  },
+  {
+   "path": "content/books/mis/01-information-systems-in-global-business-today.json",
+   "bytes": 21039,
+   "md5": "0a1b982057f027497dafde5dc9b48955"
+  },
+  {
+   "path": "content/books/mis/02-global-e-business-types-of-information-systems.json",
+   "bytes": 22343,
+   "md5": "af27a1db00757e7a4251f51f90af6f06"
+  },
+  {
+   "path": "content/books/mis/03-using-is-to-achieve-competitive-advantage.json",
+   "bytes": 25348,
+   "md5": "4f6f2994333e906e88e5375a195f8b8c"
+  },
+  {
+   "path": "content/books/mis/04-ethical-and-social-issues-in-information-systems.json",
+   "bytes": 18258,
+   "md5": "2ab838877e28eae205d7985c51adb4cd"
+  },
+  {
+   "path": "content/books/mis/05-operational-excellence-i-enterprise-systems-and-supply-chain-management.json",
+   "bytes": 17596,
+   "md5": "238f5aef3077b4458720a5e7d3258be5"
+  },
+  {
+   "path": "content/books/mis/06-operational-excellence-ii-crm-and-next-generation-enterprise-applications.json",
+   "bytes": 16348,
+   "md5": "76884f0d5cbaba80dfd3e1bcea779a71"
+  },
+  {
+   "path": "content/books/mis/07-managing-knowledge-and-artificial-intelligence.json",
+   "bytes": 28834,
+   "md5": "18bd28e17856e5b1a4da33fdc2734d3d"
+  },
+  {
+   "path": "content/books/mis/08-enhancing-decision-making.json",
+   "bytes": 18373,
+   "md5": "8bf15f03c457ead87b14c96ffe057c8e"
+  },
+  {
+   "path": "content/books/mis/09-securing-information-systems.json",
+   "bytes": 33395,
+   "md5": "2d07038a09e92328acc5d88094a16cad"
+  },
+  {
+   "path": "content/books/mis/10-key-term-flashcards.json",
+   "bytes": 9338,
+   "md5": "6071bca2d4d1d84e486b5a2c1c9bf347"
+  },
+  {
+   "path": "content/books/mis/11-master-revision-sheet.json",
+   "bytes": 15282,
+   "md5": "a146c682f608b81eedcfa3c652cb45ea"
+  },
+  {
+   "path": "content/books/mis/12-final-practice-exam.json",
+   "bytes": 10131,
+   "md5": "8e1bc074bda6b43b6f3d9ce937707f0e"
+  },
+  {
+   "path": "content/books/oop/01-introduction-to-oop.json",
+   "bytes": 17789,
+   "md5": "cb9da13c7a85e28969f01dfc02682d81"
+  },
+  {
+   "path": "content/books/oop/02-classes-and-objects.json",
+   "bytes": 20794,
+   "md5": "fd60e55db43572627ecd62f0230cd1e5"
+  },
+  {
+   "path": "content/books/oop/03-this-static-and-memory.json",
+   "bytes": 19869,
+   "md5": "5d9f60c3f4e03fb776ab8c4020a11911"
+  },
+  {
+   "path": "content/books/oop/04-inheritance.json",
+   "bytes": 27389,
+   "md5": "d06fdee484a91dc89c3ff2fd393979a9"
+  },
+  {
+   "path": "content/books/oop/05-polymorphism.json",
+   "bytes": 16871,
+   "md5": "9d54d254a21be95cb79f22617d7f1f9e"
+  },
+  {
+   "path": "content/books/oop/06-abstraction.json",
+   "bytes": 12717,
+   "md5": "5c67d6b51a8c79ccc7a8b753f472ee7a"
+  },
+  {
+   "path": "content/books/oop/07-encapsulation.json",
+   "bytes": 13762,
+   "md5": "9b5de564aba8bf79e39f9c4efec7c915"
+  },
+  {
+   "path": "content/books/oop/08-interfaces.json",
+   "bytes": 22268,
+   "md5": "9e85d4d8a597ff6b74d62ee8e6d32789"
+  },
+  {
+   "path": "content/books/oop/09-exception-handling.json",
+   "bytes": 23552,
+   "md5": "4f1291b9f3d0c7a7b6a3d6d8435ac419"
+  },
+  {
+   "path": "content/books/oop/10-file-handling.json",
+   "bytes": 19131,
+   "md5": "2198711e29e95885dac5672d774e55a4"
+  },
+  {
+   "path": "content/books/oop/11-database-connectivity-jdbc.json",
+   "bytes": 24045,
+   "md5": "270aedc7abfd681a61e6d9977d5a6dd5"
+  },
+  {
+   "path": "content/books/oop/12-master-cheat-sheet.json",
+   "bytes": 8851,
+   "md5": "636ac5a63fd8cead7ab6f2b5b8290966"
+  },
+  {
+   "path": "content/books/oop/13-final-practice-exam.json",
+   "bytes": 10647,
+   "md5": "809ee35e10ca1c864d057ff5d4034cd0"
+  },
+  {
+   "path": "content/pdfs/manifest.json",
+   "bytes": 1490,
+   "md5": "7ce01809856f8183f7d5b60baa644f11"
+  },
+  {
+   "path": "content/pdfs/files/Information System Questions.pdf",
+   "bytes": 141307,
+   "md5": "48a35eef81911eee0b36a4a07b388048"
+  },
+  {
+   "path": "content/pdfs/files/dasindu01/Computer Networks_ Application, Presentation, and Session Layers.pdf",
+   "bytes": 769152,
+   "md5": "913699106b77562bf3aa12cf9ba3466b"
+  },
+  {
+   "path": "content/pdfs/files/dasindu01/Computer Networks_ Data Link Layer Study Note.pdf",
+   "bytes": 439959,
+   "md5": "311abf1ffb5bbc3779da3121e646e2fd"
+  },
+  {
+   "path": "content/pdfs/files/dasindu01/Computer Networks_ Physical Layer Study Note.pdf",
+   "bytes": 1220322,
+   "md5": "5cecbcfe4a9755366f536510461ee826"
+  },
+  {
+   "path": "content/pdfs/files/dasindu01/DHCP Pool - Packet Tracer.pdf",
+   "bytes": 219008,
+   "md5": "a74a63139fb231c1e37cca2fd31c7880"
+  },
+  {
+   "path": "content/pdfs/files/dasindu01/Network Layer Study Note.pdf",
+   "bytes": 506981,
+   "md5": "7a2e216e2ef79eb7fa1a6b5bbfee73d4"
+  },
+  {
+   "path": "content/pdfs/files/dasindu01/Transport Layer Study Note.pdf",
+   "bytes": 209141,
+   "md5": "ee80392675fa6a740f928b69f957d71c"
+  },
+  {
+   "path": "content/flashcards/decks.json",
+   "bytes": 58886,
+   "md5": "3cbf9d5513797960762d751af8b44876"
+  }
+ ],
+ "filesNote": "per-file md5 checksums; MANIFEST.json itself excluded"
+}

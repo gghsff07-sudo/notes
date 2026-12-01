@@ -1,0 +1,911 @@
+{
+ "id": "wb-n4-82",
+ "title": "Data Link Layer & Medium Access Control",
+ "category": "Computer Networks",
+ "source": "MCQ bank",
+ "storageKey": "quizbank:wb-n4-82",
+ "questions": [
+  {
+   "prompt": "Which of the following is NOT a design issue of the Data Link Layer?",
+   "options": [
+    "Service provided to the Network Layer",
+    "Framing",
+    "Routing",
+    "Error Control"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What type of service has no connection establishment and sends independent frames?",
+   "options": [
+    "Acknowledged Connection Oriented",
+    "Unacknowledged Connectionless",
+    "Acknowledged Connectionless",
+    "Connection Oriented"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which service is used when the error rate is low?",
+   "options": [
+    "Acknowledged Connection Oriented",
+    "Acknowledged Connectionless",
+    "Unacknowledged Connectionless",
+    "All of the above"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which protocols use Acknowledged Connection Oriented service?",
+   "options": [
+    "UDP, ICMP",
+    "HTTP, FTP, SMTP",
+    "ARP, RARP",
+    "IGMP, GGP"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does Flow Control restrict?",
+   "options": [
+    "The type of data sent",
+    "The amount of data the sender can send before waiting for acknowledgment",
+    "The number of devices on network",
+    "The network topology"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the purpose of Error Control?",
+   "options": [
+    "To increase transmission speed",
+    "To detect and correct errors during transmission",
+    "To reduce network cost",
+    "To manage network users"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is Framing in the Data Link Layer?",
+   "options": [
+    "Physical layer encryption",
+    "Translation of raw bits into discrete units called frames",
+    "Network addressing",
+    "Router configuration"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many types of frames are there?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "Four"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What are the two types of frames?",
+   "options": [
+    "Small and Large",
+    "Fast and Slow",
+    "Fixed Length and Variable Length",
+    "Static and Dynamic"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "If 200 bits of data need to be transmitted using fixed length frames of 10 bits each, how many frames are needed?",
+   "options": [
+    "10 frames",
+    "20 frames",
+    "30 frames",
+    "40 frames"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which is NOT a framing method?",
+   "options": [
+    "Character Count",
+    "Flag byte with Byte Stuffing",
+    "Bit Stuffing",
+    "Protocol Stuffing"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does a field in the header specify in Character Count method?",
+   "options": [
+    "The type of data",
+    "The number of characters in the frame",
+    "The sender's address",
+    "The priority level"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the main drawback of Character Count method?",
+   "options": [
+    "Too slow",
+    "Too expensive",
+    "If count is garbled by transmission error, destination cannot decide frames",
+    "Requires special hardware"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the sender insert before each accidental flag byte in Flag Byte Stuffing?",
+   "options": [
+    "A start byte",
+    "An escape byte (ESC)",
+    "A stop byte",
+    "A control byte"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the receiver do with escape bytes in Flag Byte Stuffing?",
+   "options": [
+    "Stores them",
+    "Ignores them",
+    "Removes them before giving data to network layer",
+    "Forwards them to physical layer"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the flag byte pattern used in Bit Stuffing?",
+   "options": [
+    "11111111",
+    "01111110",
+    "10101010",
+    "00000000"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In Bit Stuffing, when does the sender automatically stuff a 0 bit?",
+   "options": [
+    "After three consecutive 1s",
+    "After four consecutive 1s",
+    "After five consecutive 1s",
+    "After six consecutive 1s"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "If the user data contains 01111110, how is it transmitted in Bit Stuffing?",
+   "options": [
+    "01111110",
+    "011111010",
+    "011111100",
+    "001111110"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does Physical Layer Coding Violations use to mark frame boundaries?",
+   "options": [
+    "Special bytes",
+    "Flag patterns",
+    "Combinations like low-low and high-high not used for data",
+    "Parity bits"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is an error in data transmission?",
+   "options": [
+    "When transmission is slow",
+    "When output information does not match input information",
+    "When network is congested",
+    "When devices are offline"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which is NOT an error detection method?",
+   "options": [
+    "Parity Check",
+    "Checksum",
+    "Cyclic Redundancy Check",
+    "Binary Search"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "What method is used for both error detection and correction?",
+   "options": [
+    "Parity Check",
+    "Checksum",
+    "Hamming Code",
+    "CRC only"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is a parity bit?",
+   "options": [
+    "A bit for encryption",
+    "A bit added to indicate if number of 1s is even or odd",
+    "A bit for compression",
+    "A bit for addressing"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In Even parity, if data is 0110000, what is the parity bit?",
+   "options": [
+    "0",
+    "1",
+    "Depends on protocol",
+    "Not applicable"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Who gave the Hamming Code?",
+   "options": [
+    "Claude Shannon",
+    "R.W. Hamming",
+    "Jean-Baptiste Fourier",
+    "Nikola Tesla"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many bit Hamming code is commonly used?",
+   "options": [
+    "5 bit",
+    "6 bit",
+    "7 bit",
+    "8 bit"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "In Hamming Code, which bit positions are marked as parity bits?",
+   "options": [
+    "All odd positions",
+    "All even positions",
+    "Powers of 2 (1, 2, 4, 8, etc)",
+    "Multiples of 3"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Why do we need the MAC layer?",
+   "options": [
+    "To encrypt data",
+    "To handle collisions when multiple devices share the same medium",
+    "To increase bandwidth",
+    "To reduce cable costs"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What happens when devices transmit data at the same time?",
+   "options": [
+    "Data is compressed",
+    "Speed increases",
+    "Signals collide and data is lost",
+    "Network expands"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "The Data Link Layer is divided into how many sublayers?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "Four"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does LLC stand for?",
+   "options": [
+    "Link Layer Control",
+    "Logical Link Control",
+    "Local Link Communication",
+    "Layer Link Connection"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does MAC stand for?",
+   "options": [
+    "Media Access Control",
+    "Multiple Access Communication",
+    "Medium Access Control",
+    "Message Access Control"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which sublayer identifies which network protocol is carried in the frame?",
+   "options": [
+    "MAC",
+    "LLC",
+    "Physical",
+    "Network"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which sublayer assigns each device a unique identifier?",
+   "options": [
+    "LLC",
+    "MAC",
+    "Network",
+    "Transport"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does FCS stand for in MAC layer?",
+   "options": [
+    "Frame Control System",
+    "File Check Sequence",
+    "Frame Check Sequence",
+    "Forward Control Signal"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which is NOT a function of the MAC layer?",
+   "options": [
+    "Frame Encapsulation",
+    "Addressing",
+    "Routing between networks",
+    "Error Detection"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What type of addresses does MAC layer support?",
+   "options": [
+    "Only unicast",
+    "Only broadcast",
+    "Unicast, broadcast, and multicast",
+    "Only multicast"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many categories of Medium Access Protocols are there?",
+   "options": [
+    "Two",
+    "Three",
+    "Four",
+    "Five"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which is NOT a category of Medium Access Protocols?",
+   "options": [
+    "Random Access",
+    "Controlled Access",
+    "Channelization",
+    "Distributed Access"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "In Random Access methods, how are stations treated?",
+   "options": [
+    "Hierarchically",
+    "All stations are treated equally",
+    "Based on priority",
+    "First come first served"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which is NOT a Random Access Protocol?",
+   "options": [
+    "ALOHA",
+    "CSMA",
+    "CSMA/CD",
+    "Token Passing"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "In Controlled Access, what must a station do before sending?",
+   "options": [
+    "Send immediately",
+    "Wait random time",
+    "Be authorized by other stations",
+    "Check for errors"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which is a Controlled Access Protocol?",
+   "options": [
+    "ALOHA",
+    "CSMA",
+    "Polling",
+    "CSMA/CA"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does FDMA stand for?",
+   "options": [
+    "Frequency-Division Multiple Access",
+    "Frame-Division Multiple Access",
+    "Fast-Division Multiple Access",
+    "Full-Duplex Multiple Access"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Where was ALOHA protocol developed?",
+   "options": [
+    "MIT",
+    "Stanford University",
+    "University of Hawaii",
+    "Carnegie Mellon"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the efficiency of Pure ALOHA?",
+   "options": [
+    "~18%",
+    "~36%",
+    "~50%",
+    "~75%"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the efficiency of Slotted ALOHA?",
+   "options": [
+    "~18%",
+    "~36%",
+    "~50%",
+    "~75%"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the basic concept of CSMA?",
+   "options": [
+    "Transmit immediately",
+    "Sense before transmit or listen before talk",
+    "Wait for token",
+    "Use polling"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In 1-Persistent CSMA, what happens if the channel is idle?",
+   "options": [
+    "Wait random time",
+    "Send the frame immediately",
+    "Check again",
+    "Request permission"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the main disadvantage of 1-Persistent CSMA?",
+   "options": [
+    "Too slow",
+    "High risk of collision",
+    "Complex implementation",
+    "Requires special hardware"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In Non-Persistent CSMA, what happens if the channel is busy?",
+   "options": [
+    "Wait continuously",
+    "Transmit immediately",
+    "Wait random time then sense again",
+    "Give up transmission"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the advantage of Non-Persistent CSMA?",
+   "options": [
+    "Faster transmission",
+    "Reduces chances of collision",
+    "Simpler implementation",
+    "No waiting time"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In P-Persistent CSMA, with what probability does the station send its frame?",
+   "options": [
+    "Always 1",
+    "Always 0.5",
+    "Probability p",
+    "Random probability"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Where is P-Persistent CSMA used?",
+   "options": [
+    "Ethernet only",
+    "Token Ring",
+    "Wi-Fi and packet radio systems",
+    "Fiber optics"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does CSMA/CD stand for?",
+   "options": [
+    "Carrier Sense Multiple Access with Collision Detection",
+    "Carrier Signal Multiple Access with Connection Detection",
+    "Central System Multiple Access with Collision Detection",
+    "Carrier Sense Media Access with Connection Detection"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is CSMA/CD also known as?",
+   "options": [
+    "Listen-Before-Talk",
+    "Listen-While-Talk",
+    "Listen-After-Talk",
+    "Talk-Before-Listen"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What signal is sent when collision is detected in CSMA/CD?",
+   "options": [
+    "Stop signal",
+    "Error signal",
+    "Jamming signal",
+    "Reset signal"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many bits is the jamming signal in CSMA/CD?",
+   "options": [
+    "32 bits",
+    "48 bits",
+    "64 bits",
+    "128 bits"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What backoff algorithm is used in CSMA/CD?",
+   "options": [
+    "Linear backoff",
+    "Binary exponential backoff",
+    "Quadratic backoff",
+    "Random backoff"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Where is CSMA/CA primarily used?",
+   "options": [
+    "Wired networks",
+    "Wireless networks",
+    "Fiber optic networks",
+    "Satellite networks"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Why are collisions avoided in CSMA/CA?",
+   "options": [
+    "To increase speed",
+    "Most energy is lost in transmission in wireless, making collision detection difficult",
+    "To reduce costs",
+    "For better security"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which is NOT a CSMA/CA strategy?",
+   "options": [
+    "Inter-Frame Space",
+    "Contention Window",
+    "Acknowledgments",
+    "Jamming Signal"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is a token in Token Passing?",
+   "options": [
+    "A physical device",
+    "A special data packet",
+    "A network address",
+    "An error code"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Who can send data in Token Passing?",
+   "options": [
+    "Any device at any time",
+    "Only the device that holds the token",
+    "The first device to request",
+    "The master device only"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does FCS stand for in Token Ring Frame?",
+   "options": [
+    "Frame Control System",
+    "Frame Check Sequence",
+    "Forward Control Signal",
+    "File Check System"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What standard defines Ethernet?",
+   "options": [
+    "IEEE 802.11",
+    "IEEE 802.3",
+    "IEEE 802.5",
+    "IEEE 802.15"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is a common Ethernet speed?",
+   "options": [
+    "10 Mbps",
+    "100 Mbps",
+    "1 Gbps",
+    "All of the above"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "What topology does Ethernet typically use?",
+   "options": [
+    "Ring or mesh",
+    "Star or bus",
+    "Tree or hybrid",
+    "Full mesh only"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What cable type does Ethernet commonly use?",
+   "options": [
+    "Twisted pair cables",
+    "Coaxial only",
+    "Fiber optics only",
+    "Wireless only"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which device must every Ethernet device have?",
+   "options": [
+    "Router",
+    "Hub",
+    "Network Interface Card (NIC)",
+    "Modem"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which is preferred in modern Ethernet LANs?",
+   "options": [
+    "Hub",
+    "Switch",
+    "Bridge",
+    "Repeater"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What speed does Classic Ethernet provide?",
+   "options": [
+    "1 Mbps",
+    "10 Mbps",
+    "100 Mbps",
+    "1000 Mbps"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What encoding does Classic Ethernet use?",
+   "options": [
+    "NRZ encoding",
+    "Manchester encoding",
+    "Differential encoding",
+    "4B/5B encoding"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the data rate of Fast Ethernet?",
+   "options": [
+    "10 Mbps",
+    "100 Mbps",
+    "1000 Mbps",
+    "10 Gbps"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the data rate of Gigabit Ethernet?",
+   "options": [
+    "100 Mbps",
+    "1000 Mbps",
+    "10 Gbps",
+    "100 Gbps"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What cable type supports Gigabit Ethernet?",
+   "options": [
+    "Cat 3",
+    "Cat 5",
+    "Cat 5e",
+    "Cat 2"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the data rate of 10 Gigabit Ethernet?",
+   "options": [
+    "1 Gbps",
+    "5 Gbps",
+    "10 Gbps",
+    "100 Gbps"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What cable quality is required for 10 Gigabit Ethernet with twisted pair?",
+   "options": [
+    "Cat 5",
+    "Cat 5e",
+    "Cat 6a or Cat 7",
+    "Cat 3"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does 40GbE stand for?",
+   "options": [
+    "40 Megabits Ethernet",
+    "40 Gigabits Ethernet",
+    "40 Terabits Ethernet",
+    "40 Kilobits Ethernet"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the current deployment speed of Terabit Ethernet?",
+   "options": [
+    "100 Gbps",
+    "200 Gbps",
+    "400 Gbps",
+    "1 Tbps"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does 10Base-T mean?",
+   "options": [
+    "10 Mbps using thick coaxial",
+    "10 Mbps using twisted pair",
+    "100 Mbps using twisted pair",
+    "10 Gbps using fiber"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the 'F' in 100Base-FX stand for?",
+   "options": [
+    "Fast",
+    "Fixed",
+    "Fiber",
+    "Full-duplex"
+   ],
+   "answer": 2,
+   "explanation": ""
+  }
+ ]
+}

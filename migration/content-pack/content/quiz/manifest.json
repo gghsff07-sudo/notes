@@ -1,0 +1,814 @@
+{
+ "banks": [
+  {
+   "id": "nb-dsa-02-introduction-to-dsa",
+   "title": "Topic 1 Quiz: Introduction to DSA",
+   "category": "ICT2113",
+   "source": "Book quizzes",
+   "n": 7
+  },
+  {
+   "id": "nb-dsa-03-algorithms-and-complexity",
+   "title": "Topic 2 Quiz: Algorithms & Complexity",
+   "category": "ICT2113",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-dsa-04-stacks",
+   "title": "Topic 3 Quiz: Stacks",
+   "category": "ICT2113",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-dsa-05-queues",
+   "title": "Topic 4 Quiz: Queues",
+   "category": "ICT2113",
+   "source": "Book quizzes",
+   "n": 12
+  },
+  {
+   "id": "nb-dsa-06-linked-lists",
+   "title": "Topic 5 Quiz: Linked Lists",
+   "category": "ICT2113",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-dsa-07-trees-and-binary-trees",
+   "title": "Topic 6 Quiz: Trees & Binary Trees",
+   "category": "ICT2113",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-dsa-08-tree-traversals",
+   "title": "Topic 7 Quiz: Tree Traversals",
+   "category": "ICT2113",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-dsa-09-binary-search-trees",
+   "title": "Topic 8 Quiz: Binary Search Trees",
+   "category": "ICT2113",
+   "source": "Book quizzes",
+   "n": 12
+  },
+  {
+   "id": "nb-dsa-10-avl-trees-and-balanced-trees",
+   "title": "Topic 9 Quiz: AVL Trees",
+   "category": "ICT2113",
+   "source": "Book quizzes",
+   "n": 19
+  },
+  {
+   "id": "nb-dsa-11-heaps-and-heap-sort",
+   "title": "Topic 10 Quiz: Heaps & Heap Sort",
+   "category": "ICT2113",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-dsa-12-sorting-algorithms",
+   "title": "Topic 11 Quiz: Sorting Algorithms",
+   "category": "ICT2113",
+   "source": "Book quizzes",
+   "n": 9
+  },
+  {
+   "id": "nb-dsa-13-hashing",
+   "title": "Topic 12 Quiz: Hashing",
+   "category": "ICT2113",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-dsa-15-final-practice-exam",
+   "title": "Final practice exam: ICT2113 DSA",
+   "category": "ICT2113",
+   "source": "Book quizzes",
+   "n": 20
+  },
+  {
+   "id": "nb-oop-01-introduction-to-oop",
+   "title": "Topic 1 Quiz: Introduction to OOP",
+   "category": "ICT2122",
+   "source": "Book quizzes",
+   "n": 7
+  },
+  {
+   "id": "nb-oop-02-classes-and-objects",
+   "title": "Topic 2 Quiz: Classes & Objects",
+   "category": "ICT2122",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-oop-03-this-static-and-memory",
+   "title": "Topic 3 Quiz: this, static & Memory",
+   "category": "ICT2122",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-oop-04-inheritance",
+   "title": "Topic 4 Quiz: Inheritance",
+   "category": "ICT2122",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-oop-05-polymorphism",
+   "title": "Topic 5 Quiz: Polymorphism",
+   "category": "ICT2122",
+   "source": "Book quizzes",
+   "n": 7
+  },
+  {
+   "id": "nb-oop-06-abstraction",
+   "title": "Topic 6 Quiz: Abstraction",
+   "category": "ICT2122",
+   "source": "Book quizzes",
+   "n": 6
+  },
+  {
+   "id": "nb-oop-07-encapsulation",
+   "title": "Topic 7 Quiz: Encapsulation",
+   "category": "ICT2122",
+   "source": "Book quizzes",
+   "n": 7
+  },
+  {
+   "id": "nb-oop-08-interfaces",
+   "title": "Topic 8 Quiz: Interfaces",
+   "category": "ICT2122",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-oop-09-exception-handling",
+   "title": "Topic 9 Quiz: Exceptions",
+   "category": "ICT2122",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-oop-10-file-handling",
+   "title": "Topic 10 Quiz: File Handling",
+   "category": "ICT2122",
+   "source": "Book quizzes",
+   "n": 7
+  },
+  {
+   "id": "nb-oop-11-database-connectivity-jdbc",
+   "title": "Topic 11 Quiz: JDBC",
+   "category": "ICT2122",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-oop-13-final-practice-exam",
+   "title": "ICT 2122: final practice exam",
+   "category": "ICT2122",
+   "source": "Book quizzes",
+   "n": 16
+  },
+  {
+   "id": "nb-ood-01-ooad-basic-concepts",
+   "title": "Topic 1 Quiz: OOAD Basic Concepts",
+   "category": "ICT2152",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-ood-02-object-oriented-languages",
+   "title": "Topic 2 Quiz: Object-Oriented Languages",
+   "category": "ICT2152",
+   "source": "Book quizzes",
+   "n": 6
+  },
+  {
+   "id": "nb-ood-03-modelling-concepts-and-uml",
+   "title": "Topic 3 Quiz: Modelling & UML",
+   "category": "ICT2152",
+   "source": "Book quizzes",
+   "n": 6
+  },
+  {
+   "id": "nb-ood-04-use-case-modeling",
+   "title": "Topic 4 Quiz: Use Case Modeling",
+   "category": "ICT2152",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-ood-05-use-case-diagrams",
+   "title": "Topic 5 Quiz: Use Case Diagrams",
+   "category": "ICT2152",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-ood-06-activity-diagrams",
+   "title": "Topic 6 Quiz: Activity Diagrams",
+   "category": "ICT2152",
+   "source": "Book quizzes",
+   "n": 7
+  },
+  {
+   "id": "nb-ood-07-class-diagrams",
+   "title": "Topic 7 Quiz: Class Diagrams",
+   "category": "ICT2152",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-ood-08-interaction-diagrams-sequence-and-communication",
+   "title": "Topic 8 Quiz: Interaction Diagrams",
+   "category": "ICT2152",
+   "source": "Book quizzes",
+   "n": 7
+  },
+  {
+   "id": "nb-ood-10-final-practice-exam",
+   "title": "Final practice exam",
+   "category": "ICT2152",
+   "source": "Book quizzes",
+   "n": 20
+  },
+  {
+   "id": "nb-mis-01-information-systems-in-global-business-today",
+   "title": "Topic 1 Quiz: IS in Global Business Today",
+   "category": "ICT2162",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-mis-02-global-e-business-types-of-information-systems",
+   "title": "Topic 2 Quiz: Global E-Business",
+   "category": "ICT2162",
+   "source": "Book quizzes",
+   "n": 10
+  },
+  {
+   "id": "nb-mis-03-using-is-to-achieve-competitive-advantage",
+   "title": "Topic 3 Quiz: Competitive Advantage",
+   "category": "ICT2162",
+   "source": "Book quizzes",
+   "n": 10
+  },
+  {
+   "id": "nb-mis-04-ethical-and-social-issues-in-information-systems",
+   "title": "Topic 4 Quiz: Ethics & Social Issues",
+   "category": "ICT2162",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-mis-05-operational-excellence-i-enterprise-systems-and-supply-chain-management",
+   "title": "Topic 5 Quiz: Enterprise Systems & SCM",
+   "category": "ICT2162",
+   "source": "Book quizzes",
+   "n": 9
+  },
+  {
+   "id": "nb-mis-06-operational-excellence-ii-crm-and-next-generation-enterprise-applications",
+   "title": "Topic 6 Quiz: CRM & Next-Gen Applications",
+   "category": "ICT2162",
+   "source": "Book quizzes",
+   "n": 9
+  },
+  {
+   "id": "nb-mis-07-managing-knowledge-and-artificial-intelligence",
+   "title": "Topic 7 Quiz: Knowledge Management & AI",
+   "category": "ICT2162",
+   "source": "Book quizzes",
+   "n": 10
+  },
+  {
+   "id": "nb-mis-08-enhancing-decision-making",
+   "title": "Topic 8 Quiz: Enhancing Decision Making",
+   "category": "ICT2162",
+   "source": "Book quizzes",
+   "n": 10
+  },
+  {
+   "id": "nb-mis-09-securing-information-systems",
+   "title": "Topic 9 Quiz: Securing Information Systems",
+   "category": "ICT2162",
+   "source": "Book quizzes",
+   "n": 12
+  },
+  {
+   "id": "nb-mis-12-final-practice-exam",
+   "title": "ICT2162: final practice exam",
+   "category": "ICT2162",
+   "source": "Book quizzes",
+   "n": 20
+  },
+  {
+   "id": "nb-econ-01-introduction-to-business-economics",
+   "title": "Topic 1 Quiz",
+   "category": "TCS2112",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-econ-02-production-possibility-curve-ppc",
+   "title": "Topic 2 Quiz",
+   "category": "TCS2112",
+   "source": "Book quizzes",
+   "n": 7
+  },
+  {
+   "id": "nb-econ-03-demand-supply-and-market-equilibrium",
+   "title": "Topic 3 Quiz",
+   "category": "TCS2112",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-econ-04-government-intervention-in-markets",
+   "title": "Topic 4 Quiz",
+   "category": "TCS2112",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-econ-05-theory-of-production-and-cost",
+   "title": "Topic 5 Quiz",
+   "category": "TCS2112",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-econ-06-consumer-behaviour-and-utility-maximization",
+   "title": "Topic 6 Quiz",
+   "category": "TCS2112",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-econ-07-basics-of-macroeconomics",
+   "title": "Topic 7 Quiz",
+   "category": "TCS2112",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-econ-08-international-trade",
+   "title": "Topic 8 Quiz",
+   "category": "TCS2112",
+   "source": "Book quizzes",
+   "n": 6
+  },
+  {
+   "id": "nb-econ-10-final-practice-exam",
+   "title": "TCS 2112 practice exam",
+   "category": "TCS2112",
+   "source": "Book quizzes",
+   "n": 15
+  },
+  {
+   "id": "nb-maths-01-numbers",
+   "title": "Topic 1 Quiz: Numbers",
+   "category": "TMS1113",
+   "source": "Book quizzes",
+   "n": 7
+  },
+  {
+   "id": "nb-maths-02-algebra-calculations-and-equations",
+   "title": "Topic 2 Quiz: Algebra",
+   "category": "TMS1113",
+   "source": "Book quizzes",
+   "n": 7
+  },
+  {
+   "id": "nb-maths-03-set-theory",
+   "title": "Topic 3 Quiz: Set Theory",
+   "category": "TMS1113",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-maths-04-indices-and-logarithms",
+   "title": "Topic 4 Quiz: Indices & Logarithms",
+   "category": "TMS1113",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-maths-05-introduction-to-functions",
+   "title": "Topic 5 Quiz: Functions",
+   "category": "TMS1113",
+   "source": "Book quizzes",
+   "n": 7
+  },
+  {
+   "id": "nb-maths-06-graphs-of-straight-lines",
+   "title": "Topic 6 Quiz: Straight Lines",
+   "category": "TMS1113",
+   "source": "Book quizzes",
+   "n": 7
+  },
+  {
+   "id": "nb-maths-07-quadratic-expressions-and-equations",
+   "title": "Topic 7 Quiz: Quadratic Expressions & Equations",
+   "category": "TMS1113",
+   "source": "Book quizzes",
+   "n": 7
+  },
+  {
+   "id": "nb-maths-08-quadratic-graphs",
+   "title": "Topic 8 Quiz: Quadratic Graphs",
+   "category": "TMS1113",
+   "source": "Book quizzes",
+   "n": 6
+  },
+  {
+   "id": "nb-maths-09-systems-of-linear-equations",
+   "title": "Topic 9 Quiz: Systems of Linear Equations",
+   "category": "TMS1113",
+   "source": "Book quizzes",
+   "n": 6
+  },
+  {
+   "id": "nb-maths-10-introduction-to-matrix-algebra",
+   "title": "Topic 10 Quiz: Matrix Algebra",
+   "category": "TMS1113",
+   "source": "Book quizzes",
+   "n": 7
+  },
+  {
+   "id": "nb-maths-11-inverse-of-a-matrix",
+   "title": "Topic 11 Quiz: Inverse of a Matrix",
+   "category": "TMS1113",
+   "source": "Book quizzes",
+   "n": 6
+  },
+  {
+   "id": "nb-maths-12-trigonometry",
+   "title": "Topic 12 Quiz: Trigonometry",
+   "category": "TMS1113",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-maths-13-vectors",
+   "title": "Topic 13 Quiz: Vectors",
+   "category": "TMS1113",
+   "source": "Book quizzes",
+   "n": 6
+  },
+  {
+   "id": "nb-maths-15-final-practice-exam",
+   "title": "Final practice exam",
+   "category": "TMS1113",
+   "source": "Book quizzes",
+   "n": 15
+  },
+  {
+   "id": "nb-ebiz-01-introduction-to-e-business",
+   "title": "Topic 1 Quiz: Introduction to E-Business & E-Commerce",
+   "category": "ICT2142",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-ebiz-02-ebusiness-models-and-digital-value",
+   "title": "Topic 2 Quiz: E-Business Models & Digital Value Creation",
+   "category": "ICT2142",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-ebiz-03-ecommerce-infrastructure-and-technologies",
+   "title": "Topic 3 Quiz: E-Commerce Infrastructure & Technologies",
+   "category": "ICT2142",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-ebiz-04-designing-and-developing-ecommerce-websites",
+   "title": "Topic 4 Quiz: Designing & Developing E-Commerce Websites",
+   "category": "ICT2142",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-ebiz-05-ecommerce-platforms-and-tools",
+   "title": "Topic 5 Quiz: E-Commerce Platforms & Tools",
+   "category": "ICT2142",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-ebiz-06-digital-marketing-for-ebusiness",
+   "title": "Topic 6 Quiz: Digital Marketing for E-Business",
+   "category": "ICT2142",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-ebiz-07-logistics-fulfilment-and-supply-chain",
+   "title": "Topic 7 Quiz: Logistics, Fulfilment & Supply Chain",
+   "category": "ICT2142",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-ebiz-08-ebusiness-security-and-legal-aspects",
+   "title": "Topic 8 Quiz: E-Business Security & Legal Aspects",
+   "category": "ICT2142",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-ebiz-09-emerging-trends-in-ebusiness",
+   "title": "Topic 9 Quiz: Emerging Trends in E-Business",
+   "category": "ICT2142",
+   "source": "Book quizzes",
+   "n": 8
+  },
+  {
+   "id": "nb-ebiz-11-final-practice-exam",
+   "title": "Final practice exam",
+   "category": "ICT2142",
+   "source": "Book quizzes",
+   "n": 20
+  },
+  {
+   "id": "wb-ebs7-30",
+   "title": "Digital Marketing for E-Business - Lecture 07",
+   "category": "E-Business Systems",
+   "source": "MCQ bank",
+   "n": 30
+  },
+  {
+   "id": "wb-ebs8-30",
+   "title": "Logistics, Fulfilment & Supply Chain in E-Business - Lecture 08",
+   "category": "E-Business Systems",
+   "source": "MCQ bank",
+   "n": 30
+  },
+  {
+   "id": "wb-ebs9-30",
+   "title": "E-Business Security & Legal Aspects - Lecture 09",
+   "category": "E-Business Systems",
+   "source": "MCQ bank",
+   "n": 30
+  },
+  {
+   "id": "wb-ebs4-50",
+   "title": "Designing & Developing E-Commerce Websites - Lecture 04",
+   "category": "E-Business Systems",
+   "source": "MCQ bank",
+   "n": 50
+  },
+  {
+   "id": "wb-ebs6-50",
+   "title": "E-Commerce Platforms and Tools - Lecture 06",
+   "category": "E-Business Systems",
+   "source": "MCQ bank",
+   "n": 50
+  },
+  {
+   "id": "wb-oop1-51",
+   "title": "Introduction to Object Oriented Programming - Lesson 01",
+   "category": "Object Oriented Programming",
+   "source": "MCQ bank",
+   "n": 51
+  },
+  {
+   "id": "wb-oop2-46",
+   "title": "Classes and Objects - Lesson 02",
+   "category": "Object Oriented Programming",
+   "source": "MCQ bank",
+   "n": 46
+  },
+  {
+   "id": "wb-oop2b-40",
+   "title": "Classes and Objects - Lesson 02 Part 02",
+   "category": "Object Oriented Programming",
+   "source": "MCQ bank",
+   "n": 40
+  },
+  {
+   "id": "wb-4-35",
+   "title": "E-Business Systems (Lecture 01)",
+   "category": "E-Business",
+   "source": "MCQ bank",
+   "n": 35
+  },
+  {
+   "id": "wb-5-35",
+   "title": "E-Business Models and Digital Value Creation (Lecture 02)",
+   "category": "E-Business",
+   "source": "MCQ bank",
+   "n": 35
+  },
+  {
+   "id": "wb-6-35",
+   "title": "E-Commerce Infrastructure and Technologies (Lecture 03)",
+   "category": "E-Business",
+   "source": "MCQ bank",
+   "n": 35
+  },
+  {
+   "id": "wb-dsa-q1-50",
+   "title": "Data Structures and Algorithms ICT2113 - Lecture 1: Introduction",
+   "category": "Data Structures and Algorithms",
+   "source": "MCQ bank",
+   "n": 50
+  },
+  {
+   "id": "wb-4-50",
+   "title": "Data Structures and Algorithms ICT2113 - Lecture 2: Stacks",
+   "category": "Data Structures and Algorithms",
+   "source": "MCQ bank",
+   "n": 50
+  },
+  {
+   "id": "wb-mis1-51",
+   "title": "Information Systems in Global Business Today - Lecture 01",
+   "category": "Management Information Systems",
+   "source": "MCQ bank",
+   "n": 51
+  },
+  {
+   "id": "wb-mis2-40",
+   "title": "Global E-Business - Lecture 02",
+   "category": "Management Information Systems",
+   "source": "MCQ bank",
+   "n": 40
+  },
+  {
+   "id": "wb-mis3-40",
+   "title": "Using Information Systems to Achieve Competitive Advantage - Lecture 03",
+   "category": "Management Information Systems",
+   "source": "MCQ bank",
+   "n": 40
+  },
+  {
+   "id": "wb-ict1152-lec01-50",
+   "title": "Computer Architecture ICT1152 - Lecture 01: Introduction & Background",
+   "category": "Computer Architecture",
+   "source": "MCQ bank",
+   "n": 50
+  },
+  {
+   "id": "wb-ict1152-lec02-51",
+   "title": "Computer Architecture ICT1152 - Lecture 02: Instruction Cycle and Interrupts",
+   "category": "Computer Architecture",
+   "source": "MCQ bank",
+   "n": 51
+  },
+  {
+   "id": "wb-n3-40",
+   "title": "Physical Layer ",
+   "category": "Computer Networks",
+   "source": "MCQ bank",
+   "n": 40
+  },
+  {
+   "id": "wb-computer-networks-physical-40",
+   "title": "Physical Layer & Data Communication",
+   "category": "Computer Networks",
+   "source": "MCQ bank",
+   "n": 40
+  },
+  {
+   "id": "wb-n4-82",
+   "title": "Data Link Layer & Medium Access Control",
+   "category": "Computer Networks",
+   "source": "MCQ bank",
+   "n": 82
+  },
+  {
+   "id": "wb-network-devices-20",
+   "title": "Network Devices & WLAN",
+   "category": "Computer Networks",
+   "source": "MCQ bank",
+   "n": 20
+  },
+  {
+   "id": "wb-5-80",
+   "title": "Network Layer & Transport Layer",
+   "category": "Computer Networks",
+   "source": "MCQ bank",
+   "n": 80
+  },
+  {
+   "id": "wb-transport-protocols-20",
+   "title": "TCP & UDP Protocols",
+   "category": "Computer Networks",
+   "source": "MCQ bank",
+   "n": 20
+  },
+  {
+   "id": "wb-n6-50",
+   "title": "Application, Session & Presentation Layers - Part 1",
+   "category": "Computer Networks",
+   "source": "MCQ bank",
+   "n": 50
+  },
+  {
+   "id": "wb-n7-50",
+   "title": "Application, Session & Presentation Layers - Part 2",
+   "category": "Computer Networks",
+   "source": "MCQ bank",
+   "n": 50
+  },
+  {
+   "id": "wb-internal-memory-tech-50",
+   "title": "Internal Memory Technologies",
+   "category": "Computer Architecture",
+   "source": "MCQ bank",
+   "n": 50
+  },
+  {
+   "id": "wb-external-memory-tech-64",
+   "title": "External Memory Technologies",
+   "category": "Computer Architecture",
+   "source": "MCQ bank",
+   "n": 64
+  },
+  {
+   "id": "wb-advanced-memory-systems-40",
+   "title": "Advanced Memory Systems | Internal & External",
+   "category": "Computer Architecture",
+   "source": "MCQ bank",
+   "n": 40
+  },
+  {
+   "id": "wb-2-50",
+   "title": "M-Commerce & Enterprise Systems",
+   "category": "Information Systems",
+   "source": "MCQ bank",
+   "n": 50
+  },
+  {
+   "id": "wb-3-50",
+   "title": "Multimedia Technology (1-2)",
+   "category": "Multimedia",
+   "source": "MCQ bank",
+   "n": 50
+  },
+  {
+   "id": "wb-c-programming-comprehensive-50",
+   "title": "C Programming Comprehensive Quiz",
+   "category": "Programming",
+   "source": "MCQ bank",
+   "n": 50
+  },
+  {
+   "id": "wb-computer-architecture-50",
+   "title": "Computer Architecture",
+   "category": "Computer Architecture",
+   "source": "MCQ bank",
+   "n": 50
+  },
+  {
+   "id": "wb-computer-architecture-advanced-50",
+   "title": "Computer Architecture Advanced",
+   "category": "Computer Architecture",
+   "source": "MCQ bank",
+   "n": 50
+  },
+  {
+   "id": "wb-mcommerce-enterprise-50",
+   "title": "M-Commerce & Enterprise Systems",
+   "category": "Information Systems",
+   "source": "MCQ bank",
+   "n": 50
+  },
+  {
+   "id": "wb-digital-images-fundamentals-50",
+   "title": "Digital Images Fundamentals",
+   "category": "Multimedia",
+   "source": "MCQ bank",
+   "n": 50
+  },
+  {
+   "id": "wb-animation-basics-50",
+   "title": "Animation Basics",
+   "category": "Multimedia",
+   "source": "MCQ bank",
+   "n": 50
+  },
+  {
+   "id": "wb-advanced-animation-image-processing-50",
+   "title": "Advanced Animation and Image Processing",
+   "category": "Multimedia",
+   "source": "MCQ bank",
+   "n": 50
+  }
+ ],
+ "totalBanks": 115,
+ "totalQuestions": 2440,
+ "networkingQbank": {
+  "questions": 115
+ }
+}

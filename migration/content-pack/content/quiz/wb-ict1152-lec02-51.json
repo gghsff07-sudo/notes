@@ -1,0 +1,570 @@
+{
+ "id": "wb-ict1152-lec02-51",
+ "title": "Computer Architecture ICT1152 - Lecture 02: Instruction Cycle and Interrupts",
+ "category": "Computer Architecture",
+ "source": "MCQ bank",
+ "storageKey": "quizbank:wb-ict1152-lec02-51",
+ "questions": [
+  {
+   "prompt": "What is the basic function of a computer, according to the lecture?",
+   "options": [
+    "To execute programs made of instructions stored in memory",
+    "To store data permanently without ever processing it",
+    "To connect multiple I/O devices to a single display",
+    "To manage electrical power across internal components"
+   ],
+   "answer": 0,
+   "explanation": "The basic function of a computer is to execute programs, which consist of a set of instructions stored in memory."
+  },
+  {
+   "prompt": "What are the two basic steps involved in instruction processing?",
+   "options": [
+    "The processor fetches instructions, then executes each one",
+    "The processor compiles code, then links external libraries",
+    "The processor formats memory, then boots the operating system",
+    "The processor encrypts data, then transmits it over a bus"
+   ],
+   "answer": 0,
+   "explanation": "Instruction processing consists of two steps: the processor reads (fetches) instructions from memory one at a time, and then executes each instruction."
+  },
+  {
+   "prompt": "What is the term for the processing required to execute a single instruction?",
+   "options": [
+    "An instruction cycle",
+    "A memory refresh cycle",
+    "A power management cycle",
+    "A compilation cycle"
+   ],
+   "answer": 0,
+   "explanation": "Processing required for a single instruction is called an instruction cycle."
+  },
+  {
+   "prompt": "In the ADD example, what happens in the 'fetch stage' of instruction processing?",
+   "options": [
+    "Getting the instruction from memory",
+    "Performing the actual arithmetic calculation",
+    "Storing the final result back somewhere",
+    "Retrieving the operand from memory or I/O"
+   ],
+   "answer": 0,
+   "explanation": "The lecture's ADD example lists 'Getting the instruction from memory' as the fetch stage, the first step of instruction processing."
+  },
+  {
+   "prompt": "In the ADD example, what does the 'decode stage' involve?",
+   "options": [
+    "Understanding what the instruction means",
+    "Retrieving the operand from memory or I/O",
+    "Storing the result somewhere in memory",
+    "Getting the instruction from memory itself"
+   ],
+   "answer": 0,
+   "explanation": "The lecture's ADD example describes the decode stage as 'Understanding what the instruction means.'"
+  },
+  {
+   "prompt": "According to the 'How computer executes programs' diagram, where does the operating system initially load a program from?",
+   "options": [
+    "From disk memory (secondary memory) into RAM",
+    "From the CPU cache directly into the accumulator",
+    "From a remote network server into main memory",
+    "From the I/O buffers directly into the ALU"
+   ],
+   "answer": 0,
+   "explanation": "The diagram shows the operating system loads a program from Disk Memory (Secondary Memory) into RAM (Primary Memory, Main Memory)."
+  },
+  {
+   "prompt": "In the 'How computer executes programs' diagram, what happens after the 'Execute' step of the machine cycle, before checking for interrupts again?",
+   "options": [
+    "The 'Store' step saves results, then the cycle checks interrupts",
+    "The program is immediately deleted from RAM",
+    "The CPU shuts down until the next user input",
+    "The disk memory is reformatted automatically"
+   ],
+   "answer": 0,
+   "explanation": "The machine cycle diagram shows: Fetch, Decode, Execute, Store, and then the cycle checks the Interrupt decision again before the next fetch."
+  },
+  {
+   "prompt": "What does the lecture state is the basic operation of the CPU?",
+   "options": [
+    "The instruction cycle",
+    "The power supply regulation process",
+    "The disk defragmentation process",
+    "The network packet routing process"
+   ],
+   "answer": 0,
+   "explanation": "The lecture states: 'The instruction cycle is the basic operation of the CPU.'"
+  },
+  {
+   "prompt": "Which three-step cycle does the CPU repetitively perform to execute one program?",
+   "options": [
+    "Fetch, Decode, and Execute",
+    "Compile, Link, and Load",
+    "Boot, Format, and Install",
+    "Encrypt, Transmit, and Decrypt"
+   ],
+   "answer": 0,
+   "explanation": "The lecture states the CPU repetitively performs the Fetch, Decode, and Execute cycle to execute one program."
+  },
+  {
+   "prompt": "In the 'Steps in the Instruction Cycle' list, what does the Store step do?",
+   "options": [
+    "Saves results back to memory or registers, if needed",
+    "Gets the instruction from memory for processing",
+    "Interprets what the fetched instruction means",
+    "Performs the calculation or data-moving operation"
+   ],
+   "answer": 0,
+   "explanation": "The lecture defines the Store step as: 'Save results back to memory or registers,' performed if needed."
+  },
+  {
+   "prompt": "According to the 'Instruction Cycle' slide, how many main steps or sub-cycles make up the instruction cycle?",
+   "options": [
+    "Two: Fetch and Execute",
+    "Three: Fetch, Decode, and Store",
+    "Four: Fetch, Decode, Execute, and Halt",
+    "Five: Fetch, Decode, Calculate, Store, and Halt"
+   ],
+   "answer": 0,
+   "explanation": "The 'Instruction Cycle' slide states there are two steps/sub cycles: Fetch and Execute."
+  },
+  {
+   "prompt": "In the fetch-execute flow diagram (START to HALT), what happens directly after 'Fetch next instruction'?",
+   "options": [
+    "The processor moves to 'Execute instruction'",
+    "The processor immediately halts the program",
+    "The processor restarts from the START state",
+    "The processor reloads the program from disk"
+   ],
+   "answer": 0,
+   "explanation": "The diagram shows: START, then Fetch next instruction, then Execute instruction, then HALT."
+  },
+  {
+   "prompt": "During the Fetch Cycle, which register holds the address of the next instruction to be fetched?",
+   "options": [
+    "The Program Counter (PC)",
+    "The Instruction Register (IR)",
+    "The Memory Buffer Register (MBR)",
+    "The Accumulator (AC)"
+   ],
+   "answer": 0,
+   "explanation": "A register called the Program Counter (PC) holds the address of the next instruction to be fetched."
+  },
+  {
+   "prompt": "What does the processor typically do to the PC after each instruction fetch?",
+   "options": [
+    "It increments the PC, unless told otherwise",
+    "It resets the PC back to the program's start",
+    "It clears the PC completely to zero",
+    "It copies the PC value into the accumulator"
+   ],
+   "answer": 0,
+   "explanation": "The processor increments the PC after each fetch, unless told otherwise."
+  },
+  {
+   "prompt": "Where is the fetched instruction loaded during the Fetch Cycle?",
+   "options": [
+    "Into the Instruction Register (IR)",
+    "Into the Memory Address Register (MAR) only",
+    "Directly into the Arithmetic Logic Unit (ALU)",
+    "Into the I/O Buffer Register (I/OBR)"
+   ],
+   "answer": 0,
+   "explanation": "The fetched instruction is loaded into the Instruction Register (IR)."
+  },
+  {
+   "prompt": "What does an instruction contain that specifies the action the processor is to take?",
+   "options": [
+    "Bits within the fetched instruction itself",
+    "A separate configuration file stored on disk",
+    "A signal sent from an external I/O device",
+    "A value permanently hardwired into the ALU"
+   ],
+   "answer": 0,
+   "explanation": "The instruction contains bits that specify the action the processor is to take."
+  },
+  {
+   "prompt": "According to the Execute Cycle slide, what does 'Processor-memory' action refer to?",
+   "options": [
+    "Data transfer between the CPU and main memory",
+    "Data transfer between the CPU and I/O module",
+    "An arithmetic or logical operation on data",
+    "Altering the sequence of program operations"
+   ],
+   "answer": 0,
+   "explanation": "The 'Processor-memory' category refers to data transfer between the CPU and main memory."
+  },
+  {
+   "prompt": "According to the Execute Cycle slide, what does 'Processor - I/O' action refer to?",
+   "options": [
+    "Data transfer between the CPU and an I/O module",
+    "Data transfer only between the CPU and main memory",
+    "Performing arithmetic operations on stored data",
+    "Jumping to a different point in the program"
+   ],
+   "answer": 0,
+   "explanation": "The 'Processor - I/O' category refers to data transfer between the CPU and I/O module."
+  },
+  {
+   "prompt": "Which category of processor action does a 'jump' instruction belong to, according to the Execute Cycle slide?",
+   "options": [
+    "Control, which alters the sequence of operations",
+    "Data processing, which performs arithmetic operations",
+    "Processor-memory, which transfers data with memory",
+    "Processor-I/O, which transfers data with I/O modules"
+   ],
+   "answer": 0,
+   "explanation": "Control actions specify the alteration of the sequence of operations, and a jump is given as the example."
+  },
+  {
+   "prompt": "In the 'Computer Components: A Top-Level View' diagram, what does the abbreviation MBR stand for?",
+   "options": [
+    "Memory buffer register",
+    "Memory branch register",
+    "Main bus router",
+    "Machine bit register"
+   ],
+   "answer": 0,
+   "explanation": "The diagram's legend defines MBR as the memory buffer register."
+  },
+  {
+   "prompt": "In the 'Computer Components: A Top-Level View' diagram, what does I/O AR represent?",
+   "options": [
+    "Input/output address register",
+    "Input/output access router",
+    "Internal operation address register",
+    "I/O arbitration register"
+   ],
+   "answer": 0,
+   "explanation": "The diagram's legend defines I/O AR as the input/output address register."
+  },
+  {
+   "prompt": "According to the lecture, what are Registers used for within the CPU?",
+   "options": [
+    "To quickly accept, store, and transfer data and instructions",
+    "To permanently archive old programs no longer in use",
+    "To physically cool down the processor during operation",
+    "To connect the motherboard to external power supplies"
+   ],
+   "answer": 0,
+   "explanation": "Registers are used to quickly accept, store, and transfer data and instructions that are being used immediately by the CPU."
+  },
+  {
+   "prompt": "According to the PC Register explanation, what helps the PC Register decide which instruction executes next?",
+   "options": [
+    "The operating system, using scheduling algorithms",
+    "The instruction register, using its stored opcode",
+    "The accumulator, using its temporary stored value",
+    "The I/O module, using its buffered device data"
+   ],
+   "answer": 0,
+   "explanation": "The lecture states the operating system helps the PC Register decide which instruction will be executed now, according to scheduling algorithms."
+  },
+  {
+   "prompt": "According to the lecture, after the PC register allows an instruction, where is it sent?",
+   "options": [
+    "To the MAR, the memory address register",
+    "To the AC, the accumulator register directly",
+    "To the ALU for immediate arithmetic processing",
+    "To external secondary storage for archiving"
+   ],
+   "answer": 0,
+   "explanation": "The PC register allows an instruction, then sends this instruction to the MAR register, which is the memory address register."
+  },
+  {
+   "prompt": "What does the MBR register do, according to the lecture's description?",
+   "options": [
+    "It buffers the instruction, with help from the MAR",
+    "It permanently stores the operating system kernel",
+    "It calculates the next memory address to be used",
+    "It directly executes arithmetic and logic operations"
+   ],
+   "answer": 0,
+   "explanation": "With the help of the MAR register, the MBR register buffers the instruction, since MBR stands for memory buffer register."
+  },
+  {
+   "prompt": "What does the IR register tell the CPU, according to the lecture?",
+   "options": [
+    "Which instruction is currently being executed",
+    "Which memory address will be accessed next",
+    "How much power the CPU is currently consuming",
+    "Which I/O device is currently connected"
+   ],
+   "answer": 0,
+   "explanation": "The IR register is the instruction register and tells the CPU which instruction is being executed."
+  },
+  {
+   "prompt": "What does the AC (Accumulator) register help to do, according to the lecture?",
+   "options": [
+    "Temporarily store values used during processing",
+    "Permanently store the entire operating system",
+    "Directly control external input and output devices",
+    "Manage scheduling algorithms for the whole system"
+   ],
+   "answer": 0,
+   "explanation": "The AC register is the accumulator register, and it helps to temporarily store the values."
+  },
+  {
+   "prompt": "How does the lecture define a 'Hypothetical Machine'?",
+   "options": [
+    "A theoretical model of a computer used for teaching or simulation",
+    "A physical prototype computer built for real commercial use",
+    "A malfunctioning computer that needs to be repaired",
+    "A computer running entirely on quantum processing hardware"
+   ],
+   "answer": 0,
+   "explanation": "A hypothetical machine is a theoretical model of a computer designed for teaching, analysis, or simulation purposes, not for actual real-world use."
+  },
+  {
+   "prompt": "In the Hypothetical Machine's instruction format, how many bits are used for the address portion (out of 16 total bits)?",
+   "options": [
+    "12 bits are used for the address",
+    "4 bits are used for the address",
+    "8 bits are used for the address",
+    "16 bits are used for the address"
+   ],
+   "answer": 0,
+   "explanation": "The instruction format uses 4 bits (0-3) for the opcode and the remaining 12 bits (4-15) for the address."
+  },
+  {
+   "prompt": "In the Hypothetical Machine's instruction format, how many bits are used for the opcode?",
+   "options": [
+    "4 bits are used for the opcode",
+    "8 bits are used for the opcode",
+    "12 bits are used for the opcode",
+    "1 bit is used for the opcode"
+   ],
+   "answer": 0,
+   "explanation": "The instruction format diagram shows bits 0 through 3 (4 bits total) are allocated to the opcode."
+  },
+  {
+   "prompt": "What does opcode 0001 mean in the Hypothetical Machine's partial opcode list?",
+   "options": [
+    "Load AC from memory",
+    "Store AC to memory",
+    "Add to AC from memory",
+    "Jump to a new memory address"
+   ],
+   "answer": 0,
+   "explanation": "The partial list of opcodes states 0001 = Load AC from memory."
+  },
+  {
+   "prompt": "What does opcode 0010 mean in the Hypothetical Machine's partial opcode list?",
+   "options": [
+    "Store AC to memory",
+    "Load AC from memory",
+    "Add to AC from memory",
+    "Halt the current program execution"
+   ],
+   "answer": 0,
+   "explanation": "The partial list of opcodes states 0010 = Store AC to memory."
+  },
+  {
+   "prompt": "What does opcode 0101 mean in the Hypothetical Machine's partial opcode list?",
+   "options": [
+    "Add to AC from memory",
+    "Load AC from memory directly",
+    "Store AC back into memory",
+    "Subtract a value from the AC"
+   ],
+   "answer": 0,
+   "explanation": "The partial list of opcodes states 0101 = Add to AC from memory."
+  },
+  {
+   "prompt": "In the Program Instruction Format diagram, what does Part 2 (the Operation Code) tell the Control Unit?",
+   "options": [
+    "Which operation to perform",
+    "Where the data is physically stored",
+    "How much power the operation requires",
+    "Which register holds the final result"
+   ],
+   "answer": 0,
+   "explanation": "Part 2, the OPCODE, is described as being for the Control Unit, indicating which operation to perform."
+  },
+  {
+   "prompt": "In the Program Instruction Format diagram, what is Part 3 (the Operand) used for?",
+   "options": [
+    "For the ALU, indicating the data operation to be performed",
+    "For the Control Unit, indicating which opcode to decode",
+    "For the addressing mode rule applied to the operand",
+    "For storing the entire instruction cycle's execution log"
+   ],
+   "answer": 0,
+   "explanation": "Part 3, the OPERAND, is described as being for the ALU, related to the data operation to be performed."
+  },
+  {
+   "prompt": "In the worked example where instructions and data are 16 bits long with 4 bits for the opcode, how many different opcodes are possible?",
+   "options": [
+    "16 different opcodes (since 2^4 = 16)",
+    "4 different opcodes (since 4 bits equals 4)",
+    "256 different opcodes (since 2^8 = 256)",
+    "12 different opcodes (matching the address bits)"
+   ],
+   "answer": 0,
+   "explanation": "With 4 bits for the opcode, the number of different opcodes is 2^4 = 16."
+  },
+  {
+   "prompt": "In the worked example with 12 bits allocated for the address, how many directly addressable memory locations are possible?",
+   "options": [
+    "4096 locations, or 4K (since 2^12 = 4096)",
+    "16 locations (matching the number of opcodes)",
+    "1024 locations, or 1K (since 2^10 = 1024)",
+    "65536 locations (since 2^16 = 65536)"
+   ],
+   "answer": 0,
+   "explanation": "With 12 bits for the address, the number of directly addressable memory locations is 2^12 = 4096 (4K)."
+  },
+  {
+   "prompt": "In the Program Execution example, what is the first instruction (1940) at address 300 interpreted as doing?",
+   "options": [
+    "Loading the AC (accumulator) from memory",
+    "Storing the AC (accumulator) into memory",
+    "Adding a value to the AC from memory",
+    "Jumping the program counter to a new address"
+   ],
+   "answer": 0,
+   "explanation": "Instruction 1940 has opcode 1 (0001), which means Load AC (accumulator) from memory; the leftmost digit 1 identifies this opcode."
+  },
+  {
+   "prompt": "In the Program Execution example, what is the second instruction (5941) at address 301 interpreted as doing?",
+   "options": [
+    "Adding the contents of memory location 941 to the AC",
+    "Loading the AC directly from memory location 941",
+    "Storing the current AC value into memory location 941",
+    "Fetching a brand-new instruction from location 941"
+   ],
+   "answer": 0,
+   "explanation": "Instruction 5941 has opcode 5 (0101), meaning Add to AC from memory; it adds the old AC contents to the contents of location 941."
+  },
+  {
+   "prompt": "In the Program Execution example, what is the third instruction (2941) at address 302 interpreted as doing?",
+   "options": [
+    "Storing the contents of the AC into memory location 941",
+    "Loading memory location 941 into the AC register",
+    "Adding memory location 941's contents to the AC",
+    "Halting the program immediately after this instruction"
+   ],
+   "answer": 0,
+   "explanation": "Instruction 2941 has opcode 2 (0010), meaning Store AC to memory, so the AC's contents are stored into location 941."
+  },
+  {
+   "prompt": "In the hexadecimal Program Execution example, what values are initially stored at memory locations 940 and 941 respectively?",
+   "options": [
+    "940 holds 0003 and 941 holds 0002",
+    "940 holds 0002 and 941 holds 0003",
+    "940 holds 1940 and 941 holds 5941",
+    "940 holds 0005 and 941 holds 0000"
+   ],
+   "answer": 0,
+   "explanation": "In the example table, memory location 940 initially contains 0003 and memory location 941 initially contains 0002."
+  },
+  {
+   "prompt": "In the hexadecimal Program Execution example, after all three instructions run, what final value is stored in memory location 941?",
+   "options": [
+    "0005, the sum of the original 0003 and 0002",
+    "0002, unchanged from its original value",
+    "0003, matching the value from location 940",
+    "1940, the first instruction's raw hex value"
+   ],
+   "answer": 0,
+   "explanation": "After loading AC with 003 from location 940 and adding the 002 from location 941, the AC becomes 005, which is then stored back into location 941."
+  },
+  {
+   "prompt": "In the six-step Program Execution walkthrough, what happens in Step 4?",
+   "options": [
+    "The old AC contents and location 941's contents are added",
+    "The first instruction is loaded into the IR and PC increments",
+    "The next instruction is fetched from location 301",
+    "The contents of the AC are stored back into location 941"
+   ],
+   "answer": 0,
+   "explanation": "Step 4 states: the old contents of the AC and the contents of location 941 are added, and the result is stored in the AC."
+  },
+  {
+   "prompt": "In the six-step Program Execution walkthrough, what happens in the final Step 6?",
+   "options": [
+    "The contents of the AC are stored into location 941",
+    "The first instruction is fetched from address 300",
+    "The PC is loaded with the address 300 to begin",
+    "The AC and location 941's values are added together"
+   ],
+   "answer": 0,
+   "explanation": "Step 6 states: the contents of the AC are stored in location 941."
+  },
+  {
+   "prompt": "According to the register definitions given in the lecture, what does MAR (Memory Address Register) hold?",
+   "options": [
+    "The address in memory to read from or write to",
+    "The current instruction that is actively executing",
+    "The result of the most recent arithmetic operation",
+    "The address of the next instruction to be fetched"
+   ],
+   "answer": 0,
+   "explanation": "MAR, the Memory Address Register, holds the address in memory to read from or write to."
+  },
+  {
+   "prompt": "In the 'Fetch execute cycle steps' diagram, what happens immediately after the PC's address is copied to the MAR via the address bus?",
+   "options": [
+    "The instruction at that address is copied into the MDR",
+    "The instruction is immediately decoded and executed",
+    "The PC value is incremented to the next address",
+    "The instruction is copied directly into the CIR"
+   ],
+   "answer": 0,
+   "explanation": "According to the diagram, after the address is copied to the MAR, the instruction at that address is copied into the MDR temporarily."
+  },
+  {
+   "prompt": "In the 'Fetch execute cycle steps' diagram, what is the final step in the cycle before it repeats?",
+   "options": [
+    "The PC value is incremented, pointing to the next instruction",
+    "The instruction in the MDR is placed into the CIR",
+    "The address is copied to the MAR via the address bus",
+    "The instruction is decoded and then executed"
+   ],
+   "answer": 0,
+   "explanation": "The final step shown is: the value in the PC is incremented, pointing to the next instruction to be fetched, which loops back to the start."
+  },
+  {
+   "prompt": "In the Instruction Cycle State Diagram, what does 'Instruction address calculation' determine?",
+   "options": [
+    "The address of the next instruction to be executed",
+    "The address of an operand referenced in memory",
+    "The type of operation the current instruction performs",
+    "Whether an I/O operation needs to be specified"
+   ],
+   "answer": 0,
+   "explanation": "Instruction address calculation (iac) determines the address of the next instruction to be executed."
+  },
+  {
+   "prompt": "In the Instruction Cycle State Diagram, what does 'Instruction operation decoding' analyze?",
+   "options": [
+    "The type of operation to perform and the operand(s) to use",
+    "The physical address in memory to store the final result",
+    "How many times the operand should be fetched",
+    "Whether the current instruction requires an I/O operation"
+   ],
+   "answer": 0,
+   "explanation": "Instruction operation decoding analyzes the instruction to determine the type of operation to be performed and operand(s) to be used."
+  },
+  {
+   "prompt": "In the Instruction Cycle State Diagram example, if each instruction is 16 bits long and memory is organized into 16-bit words, what is added to the previous address for instruction address calculation?",
+   "options": [
+    "Add 1 to the previous address",
+    "Add 2 to the previous address",
+    "Add 4 to the previous address",
+    "Add 16 to the previous address"
+   ],
+   "answer": 0,
+   "explanation": "If each instruction is 16 bits long and memory is organized into 16-bit words, then 1 is added to the previous address."
+  },
+  {
+   "prompt": "In the Instruction Cycle State Diagram example, if memory is organized as individually addressable 8-bit bytes instead, what is added to the previous address?",
+   "options": [
+    "Add 2 to the previous address",
+    "Add 1 to the previous address",
+    "Add 8 to the previous address",
+    "Add 16 to the previous address"
+   ],
+   "answer": 0,
+   "explanation": "If memory is organized as individually addressable 8-bit bytes, then 2 is added to the previous address (since each 16-bit instruction spans two 8-bit bytes)."
+  }
+ ]
+}

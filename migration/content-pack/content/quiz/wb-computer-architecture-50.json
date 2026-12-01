@@ -1,0 +1,559 @@
+{
+ "id": "wb-computer-architecture-50",
+ "title": "Computer Architecture",
+ "category": "Computer Architecture",
+ "source": "MCQ bank",
+ "storageKey": "quizbank:wb-computer-architecture-50",
+ "questions": [
+  {
+   "prompt": "What does computer architecture describe?",
+   "options": [
+    "How the computer does it",
+    "What the computer does",
+    "The physical components",
+    "The power supply"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which component is NOT part of the CPU?",
+   "options": [
+    "Control Unit",
+    "Main Memory",
+    "ALU",
+    "Registers"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the key characteristic of a bus?",
+   "options": [
+    "Point-to-point connection",
+    "Wireless transmission",
+    "Shared transmission medium",
+    "Dedicated lines only"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many key concepts does Von Neumann Architecture have?",
+   "options": [
+    "2",
+    "5",
+    "3",
+    "4"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which register holds the address of the next instruction?",
+   "options": [
+    "IR",
+    "MAR",
+    "PC",
+    "AC"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the first step in the instruction cycle?",
+   "options": [
+    "Execute",
+    "Decode",
+    "Fetch",
+    "Store"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which is NOT a class of interrupts?",
+   "options": [
+    "Program",
+    "Network",
+    "Timer",
+    "I/O"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does DMA stand for?",
+   "options": [
+    "Digital Memory Array",
+    "Direct Memory Access",
+    "Dynamic Memory Allocation",
+    "Data Management Access"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which bus carries source and destination information?",
+   "options": [
+    "Data Bus",
+    "Address Bus",
+    "Control Bus",
+    "Power Bus"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is a core in a multicore computer?",
+   "options": [
+    "The motherboard",
+    "Individual processing unit on chip",
+    "The cache memory",
+    "System bus"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which component performs arithmetic and logical operations?",
+   "options": [
+    "Control Unit",
+    "Memory",
+    "ALU",
+    "I/O Module"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does MAR stand for?",
+   "options": [
+    "Memory Access Register",
+    "Memory Address Register",
+    "Main Accumulator Register",
+    "Memory Array Register"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many main functions does a computer have?",
+   "options": [
+    "3",
+    "5",
+    "4",
+    "6"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which is NOT a computer function?",
+   "options": [
+    "Data Processing",
+    "Control",
+    "Compilation",
+    "Data Storage"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What happens when two devices transmit on a bus simultaneously?",
+   "options": [
+    "Signals will overlap",
+    "They take turns automatically",
+    "One gets priority",
+    "Both succeed"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which cache level is closest to the CPU core?",
+   "options": [
+    "L3",
+    "L2",
+    "L1",
+    "L4"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does IR register contain?",
+   "options": [
+    "Memory address",
+    "Next instruction address",
+    "Current instruction being executed",
+    "I/O data"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which I/O technique allows data transfer without CPU involvement?",
+   "options": [
+    "Programmed I/O",
+    "Interrupt Driven I/O",
+    "Direct Memory Access",
+    "Polling"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the width of a data bus determined by?",
+   "options": [
+    "Clock speed",
+    "Number of lines",
+    "Voltage level",
+    "Cable length"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which interrupt has the highest priority in the lecture example?",
+   "options": [
+    "Printer",
+    "Disk",
+    "Communication",
+    "Timer"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the Control Unit do?",
+   "options": [
+    "Stores data",
+    "Controls CPU operation",
+    "Performs calculations",
+    "Manages memory"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In Von Neumann Architecture, where are instructions stored?",
+   "options": [
+    "Separate instruction memory",
+    "Cache only",
+    "Single read-write memory with data",
+    "ROM only"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the purpose of the accumulator (AC) register?",
+   "options": [
+    "Store addresses",
+    "Temporarily store values",
+    "Control I/O",
+    "Fetch instructions"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which bus is bi-directional?",
+   "options": [
+    "Address Bus",
+    "Data Bus",
+    "Control Bus",
+    "All buses"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is checked at the end of each instruction cycle?",
+   "options": [
+    "Memory status",
+    "Cache hits",
+    "Interrupts",
+    "Bus availability"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which execute cycle category involves jumping to another instruction?",
+   "options": [
+    "Data Processing",
+    "Control",
+    "Processor-Memory",
+    "Processor-I/O"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does synchronous timing use?",
+   "options": [
+    "Random signals",
+    "A clock signal",
+    "Asynchronous events",
+    "Manual triggers"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What problem occurs with single bus architecture at high speeds?",
+   "options": [
+    "Too much power usage",
+    "Synchronization difficulties",
+    "Overheating",
+    "Data loss"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which is an advantage of point-to-point interconnection?",
+   "options": [
+    "Lower cost",
+    "Simpler design",
+    "Lower latency",
+    "More compatibility"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does a multiplexed bus do?",
+   "options": [
+    "Connects multiple CPUs",
+    "Uses same lines for multiple purposes",
+    "Only carries data",
+    "Increases speed"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In centralized bus arbitration, what controls bus access?",
+   "options": [
+    "Each module independently",
+    "Multiple controllers",
+    "Single hardware device",
+    "Operating system only"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the main advantage of interrupts?",
+   "options": [
+    "Simpler programming",
+    "Increased CPU efficiency",
+    "Reduced power consumption",
+    "Faster memory"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which is NOT a step in the interrupt cycle?",
+   "options": [
+    "Save context",
+    "Compile code",
+    "Restore context",
+    "Service interrupt"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does nested interrupt processing involve?",
+   "options": [
+    "Sequential handling",
+    "Priority-based interruption",
+    "Disabling all interrupts",
+    "Batch processing"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which component connects major computer components?",
+   "options": [
+    "Cache",
+    "System Bus",
+    "Register",
+    "Motherboard only"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is a PCB in computer systems?",
+   "options": [
+    "Program Control Block",
+    "Printed Circuit Board",
+    "Processor Cache Buffer",
+    "Primary Communication Bus"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How is execution performed in Von Neumann Architecture?",
+   "options": [
+    "Parallel always",
+    "Random order",
+    "Sequential fashion",
+    "Circular pattern"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What happens to PC after fetching an instruction?",
+   "options": [
+    "It resets to zero",
+    "It increments",
+    "It decrements",
+    "It stays same"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which is a disadvantage of multiplexed buses?",
+   "options": [
+    "Uses more lines",
+    "Slower speed",
+    "Complex circuitry needed",
+    "Cannot carry data"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does I/OAR specify?",
+   "options": [
+    "Memory location",
+    "Particular I/O device",
+    "Instruction address",
+    "Cache level"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which register buffers data to/from memory?",
+   "options": [
+    "PC",
+    "IR",
+    "MBR",
+    "AC"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the main board in a computer called?",
+   "options": [
+    "Circuit board",
+    "Motherboard",
+    "Expansion board",
+    "Logic board"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In programmed I/O, what does the processor do?",
+   "options": [
+    "Works on other tasks",
+    "Waits and checks I/O status",
+    "Uses interrupts",
+    "Transfers to DMA"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What generates a timer interrupt?",
+   "options": [
+    "I/O controller",
+    "External device",
+    "Timer within processor",
+    "Memory"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which typically has more lines in a system bus?",
+   "options": [
+    "Usually 5-10 lines",
+    "About 20 lines",
+    "Fifty to hundreds of lines",
+    "Exactly 32 lines"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is computer organization concerned with?",
+   "options": [
+    "What computer does",
+    "Operational units and interconnections",
+    "Software design",
+    "User interface"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which memory is faster?",
+   "options": [
+    "Main memory",
+    "Hard disk",
+    "Cache memory",
+    "ROM"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What determines maximum memory capacity?",
+   "options": [
+    "Data bus width",
+    "Address bus width",
+    "Control bus width",
+    "Cache size"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which handles interrupt in sequential method?",
+   "options": [
+    "By priority only",
+    "Disables interrupts during processing",
+    "Multiple simultaneous",
+    "Random selection"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does asynchronous timing NOT use?",
+   "options": [
+    "Event dependencies",
+    "Clock signal",
+    "Previous event triggers",
+    "Sequential events"
+   ],
+   "answer": 1,
+   "explanation": ""
+  }
+ ]
+}

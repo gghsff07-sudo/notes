@@ -1,0 +1,110 @@
+{
+ "players": [
+  {
+   "slug": "stack-operations",
+   "title": "Stack operations",
+   "kind": "stack"
+  },
+  {
+   "slug": "queue-operations",
+   "title": "Queue operations",
+   "kind": "queue"
+  },
+  {
+   "slug": "tree-terminology",
+   "title": "Tree terminology explorer",
+   "kind": "terminology"
+  },
+  {
+   "slug": "traversal-trainer",
+   "title": "Traversal trainer",
+   "kind": "bstTraversal"
+  },
+  {
+   "slug": "tree-traversals",
+   "title": "Tree traversal trace",
+   "kind": "traversalPlayer"
+  },
+  {
+   "slug": "notation-builder",
+   "title": "Prefix · infix · postfix builder",
+   "kind": "notationPlayer"
+  },
+  {
+   "slug": "postfix-evaluation",
+   "title": "Postfix evaluation",
+   "kind": "postfixEval"
+  },
+  {
+   "slug": "infix-to-postfix",
+   "title": "Infix → postfix (shunting yard)",
+   "kind": "infixPostfix"
+  },
+  {
+   "slug": "bst-builder",
+   "title": "BST builder",
+   "kind": "bst"
+  },
+  {
+   "slug": "bst-delete",
+   "title": "BST deletion playground",
+   "kind": "bstDelete"
+  },
+  {
+   "slug": "avl-tree",
+   "title": "AVL tree builder",
+   "kind": "avlTree"
+  },
+  {
+   "slug": "avl-rotations",
+   "title": "AVL rotations",
+   "kind": "avlRotations"
+  },
+  {
+   "slug": "avl-rotation-cases",
+   "title": "AVL rotation cases",
+   "kind": "avlCases"
+  },
+  {
+   "slug": "avl-insert",
+   "title": "AVL insert trace",
+   "kind": "avlInsert"
+  },
+  {
+   "slug": "avl-compare",
+   "title": "BST vs AVL comparison",
+   "kind": "avlCompare"
+  },
+  {
+   "slug": "sorting",
+   "title": "Sorting algorithms",
+   "kind": "sorting"
+  },
+  {
+   "slug": "hash-table",
+   "title": "Hash table",
+   "kind": "hash"
+  },
+  {
+   "slug": "linked-list-insert",
+   "title": "Linked list operations",
+   "kind": "linkedList"
+  },
+  {
+   "slug": "circular-queue",
+   "title": "Circular queue",
+   "kind": "circularQueue"
+  },
+  {
+   "slug": "ppc",
+   "title": "Production possibility curve",
+   "kind": "ppc"
+  },
+  {
+   "slug": "parabola",
+   "title": "Parabola explorer",
+   "kind": "parabola"
+  }
+ ],
+ "note": "Step/animation algorithms live in new-web-lib/assets/js/{viz,steps,tree,econ}.js - port them as React components (plan phase P9)."
+}

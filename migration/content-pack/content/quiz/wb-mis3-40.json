@@ -1,0 +1,449 @@
+{
+ "id": "wb-mis3-40",
+ "title": "Using Information Systems to Achieve Competitive Advantage - Lecture 03",
+ "category": "Management Information Systems",
+ "source": "MCQ bank",
+ "storageKey": "quizbank:wb-mis3-40",
+ "questions": [
+  {
+   "prompt": "The technical definition describes an organization as a stable, formal social structure that:",
+   "options": [
+    "Takes resources from the environment and processes them to produce outputs",
+    "Only manages employee schedules",
+    "Exists independently of any environment",
+    "Has no internal rules or procedures"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "The behavioral definition describes an organization as a collection of:",
+   "options": [
+    "Machines and physical assets only",
+    "Rights, privileges, obligations, and responsibilities delicately balanced over time",
+    "Marketing campaigns and advertisements",
+    "Government regulations only"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following is listed as a feature of organizations?",
+   "options": [
+    "Use of hierarchical structure",
+    "Absence of any rules",
+    "Complete independence from culture",
+    "No accountability mechanisms"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Organizational routines are also known as:",
+   "options": [
+    "Standard Operating Procedures",
+    "Business Intelligence reports",
+    "Marketing plans",
+    "Executive dashboards"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Routines are best described as:",
+   "options": [
+    "Random guesses used when no procedure exists",
+    "Precise rules, procedures, and practices developed to cope with expected situations",
+    "Informal employee opinions",
+    "One-time-only decisions"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "According to the lecture, a business process is a:",
+   "options": [
+    "Single isolated task",
+    "Collection of routines",
+    "Type of hardware",
+    "Marketing strategy only"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "According to the lecture, a business firm is a:",
+   "options": [
+    "Collection of business processes",
+    "Single routine",
+    "Government agency",
+    "Type of information system"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Organizational politics arise from:",
+   "options": [
+    "Divergent viewpoints leading to political struggle, competition, and conflict",
+    "Complete agreement among all employees",
+    "The absence of management",
+    "External government mandates only"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Political resistance within organizations tends to:",
+   "options": [
+    "Accelerate organizational change",
+    "Greatly hamper organizational change",
+    "Have no effect on change",
+    "Only affect small organizations"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Organizational culture encompasses assumptions about:",
+   "options": [
+    "What products the organization should produce, how, where, and for whom",
+    "Only the company's financial statements",
+    "Only the organization's logo and branding",
+    "Only employee salaries"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "The relationship between organizations and their environments is described as:",
+   "options": [
+    "One-directional, with only the environment affecting the organization",
+    "Reciprocal, with organizations open to and dependent on the environment",
+    "Nonexistent",
+    "Only relevant to government organizations"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "According to the lecture, environments generally change:",
+   "options": [
+    "Slower than organizations",
+    "Faster than organizations",
+    "At the exact same pace as organizations",
+    "Only during economic recessions"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "A disruptive technology is one that:",
+   "options": [
+    "Has no significant impact on any industry",
+    "Brings about sweeping change to businesses, industries, and markets",
+    "Only affects government agencies",
+    "Is limited to internal company use"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the context of disruptive technologies, 'first movers' refers to:",
+   "options": [
+    "Firms with the size and resources to capitalize on the technology",
+    "The inventors of disruptive technologies",
+    "Late adopters of technology",
+    "Companies that resist new technology"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which organizational structure is typically associated with a small start-up business?",
+   "options": [
+    "Entrepreneurial structure",
+    "Divisionalized bureaucracy",
+    "Professional bureaucracy",
+    "Machine bureaucracy"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which organizational structure is typically associated with Fortune 500 firms like General Motors?",
+   "options": [
+    "Entrepreneurial structure",
+    "Adhocracy",
+    "Divisionalized bureaucracy",
+    "Professional bureaucracy"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which organizational structure is typically associated with law firms, school systems, and hospitals?",
+   "options": [
+    "Machine bureaucracy",
+    "Professional bureaucracy",
+    "Entrepreneurial structure",
+    "Adhocracy"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which organizational structure is typically associated with consulting firms?",
+   "options": [
+    "Adhocracy",
+    "Machine bureaucracy",
+    "Divisionalized bureaucracy",
+    "Entrepreneurial structure"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Information technology helps firms contract in size mainly by:",
+   "options": [
+    "Increasing transaction costs",
+    "Reducing transaction costs, the cost of participating in markets",
+    "Eliminating all need for suppliers",
+    "Increasing the number of required employees"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "IT is said to flatten organizations mainly because:",
+   "options": [
+    "Decision making is pushed to lower levels and fewer managers are needed",
+    "It increases the number of management layers",
+    "It eliminates all decision-making authority",
+    "It requires more supervisors per employee"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "In postindustrial organizations, authority increasingly relies on:",
+   "options": [
+    "Formal positions only",
+    "Knowledge and competence rather than formal positions",
+    "Seniority alone",
+    "Physical strength"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "According to the lecture, the most common reason for the failure of large information system projects is:",
+   "options": [
+    "Lack of funding",
+    "Organizational and political resistance to change",
+    "Insufficient hardware",
+    "Poor internet connectivity"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "The Internet's impact on organizations includes increasing the accessibility, storage, and distribution of:",
+   "options": [
+    "Information and knowledge",
+    "Physical inventory only",
+    "Office furniture",
+    "Paper documents only"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "In Porter's Five Forces Model, which force relates to barriers to entry such as economies of scale and patent rights?",
+   "options": [
+    "Bargaining power of suppliers",
+    "Threat of new entrants",
+    "Threat of substitutes",
+    "Rivalry among existing competitors"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In Porter's Five Forces Model, the threat of substitutes depends on factors such as price and:",
+   "options": [
+    "Switching cost",
+    "Government tax policy only",
+    "Number of employees",
+    "Office location"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which factor influences the bargaining power of customers/buyers in Porter's model?",
+   "options": [
+    "Buyers' knowledge of alternative products",
+    "The firm's internal culture",
+    "The firm's organizational structure",
+    "The firm's routines"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which factor influences the bargaining power of suppliers in Porter's model?",
+   "options": [
+    "Number of suppliers and their market share",
+    "Customer income level",
+    "Product variety offered to customers",
+    "Buyer price sensitivity"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Using information systems to produce products at a lower price than competitors while enhancing quality is called:",
+   "options": [
+    "Product differentiation",
+    "Low-cost leadership",
+    "Focus on market niche",
+    "Customer intimacy"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Using information systems to enable a focused strategy on a single market segment is called:",
+   "options": [
+    "Low-cost leadership",
+    "Focus on market niche",
+    "Product differentiation",
+    "Supplier bargaining"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Using information systems to develop strong ties and loyalty with customers and suppliers is called:",
+   "options": [
+    "Customer and supplier intimacy",
+    "Threat of new entrants",
+    "Market niche focus",
+    "Low-cost leadership"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "According to the lecture, the Internet's impact on customers' bargaining power is that it:",
+   "options": [
+    "Shifts bargaining power to customers through availability of global price and product information",
+    "Eliminates customer bargaining power entirely",
+    "Has no impact on bargaining power",
+    "Shifts bargaining power exclusively to suppliers"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "The Internet's impact on the threat of new entrants is that it:",
+   "options": [
+    "Increases barriers to entry significantly",
+    "Reduces barriers to entry, such as the need for a sales force or physical assets",
+    "Has no effect on new entrants",
+    "Only affects entrants in the technology sector"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "According to Porter, competitive advantage arises out of:",
+   "options": [
+    "Government regulation alone",
+    "The way firms organize themselves and perform their activities",
+    "Random market fluctuations",
+    "Pure luck"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In Porter's Value Chain Analysis, receiving, storing, and stock control of raw materials falls under:",
+   "options": [
+    "Inbound Logistics",
+    "Outbound Logistics",
+    "Marketing & Sales",
+    "Procurement"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "In Porter's Value Chain Analysis, storing, testing, packaging, and distribution of finished goods falls under:",
+   "options": [
+    "Inbound Logistics",
+    "Operations",
+    "Outbound Logistics",
+    "After Sales Services"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "In Porter's Value Chain Analysis, which activity involves conversion of input to finished goods?",
+   "options": [
+    "Operations",
+    "Procurement",
+    "Marketing & Sales",
+    "Human Resources"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Firm Infrastructure, as a support activity in Porter's Value Chain, includes:",
+   "options": [
+    "Structure, culture, management planning, and finance",
+    "Only raw material storage",
+    "Only product packaging",
+    "Only sales promotions"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "A value web, as described in the lecture, is best defined as:",
+   "options": [
+    "A single firm's internal value chain only",
+    "A collection of independent firms using IT to coordinate their value chains to collectively produce a product or service",
+    "A government regulatory framework",
+    "A type of transaction processing system"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Compared to the traditional value chain, the value web is described as:",
+   "options": [
+    "More rigid and linear",
+    "More customer driven and less linear",
+    "Entirely independent of customer needs",
+    "Only applicable to manufacturing firms"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following is a challenge posed by strategic information systems, according to the lecture?",
+   "options": [
+    "Sustaining Competitive Advantage",
+    "Reducing employee headcount",
+    "Increasing barriers to entry only",
+    "Eliminating organizational culture"
+   ],
+   "answer": 0,
+   "explanation": ""
+  }
+ ]
+}

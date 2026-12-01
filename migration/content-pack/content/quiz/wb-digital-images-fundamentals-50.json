@@ -1,0 +1,559 @@
+{
+ "id": "wb-digital-images-fundamentals-50",
+ "title": "Digital Images Fundamentals",
+ "category": "Multimedia",
+ "source": "MCQ bank",
+ "storageKey": "quizbank:wb-digital-images-fundamentals-50",
+ "questions": [
+  {
+   "prompt": "What is a digital image composed of?",
+   "options": [
+    "Picture elements or pixels",
+    "Vector points only",
+    "Analog signals",
+    "Continuous wave patterns"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does a pixel represent in a digital image?",
+   "options": [
+    "A vector line",
+    "One point of information",
+    "An entire image section",
+    "A color palette"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What components make up a digital image data file?",
+   "options": [
+    "Only pixel data",
+    "Header and pixel matrix",
+    "Vectors and curves",
+    "Compressed algorithms only"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does PPI stand for in image resolution?",
+   "options": [
+    "Pictures Per Inch",
+    "Pixels Per Inch",
+    "Points Per Image",
+    "Pixel Placement Index"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the aspect ratio of standard displays?",
+   "options": [
+    "16:9",
+    "4:3",
+    "16:10",
+    "21:9"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many pixels are in a 1600x1200 resolution image?",
+   "options": [
+    "1,920,000 pixels",
+    "2,800,000 pixels",
+    "1,600,000 pixels",
+    "2,400,000 pixels"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does higher image resolution mean?",
+   "options": [
+    "Fewer pixels per inch",
+    "More pixels per inch",
+    "Larger file compression",
+    "Lower quality images"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "In a 1-bit monochrome image, what can each pixel represent?",
+   "options": [
+    "256 colors",
+    "16 colors",
+    "4 colors",
+    "2 values only"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many gray levels can an 8-bit grayscale image represent?",
+   "options": [
+    "128 levels",
+    "256 levels",
+    "512 levels",
+    "64 levels"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does RGB stand for in color models?",
+   "options": [
+    "Red Green Blue",
+    "Real Graphic Bitmap",
+    "Raster Grid Base",
+    "Render Generate Build"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many colors can a 24-bit color image support?",
+   "options": [
+    "256 colors",
+    "65,536 colors",
+    "16,777,216 colors",
+    "1,024 colors"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the purpose of an alpha channel in images?",
+   "options": [
+    "Color correction",
+    "Transparency effects",
+    "File compression",
+    "Resolution scaling"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many bytes represent each pixel in a 24-bit color image?",
+   "options": [
+    "One byte",
+    "Two bytes",
+    "Three bytes",
+    "Four bytes"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is image bit depth?",
+   "options": [
+    "Image file size",
+    "Total number of colors",
+    "Pixel dimensions",
+    "Compression ratio"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What happens to file size as bit depth increases?",
+   "options": [
+    "It decreases significantly",
+    "It remains constant",
+    "It increases",
+    "It depends on resolution only"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What are bitmap images comprised of?",
+   "options": [
+    "Mathematical equations",
+    "Dots called pixels",
+    "Vector paths",
+    "Continuous curves"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How are bitmap images organized?",
+   "options": [
+    "Random distribution",
+    "Grid arrangement",
+    "Circular pattern",
+    "Hierarchical tree"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does editing pixels in a bitmap involve?",
+   "options": [
+    "Changing mathematical formulas",
+    "Changing color, shade and brightness",
+    "Redrawing vector paths",
+    "Adjusting curve points"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How do vector graphics describe images?",
+   "options": [
+    "Using pixel grids",
+    "Using lines and curves",
+    "Using color gradients only",
+    "Using bitmap arrays"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What determines a leaf's color in vector graphics?",
+   "options": [
+    "Pixel density",
+    "Stroke and fill colors",
+    "Bit depth",
+    "Resolution settings"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which type of graphic resizes better?",
+   "options": [
+    "Bitmap images",
+    "Vector graphics",
+    "Both resize equally",
+    "Neither can resize"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which graphics type usually requires less storage space?",
+   "options": [
+    "Bitmap images",
+    "Raster images",
+    "Vector graphics",
+    "All require equal space"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is easier to edit in vector graphics compared to bitmaps?",
+   "options": [
+    "Individual pixels",
+    "Color gradients",
+    "Objects",
+    "File headers"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is rasterization?",
+   "options": [
+    "Converting pixels to vectors",
+    "Converting vector graphics to raster images",
+    "Compressing image files",
+    "Increasing resolution"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is vectorization also known as?",
+   "options": [
+    "Pixelation",
+    "Rasterization",
+    "Tracing",
+    "Compression"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does vectorization convert?",
+   "options": [
+    "Vectors to bitmaps",
+    "Bitmaps to vector images",
+    "Colors to grayscale",
+    "High to low resolution"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What advantage do vector shapes provide over bitmaps?",
+   "options": [
+    "Better compression",
+    "Scale without quality loss",
+    "Faster rendering",
+    "Smaller initial size only"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does digitization imply about digital images?",
+   "options": [
+    "Perfect representation",
+    "Exact duplication",
+    "Approximation of real scenes",
+    "Infinite detail"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What information does a digital image header contain?",
+   "options": [
+    "Pixel colors only",
+    "Format information",
+    "Compression algorithms",
+    "Display settings"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What factors affect image file size?",
+   "options": [
+    "Pixel count only",
+    "Format type only",
+    "Pixel count, color depth and format",
+    "Resolution only"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "In a 2-bit pixel, what does value 00 typically represent?",
+   "options": [
+    "White",
+    "Light grey",
+    "Grey",
+    "Black"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "In a 2-bit pixel, what does value 11 typically represent?",
+   "options": [
+    "Black",
+    "Grey",
+    "Light grey",
+    "White"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "What range of values can each color have in RGB?",
+   "options": [
+    "0 to 100",
+    "0 to 128",
+    "0 to 255",
+    "0 to 512"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "How many bits represent each color in a 24-bit RGB image?",
+   "options": [
+    "4 bits",
+    "6 bits",
+    "8 bits",
+    "12 bits"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is a RAW image?",
+   "options": [
+    "Compressed image",
+    "Edited photograph",
+    "Maximum image information when photo is taken",
+    "Low resolution image"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What are bitmap images also called?",
+   "options": [
+    "Vector images",
+    "Raster images",
+    "SVG images",
+    "EPS images"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is a two-dimensional array of pixel values called?",
+   "options": [
+    "Vector graphic",
+    "Bitmap image",
+    "Scalable graphic",
+    "Path illustration"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "At what size will a 1600x1200 pixel image at 200 PPI print?",
+   "options": [
+    "16 x 12 inches",
+    "8 x 6 inches",
+    "12 x 9 inches",
+    "4 x 3 inches"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the common resolution format 640x480 measured in?",
+   "options": [
+    "Inches",
+    "Centimeters",
+    "Pixels",
+    "Points"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does aspect ratio calculate?",
+   "options": [
+    "File size to resolution",
+    "Height to width",
+    "Columns divided by rows",
+    "Bit depth to pixels"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which displays use 16:9 aspect ratio?",
+   "options": [
+    "Standard displays",
+    "Wide-screen displays",
+    "Mobile displays only",
+    "Print displays"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What happens when bitmap images are viewed at correct resolution?",
+   "options": [
+    "Pixels appear separated",
+    "Dots fit together like mosaic tiles",
+    "Image becomes blurry",
+    "Colors become inverted"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What do vector graphics include for each element?",
+   "options": [
+    "Pixel coordinates only",
+    "Color and position information",
+    "Bit depth data",
+    "Compression ratios"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "How is a leaf's outline described in vector graphics?",
+   "options": [
+    "By pixel arrangement",
+    "By series of points",
+    "By color values",
+    "By bit depth"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What are the two main categories of graphics?",
+   "options": [
+    "Digital and analog",
+    "Bitmap and vector",
+    "Color and grayscale",
+    "Compressed and uncompressed"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What value might a dark pixel have in 8-bit grayscale?",
+   "options": [
+    "230",
+    "128",
+    "10",
+    "255"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What value might a bright pixel have in 8-bit grayscale?",
+   "options": [
+    "10",
+    "50",
+    "100",
+    "230"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "Why are 24-bit color images stored as 32-bit images?",
+   "options": [
+    "For better compression",
+    "For extra byte storing alpha value",
+    "For faster processing",
+    "For color correction"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is compositing in graphics?",
+   "options": [
+    "Color correction",
+    "File compression",
+    "Overlapping several objects",
+    "Resolution adjustment"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does higher resolution result in?",
+   "options": [
+    "Smaller file size",
+    "Lower quality image",
+    "High-quality image",
+    "Faster loading time"
+   ],
+   "answer": 2,
+   "explanation": ""
+  }
+ ]
+}

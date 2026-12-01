@@ -1,0 +1,339 @@
+{
+ "id": "wb-ebs7-30",
+ "title": "Digital Marketing for E-Business - Lecture 07",
+ "category": "E-Business Systems",
+ "source": "MCQ bank",
+ "storageKey": "quizbank:wb-ebs7-30",
+ "questions": [
+  {
+   "prompt": "How does the lecture describe digital marketing?",
+   "options": [
+    "Printing brochures and distributing them in shopping malls",
+    "Using online channels, data and technology to attract, engage, convert and retain customers",
+    "Only posting promotional messages on social media",
+    "Building the back-office inventory system of an online store"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the 'key idea' about digital marketing in an e-business context?",
+   "options": [
+    "It is only about promotion and advertising",
+    "It replaces the need for a website",
+    "It is only useful for large companies",
+    "It is a measurable part of the complete digital customer journey"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does SEO improve?",
+   "options": [
+    "The visibility of web pages in unpaid (organic) search results",
+    "The speed of paid advertising campaigns",
+    "The number of followers on social media",
+    "The security of the payment gateway"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following belongs to on-page SEO?",
+   "options": [
+    "Links and mentions from other trustworthy websites",
+    "HTTPS and server configuration only",
+    "Useful content, search intent, titles, headings, internal links and descriptive URLs",
+    "Setting a daily advertising budget"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which group of factors is described as technical SEO?",
+   "options": [
+    "Reputation and relevant external mentions",
+    "Crawlability, indexing, mobile usability, page performance, HTTPS and structured site architecture",
+    "Headlines, slogans and brand voice",
+    "Bid strategies and cost per click"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does off-page SEO focus on?",
+   "options": [
+    "Page titles and headings on the site itself",
+    "Image descriptions and descriptive URLs",
+    "Page loading speed and mobile layout",
+    "Reputation and relevant links or mentions from other trustworthy websites"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the correct sequence of the SEO process shown in the lecture?",
+   "options": [
+    "Research → Create & Optimize → Crawl / Index → Rank & Discover → Measure & Improve",
+    "Create & Optimize → Research → Rank & Discover → Crawl / Index → Measure & Improve",
+    "Crawl / Index → Research → Create & Optimize → Measure & Improve → Rank & Discover",
+    "Research → Crawl / Index → Create & Optimize → Measure & Improve → Rank & Discover"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does SEM commonly refer to in the lecture?",
+   "options": [
+    "Improving organic rankings through content",
+    "Sending marketing emails to existing customers",
+    "Paid search advertising that places sponsored results for selected search queries",
+    "Managing customer relationships in a CRM"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does CPC stand for in SEM measurement?",
+   "options": [
+    "Customer per conversion",
+    "Cost per click",
+    "Content per campaign",
+    "Cost per customer"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "According to the lecture, what does a strong SEM campaign align?",
+   "options": [
+    "The search query, advertisement, landing page and conversion goal",
+    "The follower count, post frequency and hashtags",
+    "The CRM database, email list and loyalty points",
+    "The influencer fee, commission rate and discount code"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "How do SEM and SEO differ in the time it takes to create visibility?",
+   "options": [
+    "SEO is immediate, while SEM takes months",
+    "Both create visibility only after a year",
+    "Neither creates visibility without social media",
+    "SEM can create immediate visibility, while SEO normally builds organic visibility over time"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "How can SEO and SEM be used together effectively?",
+   "options": [
+    "SEO should replace SEM completely",
+    "SEM should be stopped once SEO starts",
+    "SEM can test demand quickly while SEO develops sustainable organic discovery",
+    "They cannot be combined in one strategy"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which set of measures should social media performance be judged on, rather than follower count alone?",
+   "options": [
+    "Only the number of posts published",
+    "Reach, impressions, engagement rate, video views, link clicks, conversions and sentiment",
+    "Only the number of likes on the first post",
+    "The number of employees managing the account"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the correct order of the social media marketing cycle?",
+   "options": [
+    "Audience → Content → Publish → Engage → Analyze (then repeat & improve)",
+    "Content → Audience → Analyze → Publish → Engage",
+    "Publish → Content → Audience → Analyze → Engage",
+    "Analyze → Publish → Audience → Content → Engage"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "How is affiliate marketing defined in the lecture?",
+   "options": [
+    "Paying a fixed fee for a banner on any website",
+    "Sending newsletters to existing customers",
+    "Performance-based promotion in which a partner refers potential customers to a merchant",
+    "Optimizing pages for organic search results"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "How are clicks, leads or sales attributed to an affiliate?",
+   "options": [
+    "By guessing which website the customer visited last month",
+    "Through unique links, codes or tracking identifiers",
+    "By counting the affiliate's social media followers",
+    "Through the customer's delivery address"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the correct sequence of the affiliate marketing flow?",
+   "options": [
+    "Customer Click → Merchant → Commission → Affiliate Content → Conversion",
+    "Merchant → Customer Click → Affiliate Content → Commission → Conversion",
+    "Affiliate Content → Merchant → Conversion → Customer Click → Commission",
+    "Merchant → Affiliate Content → Customer Click → Conversion → Commission"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which of the following is a risk of affiliate marketing mentioned in the lecture?",
+   "options": [
+    "Poor-quality traffic, misleading promotion and attribution issues",
+    "Guaranteed high conversion for every referral",
+    "Having no way to track results",
+    "Paying costs that are unrelated to performance"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What should influencer selection consider according to the lecture?",
+   "options": [
+    "Follower count alone",
+    "The influencer's location only",
+    "Audience relevance, content quality, credibility, engagement and brand fit",
+    "The number of platforms they use"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the lecture say about commercial relationships in influencer marketing?",
+   "options": [
+    "They should be kept hidden to appear authentic",
+    "They should be disclosed clearly and follow applicable advertising and platform rules",
+    "Disclosure is only needed for paid posts above a certain value",
+    "Disclosure is the platform's responsibility, not the brand's"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the main difference between affiliate and influencer marketing?",
+   "options": [
+    "Affiliate is primarily performance-driven with tracked links/codes; influencer is primarily a creator/audience relationship",
+    "Affiliate uses only fixed fees; influencer uses only commissions",
+    "Affiliate marketing never involves tracking; influencer marketing always does",
+    "They are exactly the same and cannot be distinguished"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "When can an influencer also act as an affiliate?",
+   "options": [
+    "Never; the two roles are completely separate",
+    "Only when they have more than one million followers",
+    "Only when they post on a single platform",
+    "When referrals are tracked and rewarded"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the difference between rule-based and data-driven personalization?",
+   "options": [
+    "Rule-based uses machine learning; data-driven uses fixed rules",
+    "Rule-based is only used for emails; data-driven is only used for websites",
+    "Rule-based uses predefined conditions; data-driven approaches can identify patterns and recommend relevant content or products",
+    "There is no difference between them"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the correct sequence of the personalization process?",
+   "options": [
+    "Collect Signals → Build Insight → Select Experience → Deliver → Measure",
+    "Build Insight → Collect Signals → Deliver → Select Experience → Measure",
+    "Select Experience → Collect Signals → Build Insight → Measure → Deliver",
+    "Collect Signals → Deliver → Build Insight → Select Experience → Measure"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does omnichannel engagement aim to achieve?",
+   "options": [
+    "Posting identical ads on every platform at the same time",
+    "Consistent experiences across website, app, email, social media and service channels",
+    "Using only one channel to avoid confusion",
+    "Replacing customer service with automation"
+   ],
+   "answer": 1,
+   "explanation": ""
+  },
+  {
+   "prompt": "What is the difference between operational CRM and analytical CRM?",
+   "options": [
+    "Operational CRM stores data only; analytical CRM deletes old data",
+    "Operational CRM is for customers; analytical CRM is for suppliers",
+    "Operational CRM is used offline; analytical CRM is used online",
+    "Operational CRM supports sales, marketing and service activities; analytical CRM uses customer data to generate insights for decisions"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the CRM customer lifecycle, what is the purpose of the 'Serve' stage?",
+   "options": [
+    "To capture leads and campaign sources",
+    "To run paid search campaigns",
+    "To record issues and communication so service teams have customer context",
+    "To reward affiliates with commission"
+   ],
+   "answer": 2,
+   "explanation": ""
+  },
+  {
+   "prompt": "Which approach reflects responsible use of customer data?",
+   "options": [
+    "Collect only data with a legitimate business purpose, explain how it is used and give customers preference controls",
+    "Collect as much data as possible in case it is useful later",
+    "Keep data practices hidden so customers are not worried",
+    "Rely on a campaign's technical results even if it misuses data"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "prompt": "What does the lecture say about choosing KPIs?",
+   "options": [
+    "Always use the number of clicks as the main KPI",
+    "Use the same KPIs for every campaign",
+    "Follower count is the most reliable KPI",
+    "Choose KPIs that match the business objective, since many clicks are not valuable if the desired customer outcome does not occur"
+   ],
+   "answer": 3,
+   "explanation": ""
+  },
+  {
+   "prompt": "In the integrated digital marketing example, which activity supports service, retention and future campaigns?",
+   "options": [
+    "A paid search campaign targeting high-intent queries",
+    "CRM recording customer interactions, with analytics measuring performance across the journey",
+    "An optimized product guide found through organic search",
+    "Tracked referrals from selected affiliate partners"
+   ],
+   "answer": 1,
+   "explanation": ""
+  }
+ ]
+}

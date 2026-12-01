@@ -1,0 +1,559 @@
+{
+ "id": "wb-dsa-q1-50",
+ "title": "Data Structures and Algorithms ICT2113 - Lecture 1: Introduction",
+ "category": "Data Structures and Algorithms",
+ "source": "MCQ bank",
+ "storageKey": "quizbank:wb-dsa-q1-50",
+ "questions": [
+  {
+   "prompt": "How does the lecture define 'Data'?",
+   "options": [
+    "The final result produced by running an algorithm",
+    "A single fixed instruction stored inside the processor",
+    "A finished, structured program ready for deployment",
+    "A collection of facts from which conclusions may be drawn"
+   ],
+   "answer": 3,
+   "explanation": "Data is defined as a collection of facts from which conclusions may be drawn, with the example of Temperature 38°C."
+  },
+  {
+   "prompt": "Which example does the lecture give for 'Textual' data?",
+   "options": [
+    "Your voice paired with a picture",
+    "Your ID, such as TG/2025/0001",
+    "Your recorded voice",
+    "Your name, such as Amal"
+   ],
+   "answer": 3,
+   "explanation": "The lecture lists Textual data with the example: your name (Amal)."
+  },
+  {
+   "prompt": "Which example does the lecture give for 'Numeric' data?",
+   "options": [
+    "Your ID, such as TG/2025/0001",
+    "Your name, such as Amal",
+    "Your recorded voice",
+    "Your voice combined with video"
+   ],
+   "answer": 0,
+   "explanation": "The lecture lists Numeric data with the example: your ID (TG/2025/0001)."
+  },
+  {
+   "prompt": "How does the lecture define an 'Algorithm'?",
+   "options": [
+    "A step-by-step procedure applied to data to achieve a goal",
+    "The physical memory layout used to store variables",
+    "A finished executable file ready to run on hardware",
+    "A diagram showing how hardware components connect"
+   ],
+   "answer": 0,
+   "explanation": "An algorithm is defined as a step-by-step procedure which can be applied to data to achieve some goal."
+  },
+  {
+   "prompt": "How does the lecture define a 'Program'?",
+   "options": [
+    "Something that implements an algorithm",
+    "The mathematical model behind a data type",
+    "A raw, unorganized collection of facts",
+    "A device used to physically store data"
+   ],
+   "answer": 0,
+   "explanation": "A program is defined simply as: implements an algorithm."
+  },
+  {
+   "prompt": "How does the lecture define a 'Data Structure'?",
+   "options": [
+    "A single numeric fact used to draw conclusions",
+    "A finished program that has already been implemented",
+    "A step-by-step procedure applied to reach some goal",
+    "How data is represented to facilitate access and manipulation"
+   ],
+   "answer": 3,
+   "explanation": "A data structure is the manner in which data is represented in the computer to facilitate its access and manipulation by an algorithm."
+  },
+  {
+   "prompt": "Which alternative description of a Data Structure is also given in the lecture's definitions slide?",
+   "options": [
+    "The finished implementation of an algorithm",
+    "A single numeric or textual fact about the world",
+    "A step-by-step procedure to achieve a certain goal",
+    "Organization of data needed to solve the problem"
+   ],
+   "answer": 3,
+   "explanation": "The definitions slide also describes a data structure as: Organization of data needed to solve the problem."
+  },
+  {
+   "prompt": "According to the 'DATA STRUCTURE' slide, what makes a data structure useful in a computer?",
+   "options": [
+    "It replaces the need for algorithms entirely",
+    "It permanently deletes unused data from the system",
+    "It stores and organizes data so it can be used efficiently",
+    "It converts textual data into numeric data automatically"
+   ],
+   "answer": 2,
+   "explanation": "A data structure is a particular way of storing and organizing data in a computer so that it can be used efficiently and effectively."
+  },
+  {
+   "prompt": "How does the lecture describe a group of data elements grouped together under one name?",
+   "options": [
+    "An abstract data type interface only",
+    "A program, for example a compiled executable",
+    "A data structure, for example an array of integers",
+    "An algorithm, for example a sorting procedure"
+   ],
+   "answer": 2,
+   "explanation": "The lecture states a data structure is a group of data elements grouped together under one name, giving an array of integers as the example."
+  },
+  {
+   "prompt": "Which four data structures are shown as examples on the 'Types of data structures' slide?",
+   "options": [
+    "Stack, Queue, Tree, and Hash Map",
+    "Array, Linked List, Queue, and Stack",
+    "Array, Tree, Graph, and Linked List",
+    "Tree, Graph, Hash Table, and Heap"
+   ],
+   "answer": 1,
+   "explanation": "The 'Types of data structures' slide names Array, Linked List, Queue, and Stack as examples."
+  },
+  {
+   "prompt": "According to the Data Structures hierarchy slide, what are the two top-level categories shown?",
+   "options": [
+    "Primitive DS and Non Primitive DS",
+    "Static DS and Dynamic DS",
+    "Linear DS and Non-Linear DS",
+    "Homogeneous DS and Non-Homogeneous DS"
+   ],
+   "answer": 0,
+   "explanation": "The hierarchy slide shows Primitive DS and Non Primitive DS as the two top-level categories."
+  },
+  {
+   "prompt": "According to the characteristics table, what is a 'Linear' data structure, and what example is given?",
+   "options": [
+    "Elements with fixed size at compile time, for example Array",
+    "Elements that must all be the same type, for example Array",
+    "Data items not arranged in sequence, for example Tree",
+    "Data items arranged in a linear sequence, for example Array"
+   ],
+   "answer": 3,
+   "explanation": "The table states: in Linear data structures, the data items are arranged in a linear sequence, with Array as the example."
+  },
+  {
+   "prompt": "According to the characteristics table, what is a 'Non-Linear' data structure, and what examples are given?",
+   "options": [
+    "Structures with fixed memory size, for example Array",
+    "Data items not arranged in sequence, for example Tree or Graph",
+    "Data items arranged strictly in sequence, for example Array",
+    "Elements that must all be identical type, for example Array"
+   ],
+   "answer": 1,
+   "explanation": "The table states: in Non-Linear data structures, the data items are not in sequence, with Tree and Graph given as examples."
+  },
+  {
+   "prompt": "According to the characteristics table, what defines a 'Homogeneous' data structure?",
+   "options": [
+    "The elements may or may not be the same type",
+    "All the elements are of the same type, for example Array",
+    "Its size is fixed permanently at compile time",
+    "The data items are not arranged in any sequence"
+   ],
+   "answer": 1,
+   "explanation": "The table states: in homogeneous data structures, all the elements are of same type, with Array as the example."
+  },
+  {
+   "prompt": "According to the characteristics table, what defines a 'Non-Homogeneous' data structure?",
+   "options": [
+    "Its associated memory locations never change at all",
+    "All elements must be exactly the same type, for example Array",
+    "Elements may or may not be of the same type, for example Structures",
+    "Data items are arranged strictly in linear sequence"
+   ],
+   "answer": 2,
+   "explanation": "The table states: in Non-Homogeneous data structures, the elements may or may not be of the same type, with Structures as the example."
+  },
+  {
+   "prompt": "According to the characteristics table, what defines a 'Static' data structure?",
+   "options": [
+    "Its elements may or may not be of the same type",
+    "It expands or shrinks depending on program execution",
+    "Its data items are never arranged in sequence",
+    "Its size and memory locations are fixed at compile time"
+   ],
+   "answer": 3,
+   "explanation": "The table states: Static data structures are those whose sizes and structures' associated memory locations are fixed, at compile time, with Array as the example."
+  },
+  {
+   "prompt": "According to the characteristics table, what defines a 'Dynamic' data structure, and what example is given?",
+   "options": [
+    "Its items are always kept in strict linear sequence",
+    "Its size is fixed permanently at compile time, e.g. an Array",
+    "It expands or shrinks with program need, e.g. a pointer-based Linked List",
+    "All its elements must be of the same type, e.g. an Array"
+   ],
+   "answer": 2,
+   "explanation": "The table states Dynamic structures expand or shrink depending on program need and execution, with memory locations changing, giving Linked List created using pointers as the example."
+  },
+  {
+   "prompt": "According to 'The Need for Data Structures' slide, what is the overall goal of using data structures?",
+   "options": [
+    "To convert all data into a single fixed type",
+    "To remove the need for algorithms completely",
+    "To organize data",
+    "To increase the total file size on disk"
+   ],
+   "answer": 2,
+   "explanation": "The slide states the Goal is: to organize data."
+  },
+  {
+   "prompt": "According to 'The Need for Data Structures' slide, which three criteria does organizing data aim to facilitate?",
+   "options": [
+    "Reduced physical size of the computer casing",
+    "Faster internet connection and network bandwidth",
+    "Efficient storage, retrieval, and manipulation of data",
+    "Lower electricity consumption of the CPU"
+   ],
+   "answer": 2,
+   "explanation": "The criteria listed are to facilitate efficient storage of data, retrieval of data, and manipulation of data."
+  },
+  {
+   "prompt": "According to 'The Need for Data Structures' slide, what is described as the main design issue?",
+   "options": [
+    "Selecting and designing appropriate data types",
+    "Choosing the fastest available processor clock speed",
+    "Deciding which programming language to use",
+    "Reducing the total number of algorithms used"
+   ],
+   "answer": 0,
+   "explanation": "The Design Issue listed is to select and design appropriate data types, described as the main motivation to learn data structures."
+  },
+  {
+   "prompt": "How does the lecture define the 'Traversing' data structure operation?",
+   "options": [
+    "Removing an existing data element from the structure",
+    "Adding a completely new data element to the structure",
+    "Finding the location of a specific data element in the structure",
+    "Accessing each data element exactly once so items may be processed"
+   ],
+   "answer": 3,
+   "explanation": "Traversing is defined as accessing each data element exactly once so that certain items in the data may be processed."
+  },
+  {
+   "prompt": "How does the lecture define the 'Searching' data structure operation?",
+   "options": [
+    "Arranging the data elements in ascending or descending order",
+    "Finding the location of the data element (key) in the structure",
+    "Combining elements from two or more structures into one",
+    "Accessing every data element exactly once for processing"
+   ],
+   "answer": 1,
+   "explanation": "Searching is defined as finding the location of the data element (key) in the structure."
+  },
+  {
+   "prompt": "How does the lecture define the 'Insertion' data structure operation?",
+   "options": [
+    "Finding a specific data element's location in the structure",
+    "Sorting the data elements in a logical order",
+    "Adding a new data element to the structure",
+    "Removing an existing data element from the structure"
+   ],
+   "answer": 2,
+   "explanation": "Insertion is defined as adding a new data element to the structure."
+  },
+  {
+   "prompt": "How does the lecture define the 'Deletion' data structure operation?",
+   "options": [
+    "Accessing every data element exactly once for processing",
+    "Merging elements from two or more data structures",
+    "Removing a data element from the structure",
+    "Adding a brand-new data element to the structure"
+   ],
+   "answer": 2,
+   "explanation": "Deletion is defined as removing a data element from the structure."
+  },
+  {
+   "prompt": "How does the lecture define the 'Sorting' data structure operation?",
+   "options": [
+    "Arranging the data elements in a logical ascending or descending order",
+    "Combining data elements from two or more structures into one",
+    "Accessing each data element exactly once for processing",
+    "Finding the location of a specific data element (key)"
+   ],
+   "answer": 0,
+   "explanation": "Sorting is defined as arranging the data elements in a logical order (ascending/descending)."
+  },
+  {
+   "prompt": "How does the lecture define the 'Merging' data structure operation?",
+   "options": [
+    "Removing an unwanted data element from a single structure",
+    "Combining data elements from two or more structures into one",
+    "Arranging elements into ascending or descending order",
+    "Adding one new data element into an existing structure"
+   ],
+   "answer": 1,
+   "explanation": "Merging is defined as combining data elements from two or more data structures into one."
+  },
+  {
+   "prompt": "Under 'What are Data Structures and Algorithms Good For?', what example is given for real-world data storage?",
+   "options": [
+    "Modeling real-world situations with graphs",
+    "Implementing the internal logic of stacks and queues",
+    "Improving the CPU's raw processing speed",
+    "Keeping the details of a set of people"
+   ],
+   "answer": 3,
+   "explanation": "Under 'Real-world data storage', the example given is: to keep the details of a set of people."
+  },
+  {
+   "prompt": "Under 'What are Data Structures and Algorithms Good For?', what description is given for 'Programmer's tools'?",
+   "options": [
+    "Data structures meant for the access of the program itself, like stacks and queues",
+    "Data structures that eliminate the need for algorithms entirely",
+    "Data structures used exclusively to model real-world situations",
+    "Data structures meant only for storing real-world people's details"
+   ],
+   "answer": 0,
+   "explanation": "Programmer's tools are described as data structures meant for the access of the program itself, with stacks and queues given as examples."
+  },
+  {
+   "prompt": "In the 'Overall Picture' slide, which two goals are listed under Data Structure and Algorithm Design Goals?",
+   "options": [
+    "Reusability and Portability",
+    "Correctness and Efficiency",
+    "Simplicity and Scalability",
+    "Robustness and Adaptability"
+   ],
+   "answer": 1,
+   "explanation": "The 'Overall Picture' slide lists Correctness and Efficiency under Data Structure and Algorithm Design Goals."
+  },
+  {
+   "prompt": "In the 'Overall Picture' slide, which goals are listed under Implementation Goals?",
+   "options": [
+    "Speed, Cost, and Security only",
+    "Portability and Scalability only",
+    "Correctness and Efficiency only",
+    "Robustness, Adaptability, and Reusability"
+   ],
+   "answer": 3,
+   "explanation": "The 'Overall Picture' slide lists Robustness, Adaptability, and Reusability under Implementation Goals."
+  },
+  {
+   "prompt": "According to the advantages/disadvantages table, what is an advantage of an Array?",
+   "options": [
+    "Quick search, insertion, and deletion when balanced",
+    "Provides first-in, first-out access to its elements",
+    "Quick insertion, and very fast access if the index is known",
+    "Quicker search than an unsorted array"
+   ],
+   "answer": 2,
+   "explanation": "The table lists an Array's advantage as: quick insertion, very fast access if index known."
+  },
+  {
+   "prompt": "According to the advantages/disadvantages table, what is a disadvantage of an Array?",
+   "options": [
+    "Only slow search, but nothing else",
+    "Slow search, slow deletion, and a fixed size",
+    "A complex deletion algorithm",
+    "Slow access to items other than the top"
+   ],
+   "answer": 1,
+   "explanation": "The table lists an Array's disadvantage as: slow search, slow deletion, fixed size."
+  },
+  {
+   "prompt": "According to the advantages/disadvantages table, what advantage does an Ordered array have over a regular array?",
+   "options": [
+    "A quicker search than an unsorted array",
+    "Very fast access whenever the index is known",
+    "Quick insertion and quick deletion of elements",
+    "Provides last-in, first-out access to elements"
+   ],
+   "answer": 0,
+   "explanation": "The table lists an Ordered array's advantage as: quicker search than unsorted array."
+  },
+  {
+   "prompt": "According to the advantages/disadvantages table, what is a disadvantage of an Ordered array?",
+   "options": [
+    "Slow access to items other than the top item",
+    "Slow insertion and deletion, and a fixed size",
+    "A deletion algorithm that is complex to implement",
+    "Slow search compared to a regular unsorted array"
+   ],
+   "answer": 1,
+   "explanation": "The table lists an Ordered array's disadvantage as: slow insertion and deletion, fixed size."
+  },
+  {
+   "prompt": "According to the advantages/disadvantages table, what type of access does a Stack provide?",
+   "options": [
+    "Last-in, first-out access",
+    "Very fast access if the index is known",
+    "Quick search, insertion, and deletion",
+    "First-in, first-out access"
+   ],
+   "answer": 0,
+   "explanation": "The table lists a Stack's advantage as: provides last-in, first-out access."
+  },
+  {
+   "prompt": "According to the advantages/disadvantages table, what is listed as a disadvantage of a Stack?",
+   "options": [
+    "Slow insertion and deletion, with a fixed size",
+    "Slow search and slow deletion, with a fixed size",
+    "A deletion algorithm that is complex to implement",
+    "Slow access to other items besides the top"
+   ],
+   "answer": 3,
+   "explanation": "The table lists a Stack's disadvantage as: slow access to other items."
+  },
+  {
+   "prompt": "According to the advantages/disadvantages table, what type of access does a Queue provide?",
+   "options": [
+    "First-in, first-out access",
+    "Last-in, first-out access",
+    "Quick search, insertion, and deletion",
+    "Very fast access if the index is known"
+   ],
+   "answer": 0,
+   "explanation": "The table lists a Queue's advantage as: provides first-in, first-out access."
+  },
+  {
+   "prompt": "According to the advantages/disadvantages table, what are the advantages of a Linked List?",
+   "options": [
+    "Very fast access if the index is known",
+    "Quick insertion and quick deletion",
+    "Quicker search than an unsorted array",
+    "First-in, first-out access to elements"
+   ],
+   "answer": 1,
+   "explanation": "The table lists a Linked List's advantages as: quick insertion, quick deletion."
+  },
+  {
+   "prompt": "According to the advantages/disadvantages table, what is the disadvantage of a Linked List?",
+   "options": [
+    "Slow access to items other than the top",
+    "A complex deletion algorithm",
+    "Slow search",
+    "Slow insertion and deletion"
+   ],
+   "answer": 2,
+   "explanation": "The table lists a Linked List's disadvantage as: slow search."
+  },
+  {
+   "prompt": "According to the advantages/disadvantages table, when does a Binary Tree offer quick search, insertion, and deletion?",
+   "options": [
+    "Only when it stores exclusively numeric data",
+    "If the tree remains balanced",
+    "If the tree is completely unbalanced",
+    "Only after the tree has been fully sorted first"
+   ],
+   "answer": 1,
+   "explanation": "The table lists a Binary Tree's advantage as: quick search, insertion, deletion (if tree remains balanced)."
+  },
+  {
+   "prompt": "According to the advantages/disadvantages table, what is the disadvantage listed for a Binary Tree?",
+   "options": [
+    "It provides slow access to other items",
+    "It has a fixed size that cannot grow",
+    "It has slow search and slow deletion",
+    "Its deletion algorithm is complex"
+   ],
+   "answer": 3,
+   "explanation": "The table lists a Binary Tree's disadvantage as: deletion algorithm is complex."
+  },
+  {
+   "prompt": "How does the lecture define an Abstract Data Type (ADT)?",
+   "options": [
+    "A collection of data and a set of operations on the data",
+    "A physical device used to store data permanently",
+    "A single instruction executed directly by the processor",
+    "A finished program with no remaining abstraction"
+   ],
+   "answer": 0,
+   "explanation": "An ADT is defined as a collection of data and a set of operations on the data."
+  },
+  {
+   "prompt": "According to the ADT slide, what are we concerned with regarding an ADT's implementation?",
+   "options": [
+    "How the data is implemented, not what it represents",
+    "Neither what the data represents nor how it's implemented",
+    "What the data represents, not how it is implemented",
+    "Both what the data represents and how it's implemented equally"
+   ],
+   "answer": 2,
+   "explanation": "The lecture states we are concerned only with what the data is representing and not with how it will eventually be constructed (implemented)."
+  },
+  {
+   "prompt": "In the ADT diagram explanation, what does the user interact with directly?",
+   "options": [
+    "The internal implementation details directly",
+    "The interface, using operations specified by the ADT",
+    "The compiled machine code of the algorithm",
+    "The raw physical memory addresses of the data"
+   ],
+   "answer": 1,
+   "explanation": "The lecture states the user interacts with the interface, using the operations that have been specified by the abstract data type."
+  },
+  {
+   "prompt": "In the ADT diagram explanation, what is the implementation of an ADT often referred to as?",
+   "options": [
+    "A data structure",
+    "A logical model only",
+    "An abstract interface",
+    "A programmer's tool"
+   ],
+   "answer": 0,
+   "explanation": "The lecture states the implementation of an abstract data type is often referred to as a data structure."
+  },
+  {
+   "prompt": "According to 'Data Structures vs. Algorithms', what do Data Structures represent?",
+   "options": [
+    "Objects of the Abstract Data Type",
+    "The step-by-step procedures used to manipulate data",
+    "The final compiled output of a program",
+    "The physical hardware used to run a program"
+   ],
+   "answer": 0,
+   "explanation": "The slide states: Data Structures represent objects of the Abstract data type."
+  },
+  {
+   "prompt": "According to 'Data Structures vs. Algorithms', what do Algorithms do?",
+   "options": [
+    "Represent the objects of the Abstract Data Type directly",
+    "Store the raw facts and figures collected from the real world",
+    "Physically organize memory chips inside the computer",
+    "Manipulate the data structures to implement the ADT's operations"
+   ],
+   "answer": 3,
+   "explanation": "The slide states: Algorithms manipulate the data structures to implement the operations of the ADT."
+  },
+  {
+   "prompt": "According to the lecture, what are data structures and algorithms described as, together?",
+   "options": [
+    "Patterns for solving problems",
+    "Physical components of a computer",
+    "Forms of computer hardware",
+    "Types of programming languages"
+   ],
+   "answer": 0,
+   "explanation": "The lecture states: Data structures and algorithms are patterns for solving problems."
+  },
+  {
+   "prompt": "According to 'Why we need data structures?', what important object-oriented programming goal do they help achieve?",
+   "options": [
+    "Faster network transmission speeds",
+    "Reduced electricity consumption",
+    "Component reuse",
+    "Smaller physical hardware size"
+   ],
+   "answer": 2,
+   "explanation": "The slide states data structures allow us to achieve an important object-oriented programming goal: component reuse."
+  },
+  {
+   "prompt": "According to 'Why study Data Structures and Algorithms?', what two things are programs comprised of?",
+   "options": [
+    "Data and algorithms",
+    "Variables and functions only",
+    "Compilers and interpreters only",
+    "Hardware and software only"
+   ],
+   "answer": 0,
+   "explanation": "The slide states: Programs are comprised of two things: data and algorithms."
+  }
+ ]
+}
